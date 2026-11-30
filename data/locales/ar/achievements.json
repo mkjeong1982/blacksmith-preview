@@ -162,5 +162,21 @@
  "/achievements/[market_look_7]/name": "جولة في السوق",
  "/achievements/[market_look_7]/desc": "زُر السوق في 7 أيام",
  "/achievements/[market_buy_10]/name": "يد مفتوحة",
- "/achievements/[market_buy_10]/desc": "اشترِ من السوق 10 مرات"
+ "/achievements/[market_buy_10]/desc": "اشترِ من السوق 10 مرات",
+ "/achievements/[engrave_1]/name": "اسمي هنا",
+ "/achievements/[engrave_1]/desc": "انقش عتادًا لأول مرة",
+ "/achievements/[engrave_5]/name": "حداد يوقّع",
+ "/achievements/[engrave_5]/desc": "انقش 5 قطع عتاد",
+ "/achievements/[engrave_20]/name": "سيد النقش",
+ "/achievements/[engrave_20]/desc": "انقش 20 قطعة عتاد",
+ "/achievements/[engrave_50]/name": "مطرقة على قدر اسمها",
+ "/achievements/[engrave_50]/desc": "انقش 50 قطعة عتاد",
+ "/achievements/[engrave_up_7]/name": "باسمي حتى +7",
+ "/achievements/[engrave_up_7]/desc": "طوّر عتادًا منقوشًا حتى +7",
+ "/achievements/[engrave_up_10]/name": "باسمي حتى +10",
+ "/achievements/[engrave_up_10]/desc": "طوّر عتادًا منقوشًا حتى +10",
+ "/achievements/[gallery_full]/name": "معرض ممتلئ",
+ "/achievements/[gallery_full]/desc": "املأ كل خانات المعرض بعتاد منقوش",
+ "/achievements/[gallery_visit_10]/name": "زائر المعارض",
+ "/achievements/[gallery_visit_10]/desc": "زر معارض 10 حدادين آخرين"
 }

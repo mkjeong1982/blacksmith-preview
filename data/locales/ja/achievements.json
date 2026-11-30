@@ -162,5 +162,21 @@
  "/achievements/[market_look_7]/name": "取引所さんぽ",
  "/achievements/[market_look_7]/desc": "取引所に7日立ち寄る",
  "/achievements/[market_buy_10]/name": "太っ腹なお客",
- "/achievements/[market_buy_10]/desc": "取引所で10回買う"
+ "/achievements/[market_buy_10]/desc": "取引所で10回買う",
+ "/achievements/[engrave_1]/name": "わたしの名前",
+ "/achievements/[engrave_1]/desc": "初めて装備に刻印する",
+ "/achievements/[engrave_5]/name": "サインする鍛冶屋",
+ "/achievements/[engrave_5]/desc": "装備5個に刻印する",
+ "/achievements/[engrave_20]/name": "刻印の匠",
+ "/achievements/[engrave_20]/desc": "装備20個に刻印する",
+ "/achievements/[engrave_50]/name": "名に恥じぬハンマー",
+ "/achievements/[engrave_50]/desc": "装備50個に刻印する",
+ "/achievements/[engrave_up_7]/name": "名にかけて+7",
+ "/achievements/[engrave_up_7]/desc": "刻印した装備を+7まで強化",
+ "/achievements/[engrave_up_10]/name": "名にかけて+10",
+ "/achievements/[engrave_up_10]/desc": "刻印した装備を+10まで強化",
+ "/achievements/[gallery_full]/name": "満員の展示室",
+ "/achievements/[gallery_full]/desc": "展示室の枠を刻印装備で全部埋める",
+ "/achievements/[gallery_visit_10]/name": "展示室めぐり",
+ "/achievements/[gallery_visit_10]/desc": "他の鍛冶屋の展示室を10か所見る"
 }

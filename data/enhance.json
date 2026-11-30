@@ -19,6 +19,8 @@
     4,
     3
   ],
+  "engraveBonusPp": 2,
+  "engraveCost": 10,
   "materialBonusPerLevel": 0.4,
   "materialBonusCap": 20,
   "multipliers": [

@@ -162,5 +162,21 @@
   "/achievements/[market_look_7]/name": "交易所散步",
   "/achievements/[market_look_7]/desc": "光顧交易所7天",
   "/achievements/[market_buy_10]/name": "出手闊綽的客人",
-  "/achievements/[market_buy_10]/desc": "在交易所購買10次"
+  "/achievements/[market_buy_10]/desc": "在交易所購買10次",
+  "/achievements/[engrave_1]/name": "我的名字",
+  "/achievements/[engrave_1]/desc": "第一次為裝備刻印",
+  "/achievements/[engrave_5]/name": "簽名的鐵匠",
+  "/achievements/[engrave_5]/desc": "為5件裝備刻印",
+  "/achievements/[engrave_20]/name": "刻印大師",
+  "/achievements/[engrave_20]/desc": "為20件裝備刻印",
+  "/achievements/[engrave_50]/name": "名副其實的鐵鎚",
+  "/achievements/[engrave_50]/desc": "為50件裝備刻印",
+  "/achievements/[engrave_up_7]/name": "以名為誓+7",
+  "/achievements/[engrave_up_7]/desc": "將刻印裝備強化到+7",
+  "/achievements/[engrave_up_10]/name": "以名為誓+10",
+  "/achievements/[engrave_up_10]/desc": "將刻印裝備強化到+10",
+  "/achievements/[gallery_full]/name": "滿滿的展示室",
+  "/achievements/[gallery_full]/desc": "用刻印裝備填滿展示室所有格子",
+  "/achievements/[gallery_visit_10]/name": "展示室巡禮",
+  "/achievements/[gallery_visit_10]/desc": "參觀10間其他鐵匠的展示室"
 }

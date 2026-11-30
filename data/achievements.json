@@ -669,6 +669,72 @@
       "goal": 10,
       "crystals": 30,
       "gate": "market"
+    },
+    {
+      "id": "engrave_1",
+      "name": "내 이름 석 자",
+      "desc": "장비에 처음 각인해요",
+      "key": "engraved",
+      "goal": 1,
+      "crystals": 5
+    },
+    {
+      "id": "engrave_5",
+      "name": "서명하는 대장장이",
+      "desc": "장비 5개에 각인하기",
+      "key": "engraved",
+      "goal": 5,
+      "crystals": 10
+    },
+    {
+      "id": "engrave_20",
+      "name": "각인 장인",
+      "desc": "장비 20개에 각인하기",
+      "key": "engraved",
+      "goal": 20,
+      "crystals": 20
+    },
+    {
+      "id": "engrave_50",
+      "name": "이름값 하는 망치",
+      "desc": "장비 50개에 각인하기",
+      "key": "engraved",
+      "goal": 50,
+      "crystals": 30
+    },
+    {
+      "id": "engrave_up_7",
+      "name": "이름 걸고 +7",
+      "desc": "각인한 장비를 +7까지 강화",
+      "key": "engrEnhance",
+      "goal": 7,
+      "crystals": 20
+    },
+    {
+      "id": "engrave_up_10",
+      "name": "이름 걸고 +10",
+      "desc": "각인한 장비를 +10까지 강화",
+      "key": "engrEnhance",
+      "goal": 10,
+      "crystals": 40
+    },
+    {
+      "id": "gallery_full",
+      "name": "꽉 찬 전시실",
+      "desc": "전시실 칸을 각인 장비로 모두 채우기",
+      "key": "galleryFull",
+      "goal": 1,
+      "crystals": 20,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_visit_10",
+      "name": "전시실 탐방가",
+      "desc": "다른 대장장이 전시실 10곳 구경하기",
+      "key": "galleryVisits",
+      "goal": 10,
+      "crystals": 10,
+      "gate": "gallery"
     }
   ]
 }

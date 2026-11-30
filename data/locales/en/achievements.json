@@ -162,5 +162,21 @@
  "/achievements/[market_look_7]/name": "Market Stroll",
  "/achievements/[market_look_7]/desc": "Visit the market on 7 days",
  "/achievements/[market_buy_10]/name": "Big Spender",
- "/achievements/[market_buy_10]/desc": "Buy 10 times on the market"
+ "/achievements/[market_buy_10]/desc": "Buy 10 times on the market",
+ "/achievements/[engrave_1]/name": "My Name Here",
+ "/achievements/[engrave_1]/desc": "Engrave gear for the first time",
+ "/achievements/[engrave_5]/name": "Signing Smith",
+ "/achievements/[engrave_5]/desc": "Engrave 5 pieces of gear",
+ "/achievements/[engrave_20]/name": "Engraving Master",
+ "/achievements/[engrave_20]/desc": "Engrave 20 pieces of gear",
+ "/achievements/[engrave_50]/name": "A Name to Live Up To",
+ "/achievements/[engrave_50]/desc": "Engrave 50 pieces of gear",
+ "/achievements/[engrave_up_7]/name": "My Name on +7",
+ "/achievements/[engrave_up_7]/desc": "Enhance engraved gear to +7",
+ "/achievements/[engrave_up_10]/name": "My Name on +10",
+ "/achievements/[engrave_up_10]/desc": "Enhance engraved gear to +10",
+ "/achievements/[gallery_full]/name": "Packed Gallery",
+ "/achievements/[gallery_full]/desc": "Fill every gallery spot with engraved gear",
+ "/achievements/[gallery_visit_10]/name": "Gallery Hopper",
+ "/achievements/[gallery_visit_10]/desc": "Visit 10 other smiths' galleries"
 }
