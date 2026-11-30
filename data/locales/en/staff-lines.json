@@ -219,5 +219,11 @@
  "/gallery/cat/arrive/#2": "Mrrow~ it's quieter here",
  "/gallery/cat/visit/#0": "Meow... {name}'s place",
  "/gallery/cat/visit/#1": "Hmph, our stands are softer",
- "/gallery/cat/visit/#2": "(pretends not to care, peeks anyway)"
+ "/gallery/cat/visit/#2": "(pretends not to care, peeks anyway)",
+ "/gallery/restMaid/mainSet/#0": "Main set complete! The mannequin looks like a real hero!",
+ "/gallery/restMaid/mainSet/#1": "Helm to boots, all set! I'll polish it up!",
+ "/gallery/restMaid/mainSet/#2": "Wow, this mannequin is the star of our gallery now!",
+ "/gallery/restButler/mainSet/#0": "The main set is complete. Splendid work.",
+ "/gallery/restButler/mainSet/#1": "Helm, armor, boots, weapon, shield… not a gap.",
+ "/gallery/restButler/mainSet/#2": "Even a royal knight would envy this mannequin."
 }

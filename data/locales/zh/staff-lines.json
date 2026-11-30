@@ -219,5 +219,11 @@
   "/gallery/cat/arrive/#2": "喵～這裡比較安靜喵",
   "/gallery/cat/visit/#0": "喵…是{name}的家喵",
   "/gallery/cat/visit/#1": "哼，我們的台座比較軟喵",
-  "/gallery/cat/visit/#2": "(假裝沒興趣偷偷看)"
+  "/gallery/cat/visit/#2": "(假裝沒興趣偷偷看)",
+  "/gallery/restMaid/mainSet/#0": "主套裝完成！人偶像真正的冒險者！",
+  "/gallery/restMaid/mainSet/#1": "從頭盔到鞋子都齊了！我會擦得亮晶晶！",
+  "/gallery/restMaid/mainSet/#2": "哇，這個人偶現在是展示室的主角了！",
+  "/gallery/restButler/mainSet/#0": "主套裝完美齊全了，太出色了。",
+  "/gallery/restButler/mainSet/#1": "頭盔、鎧甲、鞋子、武器、盾牌…毫無破綻。",
+  "/gallery/restButler/mainSet/#2": "這個人偶連王宮騎士都會羨慕。"
 }

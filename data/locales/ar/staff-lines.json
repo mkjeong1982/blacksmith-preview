@@ -219,5 +219,11 @@
  "/gallery/cat/arrive/#2": "مياو~ هنا أهدأ",
  "/gallery/cat/visit/#0": "مياو… بيت {name}",
  "/gallery/cat/visit/#1": "همف، منصاتنا أنعم",
- "/gallery/cat/visit/#2": "(يتظاهر بعدم الاهتمام ويختلس النظر)"
+ "/gallery/cat/visit/#2": "(يتظاهر بعدم الاهتمام ويختلس النظر)",
+ "/gallery/restMaid/mainSet/#0": "اكتملت المجموعة الرئيسية! الدمية تبدو كبطل حقيقي!",
+ "/gallery/restMaid/mainSet/#1": "من الخوذة حتى الحذاء، كل شيء جاهز! سألمّعه!",
+ "/gallery/restMaid/mainSet/#2": "واو، هذه الدمية نجمة معرضنا الآن!",
+ "/gallery/restButler/mainSet/#0": "اكتملت المجموعة الرئيسية على أكمل وجه. رائع.",
+ "/gallery/restButler/mainSet/#1": "خوذة ودرع وحذاء وسلاح وترس… بلا ثغرة.",
+ "/gallery/restButler/mainSet/#2": "حتى فارس القصر سيحسد هذه الدمية."
 }

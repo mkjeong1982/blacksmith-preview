@@ -219,5 +219,11 @@
  "/gallery/cat/arrive/#2": "にゃ～ここのほうが静かにゃ",
  "/gallery/cat/visit/#0": "にゃ…{name}の家かにゃ",
  "/gallery/cat/visit/#1": "ふん、うちの台のほうがふかふかにゃ",
- "/gallery/cat/visit/#2": "(興味ないふりでちらっと見る)"
+ "/gallery/cat/visit/#2": "(興味ないふりでちらっと見る)",
+ "/gallery/restMaid/mainSet/#0": "メインセット完成！マネキンが本物の冒険者みたい！",
+ "/gallery/restMaid/mainSet/#1": "兜から靴まで全部そろった！ピカピカに磨きますね！",
+ "/gallery/restMaid/mainSet/#2": "わあ、このマネキンが展示室の主役です！",
+ "/gallery/restButler/mainSet/#0": "メインセットが見事にそろいました。素晴らしい。",
+ "/gallery/restButler/mainSet/#1": "兜、鎧、靴、武器、盾…隙がありませんな。",
+ "/gallery/restButler/mainSet/#2": "このマネキンなら王宮の騎士も羨むでしょう。"
 }
