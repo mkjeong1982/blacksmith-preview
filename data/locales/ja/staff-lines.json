@@ -181,5 +181,13 @@
  "/gallery/restMaid/worn/#0": "現役の装備を展示なんて！自信満々ですね！",
  "/gallery/restMaid/worn/#1": "使ってる装備もピカピカに磨きますね！",
  "/gallery/restButler/worn/#0": "現役の装備をお飾りとは、自信がおありですな。",
- "/gallery/restButler/worn/#1": "使う装備をそのまま誇るとは、実に堂々としておられます。"
+ "/gallery/restButler/worn/#1": "使う装備をそのまま誇るとは、実に堂々としておられます。",
+ "/gallery/restMaid/dust/#0": "{item}、今日もピカピカ~!",
+ "/gallery/restMaid/dust/#1": "ホコリさん、どいてどいて! パタパタ~",
+ "/gallery/restMaid/dust/#2": "{item}のホコリ取り完了! きれい~",
+ "/gallery/restMaid/dust/#3": "そっとね、大事なものだから!",
+ "/gallery/restButler/wipe/#0": "ホコリ一粒も許しませんぞ。",
+ "/gallery/restButler/wipe/#1": "{item}、今日も輝いておりますな。",
+ "/gallery/restButler/wipe/#2": "白いハンカチに輝く装備。それが作法です。",
+ "/gallery/restButler/wipe/#3": "はぁ…息を吹きかけてもう一拭き。"
 }

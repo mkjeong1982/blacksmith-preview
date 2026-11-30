@@ -181,5 +181,13 @@
  "/gallery/restMaid/worn/#0": "تعرض عتادًا قيد الاستخدام؟ يا لها من ثقة!",
  "/gallery/restMaid/worn/#1": "سألمّع العتاد الذي يرتدونه أيضًا!",
  "/gallery/restButler/worn/#0": "عرض عتاد لا يزال في الخدمة… يا للثقة.",
- "/gallery/restButler/worn/#1": "التباهي بالعتاد المستخدم نفسه. جرأة حقًا."
+ "/gallery/restButler/worn/#1": "التباهي بالعتاد المستخدم نفسه. جرأة حقًا.",
+ "/gallery/restMaid/dust/#0": "{item} يلمع اليوم أيضًا~!",
+ "/gallery/restMaid/dust/#1": "ابتعد يا غبار! طق طق طق~",
+ "/gallery/restMaid/dust/#2": "انتهيت من نفض {item}! نظيف جدًا~",
+ "/gallery/restMaid/dust/#3": "بلطف، فهذه قطعة ثمينة!",
+ "/gallery/restButler/wipe/#0": "لن أسمح بذرة غبار واحدة.",
+ "/gallery/restButler/wipe/#1": "{item} يتألق اليوم أيضًا.",
+ "/gallery/restButler/wipe/#2": "منديل أبيض ومعدّة لامعة، هكذا الأصول.",
+ "/gallery/restButler/wipe/#3": "هاه… نفخة أخرى ومسحة أخيرة."
 }

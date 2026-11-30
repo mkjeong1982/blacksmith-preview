@@ -181,5 +181,13 @@
   "/gallery/restMaid/worn/#0": "連正在用的裝備都展示！好有自信！",
   "/gallery/restMaid/worn/#1": "穿著的裝備我也會擦得亮晶晶！",
   "/gallery/restButler/worn/#0": "展示現役裝備，真是自信滿滿。",
-  "/gallery/restButler/worn/#1": "把正在用的裝備拿來炫耀，實在氣派。"
+  "/gallery/restButler/worn/#1": "把正在用的裝備拿來炫耀，實在氣派。",
+  "/gallery/restMaid/dust/#0": "{item}，今天也亮晶晶~！",
+  "/gallery/restMaid/dust/#1": "灰塵快走開！啪啪啪~",
+  "/gallery/restMaid/dust/#2": "{item}除塵完成！好乾淨~",
+  "/gallery/restMaid/dust/#3": "輕輕的，這可是寶貝！",
+  "/gallery/restButler/wipe/#0": "一粒灰塵也不容許。",
+  "/gallery/restButler/wipe/#1": "{item}今天也閃閃發光。",
+  "/gallery/restButler/wipe/#2": "手帕要白，裝備要亮，這是規矩。",
+  "/gallery/restButler/wipe/#3": "呼…再哈口氣擦一遍。"
 }

@@ -181,5 +181,13 @@
  "/gallery/restMaid/worn/#0": "Showing gear that's still in use? So confident!",
  "/gallery/restMaid/worn/#1": "I'll polish the gear they wear too!",
  "/gallery/restButler/worn/#0": "Displaying gear still in service—such confidence.",
- "/gallery/restButler/worn/#1": "Showing off the very gear in use. Most bold."
+ "/gallery/restButler/worn/#1": "Showing off the very gear in use. Most bold.",
+ "/gallery/restMaid/dust/#0": "{item}, sparkly as ever~!",
+ "/gallery/restMaid/dust/#1": "Shoo, dust! Pat pat pat~",
+ "/gallery/restMaid/dust/#2": "{item}, all dusted! So clean~",
+ "/gallery/restMaid/dust/#3": "Gently now, this one's precious!",
+ "/gallery/restButler/wipe/#0": "Not a speck of dust shall remain.",
+ "/gallery/restButler/wipe/#1": "{item} gleams again today.",
+ "/gallery/restButler/wipe/#2": "White cloth, shining gear. As it should be.",
+ "/gallery/restButler/wipe/#3": "Hhh… one more breath and a polish."
 }
