@@ -10,7 +10,7 @@
   },
   "frameWidth": 80,
   "frameHeight": 120,
-  "frames": 12,
+  "frames": 15,
   "actions": {
     "walk": [
       0,
@@ -35,6 +35,11 @@
     "clean": [
       10,
       11
+    ],
+    "dustGear": [
+      12,
+      13,
+      14
     ]
   },
   "frameScale": {

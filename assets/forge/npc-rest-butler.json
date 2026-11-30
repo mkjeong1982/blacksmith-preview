@@ -10,7 +10,7 @@
   },
   "frameWidth": 80,
   "frameHeight": 120,
-  "frames": 14,
+  "frames": 17,
   "actions": {
     "walk": [
       0,
@@ -35,6 +35,11 @@
     "polishTool": [
       12,
       13
+    ],
+    "wipeGear": [
+      14,
+      15,
+      16
     ]
   }
 }
