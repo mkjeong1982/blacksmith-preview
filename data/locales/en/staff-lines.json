@@ -177,5 +177,9 @@
  "/gallery/restMaid/mainSet/#2": "Wow, this mannequin is the star of our gallery now!",
  "/gallery/restButler/mainSet/#0": "The main set is complete. Splendid work.",
  "/gallery/restButler/mainSet/#1": "Helm, armor, boots, weapon, shield… not a gap.",
- "/gallery/restButler/mainSet/#2": "Even a royal knight would envy this mannequin."
+ "/gallery/restButler/mainSet/#2": "Even a royal knight would envy this mannequin.",
+ "/gallery/restMaid/worn/#0": "Showing gear that's still in use? So confident!",
+ "/gallery/restMaid/worn/#1": "I'll polish the gear they wear too!",
+ "/gallery/restButler/worn/#0": "Displaying gear still in service—such confidence.",
+ "/gallery/restButler/worn/#1": "Showing off the very gear in use. Most bold."
 }

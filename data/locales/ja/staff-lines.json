@@ -149,7 +149,7 @@
  "/gallery/restMaid/visit/#1": "ふん、うちの棚のほうが輝いてます！",
  "/gallery/restMaid/visit/#2": "{name}さんの装備すてき…ちょっとだけ羨ましい",
  "/gallery/restButler/few/#0": "陳列棚が少々寂しいですな。刻印した装備をお待ちします。",
- "/gallery/restButler/few/#1": "刻印された装備のみお飾りできます。装備詳細で[刻印]を。",
+ "/gallery/restButler/few/#1": "刻印された装備のみお飾りできます。装備詳細で[刻印]を押してくださいませ。",
  "/gallery/restButler/few/#2": "空の台がご主人様をお待ちしております。",
  "/gallery/restButler/some/#0": "光沢は品格です。本日も丁寧に磨きます。",
  "/gallery/restButler/some/#1": "照明の角度を少し変えてみました。",
@@ -177,5 +177,9 @@
  "/gallery/restMaid/mainSet/#2": "わあ、このマネキンが展示室の主役です！",
  "/gallery/restButler/mainSet/#0": "メインセットが見事にそろいました。素晴らしい。",
  "/gallery/restButler/mainSet/#1": "兜、鎧、靴、武器、盾…隙がありませんな。",
- "/gallery/restButler/mainSet/#2": "このマネキンなら王宮の騎士も羨むでしょう。"
+ "/gallery/restButler/mainSet/#2": "このマネキンなら王宮の騎士も羨むでしょう。",
+ "/gallery/restMaid/worn/#0": "現役の装備を展示なんて！自信満々ですね！",
+ "/gallery/restMaid/worn/#1": "使ってる装備もピカピカに磨きますね！",
+ "/gallery/restButler/worn/#0": "現役の装備をお飾りとは、自信がおありですな。",
+ "/gallery/restButler/worn/#1": "使う装備をそのまま誇るとは、実に堂々としておられます。"
 }

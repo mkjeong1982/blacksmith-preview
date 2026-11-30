@@ -177,5 +177,9 @@
  "/gallery/restMaid/mainSet/#2": "واو، هذه الدمية نجمة معرضنا الآن!",
  "/gallery/restButler/mainSet/#0": "اكتملت المجموعة الرئيسية على أكمل وجه. رائع.",
  "/gallery/restButler/mainSet/#1": "خوذة ودرع وحذاء وسلاح وترس… بلا ثغرة.",
- "/gallery/restButler/mainSet/#2": "حتى فارس القصر سيحسد هذه الدمية."
+ "/gallery/restButler/mainSet/#2": "حتى فارس القصر سيحسد هذه الدمية.",
+ "/gallery/restMaid/worn/#0": "تعرض عتادًا قيد الاستخدام؟ يا لها من ثقة!",
+ "/gallery/restMaid/worn/#1": "سألمّع العتاد الذي يرتدونه أيضًا!",
+ "/gallery/restButler/worn/#0": "عرض عتاد لا يزال في الخدمة… يا للثقة.",
+ "/gallery/restButler/worn/#1": "التباهي بالعتاد المستخدم نفسه. جرأة حقًا."
 }
