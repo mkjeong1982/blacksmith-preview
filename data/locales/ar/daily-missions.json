@@ -27,5 +27,13 @@
  "/pool/[vaultGo]/name": "أرسل إلى الخزنة ×{n}",
  "/pool/[vaultGo]/desc": "دخول مجاني واحد! عتاد الخزنة، ربما؟",
  "/pool/[marketTrade]/name": "اشترِ أو بِع في السوق ×{n}",
- "/pool/[marketTrade]/desc": "اشترِ عرضًا، أو اعرض عتادك!"
+ "/pool/[marketTrade]/desc": "اشترِ عرضًا، أو اعرض عتادك!",
+ "/pool/[galleryGo]/name": "زر معرض المعدات {n} مرة",
+ "/pool/[galleryGo]/desc": "من الورشة أو زر تبويب المعدات!",
+ "/pool/[galleryLook]/name": "تجوّل في {n} معرض لحدّاد آخر",
+ "/pool/[galleryLook]/desc": "اضغط اسمًا في الترتيب ← [المعرض]!",
+ "/pool/[galleryPut]/name": "اعرض {n} قطعة في المعرض",
+ "/pool/[galleryPut]/desc": "مكان فارغ أو استبدال بأفضل، كلاهما يُحسب",
+ "/pool/[galleryEngrave]/name": "انقش {n} قطعة",
+ "/pool/[galleryEngrave]/desc": "انقش اسمك فترتفع فرصة التطوير أيضًا!"
 }

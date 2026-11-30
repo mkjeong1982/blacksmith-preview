@@ -735,6 +735,87 @@
       "goal": 10,
       "crystals": 10,
       "gate": "gallery"
+    },
+    {
+      "id": "gallery_put_1",
+      "name": "첫 전시품",
+      "desc": "전시실에 장비를 처음 진열해요",
+      "key": "galleryMost",
+      "goal": 1,
+      "crystals": 5,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_put_5",
+      "name": "제법 볼만한데?",
+      "desc": "전시실에 장비 5개 진열하기",
+      "key": "galleryMost",
+      "goal": 5,
+      "crystals": 10,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_put_10",
+      "name": "작은 박물관",
+      "desc": "전시실에 장비 10개 진열하기",
+      "key": "galleryMost",
+      "goal": 10,
+      "crystals": 15,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_main",
+      "name": "마네킹 완전 무장",
+      "desc": "메인 세트 5칸을 모두 채우기",
+      "key": "galleryMain",
+      "goal": 1,
+      "crystals": 10,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_main_7",
+      "name": "번쩍이는 마네킹",
+      "desc": "메인 세트를 모두 +7 이상으로",
+      "key": "galleryMainLv",
+      "goal": 7,
+      "crystals": 20,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_main_10",
+      "name": "뽐내기의 끝판왕",
+      "desc": "메인 세트를 모두 +10으로",
+      "key": "galleryMainLv",
+      "goal": 10,
+      "crystals": 40,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_trinket",
+      "name": "반짝반짝 장신구",
+      "desc": "전시대에 장신구를 진열해요",
+      "key": "galleryTrinket",
+      "goal": 1,
+      "crystals": 5,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_visit_30",
+      "name": "전시실 순례자",
+      "desc": "다른 대장장이 전시실 30곳 구경하기",
+      "key": "galleryVisits",
+      "goal": 30,
+      "crystals": 15,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_visit_100",
+      "name": "전시실 감정사",
+      "desc": "다른 대장장이 전시실 100곳 구경하기",
+      "key": "galleryVisits",
+      "goal": 100,
+      "crystals": 25,
+      "gate": "gallery"
     }
   ]
 }

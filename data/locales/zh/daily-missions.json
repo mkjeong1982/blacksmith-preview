@@ -27,5 +27,13 @@
  "/pool/[vaultGo]/name": "派往被遺忘的寶庫{n}次",
  "/pool/[vaultGo]/desc": "免費入場一次！說不定有寶庫裝備？",
  "/pool/[marketTrade]/name": "在交易所買或賣{n}次",
- "/pool/[marketTrade]/desc": "買商品、上架自己的裝備都算！"
+ "/pool/[marketTrade]/desc": "買商品、上架自己的裝備都算！",
+ "/pool/[galleryGo]/name": "逛裝備展示室{n}次",
+ "/pool/[galleryGo]/desc": "從工坊[裝備展示室]或裝備分頁按鈕進入！",
+ "/pool/[galleryLook]/name": "參觀其他鐵匠的展示室{n}處",
+ "/pool/[galleryLook]/desc": "在排行榜點名字→[參觀展示室]！",
+ "/pool/[galleryPut]/name": "在展示室陳列{n}件裝備",
+ "/pool/[galleryPut]/desc": "放進空位或換成更好的都可以",
+ "/pool/[galleryEngrave]/name": "刻印{n}件裝備",
+ "/pool/[galleryEngrave]/desc": "刻上名字，強化成功率也會提升！"
 }

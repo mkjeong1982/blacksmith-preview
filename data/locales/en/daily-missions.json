@@ -27,5 +27,13 @@
  "/pool/[vaultGo]/name": "Send {n} to the Forgotten Vault",
  "/pool/[vaultGo]/desc": "One free entry! Vault gear, maybe?",
  "/pool/[marketTrade]/name": "Buy or sell {n} on the market",
- "/pool/[marketTrade]/desc": "Buy a listing, or list your own gear!"
+ "/pool/[marketTrade]/desc": "Buy a listing, or list your own gear!",
+ "/pool/[galleryGo]/name": "Visit the gear gallery {n} time",
+ "/pool/[galleryGo]/desc": "From the Forge or the Gear tab button!",
+ "/pool/[galleryLook]/name": "Tour {n} other smith's gallery",
+ "/pool/[galleryLook]/desc": "Tap a name in the ranking → [Gallery]!",
+ "/pool/[galleryPut]/name": "Put {n} gear on display",
+ "/pool/[galleryPut]/desc": "An empty spot, or swap in a better one!",
+ "/pool/[galleryEngrave]/name": "Engrave {n} gear",
+ "/pool/[galleryEngrave]/desc": "Carve your name — enhance odds go up too!"
 }

@@ -27,5 +27,13 @@
  "/pool/[vaultGo]/name": "忘れられた宝物庫に{n}回送る",
  "/pool/[vaultGo]/desc": "無料入場で一回！宝物庫の装備が出るかも？",
  "/pool/[marketTrade]/name": "取引所で{n}回買うか売る",
- "/pool/[marketTrade]/desc": "出品を買っても、自分の装備を出してもOK！"
+ "/pool/[marketTrade]/desc": "出品を買っても、自分の装備を出してもOK！",
+ "/pool/[galleryGo]/name": "装備展示室に{n}回立ち寄る",
+ "/pool/[galleryGo]/desc": "工房の[装備展示室]か装備タブのボタンから!",
+ "/pool/[galleryLook]/name": "ほかの鍛冶屋の展示室を{n}か所見学",
+ "/pool/[galleryLook]/desc": "ランキングで名前をタップ→[展示室見学]!",
+ "/pool/[galleryPut]/name": "展示室に装備を{n}個飾る",
+ "/pool/[galleryPut]/desc": "空き枠でも、もっと良い装備との入替でもOK",
+ "/pool/[galleryEngrave]/name": "装備を{n}個刻印する",
+ "/pool/[galleryEngrave]/desc": "名前を刻むと強化成功率もアップ!"
 }
