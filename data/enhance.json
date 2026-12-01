@@ -21,6 +21,8 @@
   ],
   "engraveBonusPp": 2,
   "engraveCost": 10,
+  "engraveCosts": [5, 20, 50],
+  "engraveBands": [20, 50],
   "materialBonusPerLevel": 0.4,
   "materialBonusCap": 20,
   "multipliers": [
