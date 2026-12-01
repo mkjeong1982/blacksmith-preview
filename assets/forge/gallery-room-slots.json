@@ -10,7 +10,8 @@
     "groupMain": "five parts of one central mannequin set",
     "node": "index into walk.nodes, at the walkable approach to this item",
     "anchor": "center uses x/y as box center; bottom uses x/y as box bottom",
-    "surfaceY": "visible stand top or hanging hook contact in source-image pixels"
+    "surfaceY": "visible stand top or hanging hook contact in source-image pixels",
+    "props": "front occluder atlas frames use room-image pixel coordinates, with footY for depth sorting"
   },
   "slots": [
     {
@@ -48,30 +49,35 @@
       "group": "main",
       "kind": "boots",
       "x": 384,
-      "y": 704,
-      "w": 92,
-      "h": 74,
+      "y": 722,
+      "w": 90,
+      "h": 68,
       "rot": 0,
       "footX": 384,
-      "footY": 704,
+      "footY": 722,
       "node": 7,
       "anchor": "bottom",
-      "surfaceY": 704
+      "surfaceY": 722
     },
     {
       "i": 3,
       "group": "main",
       "kind": "weapon",
       "x": 254,
-      "y": 515,
+      "y": 520,
       "w": 102,
       "h": 170,
       "rot": 0,
       "footX": 254,
-      "footY": 452,
+      "footY": 460,
       "node": 3,
       "anchor": "center",
-      "surfaceY": 452
+      "surfaceY": 460,
+      "clasps": [
+        462,
+        574
+      ],
+      "socketY": 614
     },
     {
       "i": 4,
@@ -90,45 +96,45 @@
     },
     {
       "i": 5,
-      "kind": "any",
-      "x": 384,
-      "y": 736,
-      "w": 82,
-      "h": 64,
+      "kind": "necklace",
+      "x": 252,
+      "y": 710,
+      "w": 80,
+      "h": 70,
       "rot": 0,
-      "footX": 384,
-      "footY": 736,
-      "node": 7,
-      "anchor": "bottom",
-      "surfaceY": 736
+      "footX": 252,
+      "footY": 738,
+      "node": 6,
+      "anchor": "center",
+      "surfaceY": 738
     },
     {
       "i": 6,
-      "kind": "any",
-      "x": 254,
-      "y": 736,
-      "w": 92,
-      "h": 72,
+      "kind": "ring",
+      "x": 515,
+      "y": 710,
+      "w": 70,
+      "h": 60,
       "rot": 0,
-      "footX": 254,
-      "footY": 736,
-      "node": 6,
-      "anchor": "bottom",
-      "surfaceY": 736
+      "footX": 515,
+      "footY": 739,
+      "node": 8,
+      "anchor": "center",
+      "surfaceY": 739
     },
     {
       "i": 7,
       "kind": "any",
-      "x": 515,
-      "y": 736,
-      "w": 92,
-      "h": 72,
+      "x": 384,
+      "y": 222,
+      "w": 100,
+      "h": 46,
       "rot": 0,
-      "footX": 515,
-      "footY": 736,
-      "node": 8,
+      "footX": 384,
+      "footY": 222,
+      "node": 22,
       "anchor": "bottom",
-      "surfaceY": 736
+      "surfaceY": 222
     },
     {
       "i": 8,
@@ -432,6 +438,10 @@
       {
         "x": 548,
         "y": 1130
+      },
+      {
+        "x": 384,
+        "y": 330
       }
     ],
     "links": [
@@ -522,8 +532,170 @@
       [
         19,
         9
+      ],
+      [
+        1,
+        22
       ]
     ]
   },
-  "_note": "// 임시: ART337 1~4단계 방의 공통 받침/진열장 좌표 20칸과 실제 바닥 점유 블록 5개를 실측. 현행 코드의 메인 장비 fit 및 walk 활용은 별도 코드 작업 대상."
+  "_note": "// 임시: ART338 1~4단계 방의 앞가림 조각과 섬 목걸이·신발·반지 받침, 뒷벽 칸을 실측. 현행 코드의 새 kind 및 props/walk 배선은 별도 코드 작업 대상.",
+  "props": [
+    {
+      "id": "cabinet-tl",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 452
+      },
+      "x": 42,
+      "y": 12,
+      "footY": 464
+    },
+    {
+      "id": "cabinet-tr",
+      "frame": {
+        "x": 164,
+        "y": 0,
+        "w": 164,
+        "h": 452
+      },
+      "x": 562,
+      "y": 12,
+      "footY": 464
+    },
+    {
+      "id": "cabinet-bl",
+      "frame": {
+        "x": 328,
+        "y": 0,
+        "w": 164,
+        "h": 490
+      },
+      "x": 42,
+      "y": 748,
+      "footY": 1238
+    },
+    {
+      "id": "cabinet-br",
+      "frame": {
+        "x": 492,
+        "y": 0,
+        "w": 164,
+        "h": 490
+      },
+      "x": 562,
+      "y": 748,
+      "footY": 1238
+    },
+    {
+      "id": "rack",
+      "frame": {
+        "x": 0,
+        "y": 490,
+        "w": 94,
+        "h": 305
+      },
+      "x": 208,
+      "y": 382,
+      "footY": 684
+    },
+    {
+      "id": "mannequin",
+      "frame": {
+        "x": 94,
+        "y": 490,
+        "w": 159,
+        "h": 319
+      },
+      "x": 305,
+      "y": 393,
+      "footY": 711
+    },
+    {
+      "id": "shield-stand",
+      "frame": {
+        "x": 253,
+        "y": 490,
+        "w": 121,
+        "h": 195
+      },
+      "x": 452,
+      "y": 493,
+      "footY": 684
+    },
+    {
+      "id": "island-front",
+      "frame": {
+        "x": 374,
+        "y": 490,
+        "w": 403,
+        "h": 134
+      },
+      "x": 183,
+      "y": 683,
+      "footY": 816
+    },
+    {
+      "id": "wall-shelf",
+      "frame": {
+        "x": 374,
+        "y": 624,
+        "w": 238,
+        "h": 55
+      },
+      "x": 265,
+      "y": 211,
+      "footY": 266
+    },
+    {
+      "id": "rack-clasp-top",
+      "frame": {
+        "x": 612,
+        "y": 624,
+        "w": 46,
+        "h": 24
+      },
+      "x": 232,
+      "y": 452,
+      "footY": 684
+    },
+    {
+      "id": "rack-clasp-bottom",
+      "frame": {
+        "x": 658,
+        "y": 624,
+        "w": 46,
+        "h": 24
+      },
+      "x": 232,
+      "y": 566,
+      "footY": 684
+    },
+    {
+      "id": "rack-socket",
+      "frame": {
+        "x": 704,
+        "y": 624,
+        "w": 27,
+        "h": 30
+      },
+      "x": 241,
+      "y": 610,
+      "footY": 684
+    },
+    {
+      "id": "shield-lip",
+      "frame": {
+        "x": 731,
+        "y": 624,
+        "w": 81,
+        "h": 29
+      },
+      "x": 455,
+      "y": 628,
+      "footY": 684
+    }
+  ]
 }
