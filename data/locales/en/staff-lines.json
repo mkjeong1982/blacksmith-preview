@@ -189,5 +189,11 @@
  "/gallery/restButler/wipe/#0": "Not a speck of dust shall remain.",
  "/gallery/restButler/wipe/#1": "{item} gleams again today.",
  "/gallery/restButler/wipe/#2": "White cloth, shining gear. As it should be.",
- "/gallery/restButler/wipe/#3": "Hhh… one more breath and a polish."
+ "/gallery/restButler/wipe/#3": "Hhh… one more breath and a polish.",
+ "/gallery/restMaid/setDone/#0": "The full set! {set} looks amazing!",
+ "/gallery/restMaid/setDone/#1": "Wow, all of {set} together! I'll polish it up!",
+ "/gallery/restMaid/setDone/#2": "{set} complete — the mannequin looks like a knight!",
+ "/gallery/restButler/setDone/#0": "You've gathered all of {set}. A fine display.",
+ "/gallery/restButler/setDone/#1": "{set} complete. The room's class just rose.",
+ "/gallery/restButler/setDone/#2": "Indeed, {set} all together is a sight to behold."
 }

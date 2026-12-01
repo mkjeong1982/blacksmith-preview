@@ -189,5 +189,11 @@
  "/gallery/restButler/wipe/#0": "لن أسمح بذرة غبار واحدة.",
  "/gallery/restButler/wipe/#1": "{item} يتألق اليوم أيضًا.",
  "/gallery/restButler/wipe/#2": "منديل أبيض ومعدّة لامعة، هكذا الأصول.",
- "/gallery/restButler/wipe/#3": "هاه… نفخة أخرى ومسحة أخيرة."
+ "/gallery/restButler/wipe/#3": "هاه… نفخة أخرى ومسحة أخيرة.",
+ "/gallery/restMaid/setDone/#0": "اكتملت المجموعة! {set} رائعة جدًا!",
+ "/gallery/restMaid/setDone/#1": "واو، {set} كلها معًا! سألمّعها جيدًا!",
+ "/gallery/restMaid/setDone/#2": "{set} كاملة، المجسّم يبدو كفارس!",
+ "/gallery/restButler/setDone/#0": "جمعتَ {set} كلها. عرض بديع.",
+ "/gallery/restButler/setDone/#1": "اكتملت {set}. ارتقى ذوق المعرض.",
+ "/gallery/restButler/setDone/#2": "حقًا، {set} مجتمعة مشهد يستحق النظر."
 }

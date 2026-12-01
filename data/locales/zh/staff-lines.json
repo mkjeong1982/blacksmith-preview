@@ -189,5 +189,11 @@
   "/gallery/restButler/wipe/#0": "一粒灰塵也不容許。",
   "/gallery/restButler/wipe/#1": "{item}今天也閃閃發光。",
   "/gallery/restButler/wipe/#2": "手帕要白，裝備要亮，這是規矩。",
-  "/gallery/restButler/wipe/#3": "呼…再哈口氣擦一遍。"
+  "/gallery/restButler/wipe/#3": "呼…再哈口氣擦一遍。",
+  "/gallery/restMaid/setDone/#0": "整套湊齊了!{set}好帥!",
+  "/gallery/restMaid/setDone/#1": "哇,{set}全員到齊!我來擦得亮晶晶!",
+  "/gallery/restMaid/setDone/#2": "{set}完成了,人偶好像騎士大人!",
+  "/gallery/restButler/setDone/#0": "您已集齊{set}。真是出色的陳列。",
+  "/gallery/restButler/setDone/#1": "{set}完成了。品味又提升一層。",
+  "/gallery/restButler/setDone/#2": "果然,{set}齊聚一堂真是壯觀。"
 }

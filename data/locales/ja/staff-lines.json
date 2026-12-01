@@ -189,5 +189,11 @@
  "/gallery/restButler/wipe/#0": "ホコリ一粒も許しませんぞ。",
  "/gallery/restButler/wipe/#1": "{item}、今日も輝いておりますな。",
  "/gallery/restButler/wipe/#2": "白いハンカチに輝く装備。それが作法です。",
- "/gallery/restButler/wipe/#3": "はぁ…息を吹きかけてもう一拭き。"
+ "/gallery/restButler/wipe/#3": "はぁ…息を吹きかけてもう一拭き。",
+ "/gallery/restMaid/setDone/#0": "セットそろいました!{set}、すてきです!",
+ "/gallery/restMaid/setDone/#1": "わあ、{set}が勢ぞろい!ピカピカに磨きますね!",
+ "/gallery/restMaid/setDone/#2": "{set}完成なんて、マネキンが騎士さまみたい!",
+ "/gallery/restButler/setDone/#0": "{set}をすべておそろえになりましたね。見事な展示です。",
+ "/gallery/restButler/setDone/#1": "{set}の完成ですね。格がぐっと上がりました。",
+ "/gallery/restButler/setDone/#2": "なるほど、{set}がそろうと壮観ですな。"
 }
