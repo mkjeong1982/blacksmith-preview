@@ -341,16 +341,80 @@
     "모양 잡혀 간다, 잡혀 가~"
   ],
   "suggest": {
-    "gearNew": [
-      "{adventurer}한테 줄 {item}을 만들어 볼까?",
-      "{adventurer}, 아직 맨몸이던데… {item} 하나 만들어 줄까?",
-      "{adventurer}한테 {item}이 있으면 든든하겠는데!"
-    ],
-    "gear": [
-      "{adventurer}의 장비가 좀 낡았던데… {item}으로 새로 만들어 줄까?",
-      "{adventurer}한테 {item}을 만들어 주면 훨씬 세지겠지?",
-      "{item}이라면 {adventurer}이 좋아하겠다! 만들어 볼까?"
-    ],
+    "gearNew": {
+      "right": [
+        "{adventurer}, 빈손으로 나가던데… {item} 하나 쥐여 줄까?",
+        "{adventurer}한테 무기가 없더라! {item}을 만들어 볼까?",
+        "맨주먹으로 싸우는 건 좀… {adventurer}한테 {item} 어때?"
+      ],
+      "armor": [
+        "{adventurer}, 아직 맨몸이던데… {item} 하나 만들어 줄까?",
+        "{adventurer}이 갑옷도 없이 다니더라! {item} 어때?",
+        "맨몸으로 파견이라니… {adventurer}한테 {item}을 입혀 주자!"
+      ],
+      "helm": [
+        "{adventurer}, 머리가 허전하던데… {item} 하나 만들어 줄까?",
+        "{adventurer}이 투구도 없이 다니더라! {item} 어때?",
+        "머리는 지켜야지! {adventurer}한테 {item}을 씌워 주자!"
+      ],
+      "left": [
+        "{adventurer}, 막을 게 없던데… {item} 하나 들려 줄까?",
+        "{adventurer}한테 방패가 없더라! {item}을 만들어 볼까?",
+        "한 손이 비어 있던데… {adventurer}한테 {item} 어때?"
+      ],
+      "boots": [
+        "{adventurer}, 맨발로 다니던데… {item} 하나 만들어 줄까?",
+        "발 아프겠다! {adventurer}한테 {item}을 신겨 주자!",
+        "{adventurer}이 신발도 없이 나가더라! {item} 어때?"
+      ],
+      "ring": [
+        "{adventurer}, 손가락이 허전하던데… {item} 어때?",
+        "{adventurer}한테 반지가 없더라! {item}을 만들어 볼까?",
+        "꾸민 게 하나도 없던데… {adventurer}한테 {item} 하나!"
+      ],
+      "amulet": [
+        "{adventurer}, 목이 허전하던데… {item} 어때?",
+        "{adventurer}한테 목걸이가 없더라! {item}을 만들어 볼까?",
+        "꾸민 게 하나도 없던데… {adventurer}한테 {item} 하나!"
+      ]
+    },
+    "gear": {
+      "right": [
+        "{adventurer} 무기가 무뎌 보이던데… {item}으로 바꿔 줄까?",
+        "{adventurer} 무기, 영 시원찮던데! {item} 어때?",
+        "{item}이라면 {adventurer} 손에 딱일 텐데! 만들어 볼까?"
+      ],
+      "armor": [
+        "{adventurer} 갑옷이 많이 낡았던데… {item}으로 새로 만들어 줄까?",
+        "{adventurer} 갑옷, 별로인 것 같던데… {item} 어때?",
+        "{adventurer} 갑옷이 허름하던데! {item}을 만들어 주자!"
+      ],
+      "helm": [
+        "{adventurer} 투구가 영 시원찮던데… {item}으로 바꿔 줄까?",
+        "{adventurer} 투구, 찌그러졌던데! {item} 어때?",
+        "{item}이라면 {adventurer} 머리가 든든하겠다! 만들어 볼까?"
+      ],
+      "left": [
+        "{adventurer} 방패가 너덜너덜하던데… {item}으로 바꿔 줄까?",
+        "{adventurer} 방패, 금 간 것 같던데! {item} 어때?",
+        "{item}이라면 {adventurer}이 더 잘 막겠지? 만들어 볼까?"
+      ],
+      "boots": [
+        "{adventurer} 신발 밑창이 닳았던데… {item}으로 바꿔 줄까?",
+        "{adventurer} 신발, 다 해졌던데! {item} 어때?",
+        "{item}이라면 {adventurer} 발걸음이 가볍겠다! 만들어 볼까?"
+      ],
+      "ring": [
+        "{adventurer} 반지가 좀 흐릿하던데… {item}으로 바꿔 줄까?",
+        "{adventurer}한테 더 좋은 반지를! {item} 어때?",
+        "{item}이라면 {adventurer} 손이 반짝반짝! 만들어 볼까?"
+      ],
+      "amulet": [
+        "{adventurer} 목걸이가 좀 밋밋하던데… {item}으로 바꿔 줄까?",
+        "{adventurer}한테 더 좋은 목걸이를! {item} 어때?",
+        "{item}이라면 {adventurer}이 좋아하겠다! 만들어 볼까?"
+      ]
+    },
     "order": [
       "맡은 {item}, 지금 바로 만들어 볼까?",
       "{item} 기다리는 손님이 있었지! 시작해 볼까?",
@@ -365,7 +429,8 @@
       "재료 넉넉하네, {item} 하나 뽑아 볼까!",
       "{item} 잘 팔리던데… 하나 만들어 둘까?",
       "모루가 놀고 있네! {item}이라도 만들어 볼까?"
-    ]
+    ],
+    "_doc551": "WP551 (임시): gearNew / gear 는 부위별(right 무기 · armor 갑옷 · helm 투구 · left 방패 · boots 신발 · ring 반지 · amulet 목걸이) — 빈 칸이면 gearNew(그 부위가 빈 말: '맨몸'은 갑옷 칸만), 차 있으면 gear(그 부위 이름이 든 말). 옛 배열도 읽힘."
   },
   "_doc298": "WP173 298 (임시): working = 제작 중 작업 공간 혼잣말, suggest = 한가할 때 제작 제안({adventurer}·{item}, 받침 조사는 이/을/은/과/으로 형태로 — fillWord가 맞춤). WP173 323: orderFirst = 맡은 의뢰를 아직 시작 안 했을 때(그 장비만 권함).",
   "royalVisit": [
