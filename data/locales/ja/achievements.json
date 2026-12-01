@@ -176,7 +176,7 @@
  "/achievements/[engrave_up_10]/name": "名にかけて+10",
  "/achievements/[engrave_up_10]/desc": "刻印した装備を+10まで強化",
  "/achievements/[gallery_full]/name": "満員の展示室",
- "/achievements/[gallery_full]/desc": "展示室の枠を刻印装備で全部埋める",
+ "/achievements/[gallery_full]/desc": "20枠すべてを+7以上で埋める",
  "/achievements/[gallery_visit_10]/name": "展示室めぐり",
  "/achievements/[gallery_visit_10]/desc": "他の鍛冶屋の展示室を10か所見る",
  "/achievements/[gallery_put_1]/name": "はじめての展示品",
@@ -184,7 +184,7 @@
  "/achievements/[gallery_put_5]/name": "なかなかの眺め",
  "/achievements/[gallery_put_5]/desc": "装備を5個飾る",
  "/achievements/[gallery_put_10]/name": "小さな博物館",
- "/achievements/[gallery_put_10]/desc": "装備を10個飾る",
+ "/achievements/[gallery_put_10]/desc": "+7以上の装備を10個飾る",
  "/achievements/[gallery_main]/name": "マネキン完全武装",
  "/achievements/[gallery_main]/desc": "メインセット5枠をすべて埋める",
  "/achievements/[gallery_main_7]/name": "輝くマネキン",
@@ -196,5 +196,13 @@
  "/achievements/[gallery_visit_30]/name": "展示室巡礼者",
  "/achievements/[gallery_visit_30]/desc": "ほかの展示室を30か所見学",
  "/achievements/[gallery_visit_100]/name": "展示室鑑定士",
- "/achievements/[gallery_visit_100]/desc": "ほかの展示室を100か所見学"
+ "/achievements/[gallery_visit_100]/desc": "ほかの展示室を100か所見学",
+ "/achievements/[gallery_rare_5]/name": "宝物庫クラス",
+ "/achievements/[gallery_rare_5]/desc": "Ⅴ等級以上かレア装備を5個飾る",
+ "/achievements/[gallery_plus10_5]/name": "キラッキラ展示棚",
+ "/achievements/[gallery_plus10_5]/desc": "+10の装備を5個飾る",
+ "/achievements/[gallery_unique]/name": "サーバーに一つだけ",
+ "/achievements/[gallery_unique]/desc": "「サーバー唯一!」の装備を飾る",
+ "/achievements/[gallery_value]/name": "お宝ざくざく展示室",
+ "/achievements/[gallery_value]/desc": "展示の価値でクリスタル500個超え"
 }

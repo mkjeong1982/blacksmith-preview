@@ -176,7 +176,7 @@
   "/achievements/[engrave_up_10]/name": "以名為誓+10",
   "/achievements/[engrave_up_10]/desc": "將刻印裝備強化到+10",
   "/achievements/[gallery_full]/name": "滿滿的展示室",
-  "/achievements/[gallery_full]/desc": "用刻印裝備填滿展示室所有格子",
+  "/achievements/[gallery_full]/desc": "20格全放+7以上裝備",
   "/achievements/[gallery_visit_10]/name": "展示室巡禮",
   "/achievements/[gallery_visit_10]/desc": "參觀10間其他鐵匠的展示室",
   "/achievements/[gallery_put_1]/name": "第一件展品",
@@ -184,7 +184,7 @@
   "/achievements/[gallery_put_5]/name": "還挺像樣的",
   "/achievements/[gallery_put_5]/desc": "陳列5件裝備",
   "/achievements/[gallery_put_10]/name": "小小博物館",
-  "/achievements/[gallery_put_10]/desc": "陳列10件裝備",
+  "/achievements/[gallery_put_10]/desc": "陳列10件+7以上的裝備",
   "/achievements/[gallery_main]/name": "人台全副武裝",
   "/achievements/[gallery_main]/desc": "填滿主套裝5格",
   "/achievements/[gallery_main_7]/name": "閃亮人台",
@@ -196,5 +196,13 @@
   "/achievements/[gallery_visit_30]/name": "展示室巡禮者",
   "/achievements/[gallery_visit_30]/desc": "參觀30處其他展示室",
   "/achievements/[gallery_visit_100]/name": "展示室鑑賞家",
-  "/achievements/[gallery_visit_100]/desc": "參觀100處其他展示室"
+  "/achievements/[gallery_visit_100]/desc": "參觀100處其他展示室",
+  "/achievements/[gallery_rare_5]/name": "寶庫等級",
+  "/achievements/[gallery_rare_5]/desc": "陳列5件Ⅴ級以上或稀有裝備",
+  "/achievements/[gallery_plus10_5]/name": "閃閃發光展示櫃",
+  "/achievements/[gallery_plus10_5]/desc": "陳列5件+10裝備",
+  "/achievements/[gallery_unique]/name": "全伺服器唯一",
+  "/achievements/[gallery_unique]/desc": "陳列一件「伺服器唯一!」裝備",
+  "/achievements/[gallery_value]/name": "價值連城展示室",
+  "/achievements/[gallery_value]/desc": "展示品總價值超過水晶500個"
 }

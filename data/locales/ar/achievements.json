@@ -176,7 +176,7 @@
  "/achievements/[engrave_up_10]/name": "باسمي حتى +10",
  "/achievements/[engrave_up_10]/desc": "طوّر عتادًا منقوشًا حتى +10",
  "/achievements/[gallery_full]/name": "معرض ممتلئ",
- "/achievements/[gallery_full]/desc": "املأ كل خانات المعرض بعتاد منقوش",
+ "/achievements/[gallery_full]/desc": "املأ 20 خانة بعتاد +7 فأعلى",
  "/achievements/[gallery_visit_10]/name": "زائر المعارض",
  "/achievements/[gallery_visit_10]/desc": "زر معارض 10 حدادين آخرين",
  "/achievements/[gallery_put_1]/name": "أول معروضة",
@@ -184,7 +184,7 @@
  "/achievements/[gallery_put_5]/name": "ليس سيئًا أبدًا",
  "/achievements/[gallery_put_5]/desc": "اعرض 5 قطع",
  "/achievements/[gallery_put_10]/name": "متحف صغير",
- "/achievements/[gallery_put_10]/desc": "اعرض 10 قطع",
+ "/achievements/[gallery_put_10]/desc": "اعرض 10 قطع بمستوى +7 أو أعلى",
  "/achievements/[gallery_main]/name": "مانيكان مدجّج",
  "/achievements/[gallery_main]/desc": "املأ أماكن الطقم الرئيسي الخمسة",
  "/achievements/[gallery_main_7]/name": "مانيكان لامع",
@@ -196,5 +196,13 @@
  "/achievements/[gallery_visit_30]/name": "حاجّ المعارض",
  "/achievements/[gallery_visit_30]/desc": "زر 30 معرضًا آخر",
  "/achievements/[gallery_visit_100]/name": "خبير المعارض",
- "/achievements/[gallery_visit_100]/desc": "زر 100 معرض آخر"
+ "/achievements/[gallery_visit_100]/desc": "زر 100 معرض آخر",
+ "/achievements/[gallery_rare_5]/name": "كنز حقيقي",
+ "/achievements/[gallery_rare_5]/desc": "اعرض 5 قطع نادرة أو من الرتبة Ⅴ فأعلى",
+ "/achievements/[gallery_plus10_5]/name": "واجهة تلمع",
+ "/achievements/[gallery_plus10_5]/desc": "اعرض 5 قطع بمستوى +10",
+ "/achievements/[gallery_unique]/name": "الوحيدة في الخادم",
+ "/achievements/[gallery_unique]/desc": "اعرض قطعة \"الوحيد على الخادم!\"",
+ "/achievements/[gallery_value]/name": "متحف لا يقدّر بثمن",
+ "/achievements/[gallery_value]/desc": "اجعل قيمة المعروضات تتجاوز 500 كريستال"
 }

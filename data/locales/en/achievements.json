@@ -176,7 +176,7 @@
  "/achievements/[engrave_up_10]/name": "My Name on +10",
  "/achievements/[engrave_up_10]/desc": "Enhance engraved gear to +10",
  "/achievements/[gallery_full]/name": "Packed Gallery",
- "/achievements/[gallery_full]/desc": "Fill every gallery spot with engraved gear",
+ "/achievements/[gallery_full]/desc": "Fill all 20 spots with +7 gear",
  "/achievements/[gallery_visit_10]/name": "Gallery Hopper",
  "/achievements/[gallery_visit_10]/desc": "Visit 10 other smiths' galleries",
  "/achievements/[gallery_put_1]/name": "First Exhibit",
@@ -184,7 +184,7 @@
  "/achievements/[gallery_put_5]/name": "Not Bad At All",
  "/achievements/[gallery_put_5]/desc": "Display 5 pieces of gear",
  "/achievements/[gallery_put_10]/name": "Tiny Museum",
- "/achievements/[gallery_put_10]/desc": "Display 10 pieces of gear",
+ "/achievements/[gallery_put_10]/desc": "Display 10 pieces at +7 or higher",
  "/achievements/[gallery_main]/name": "Fully Armed Mannequin",
  "/achievements/[gallery_main]/desc": "Fill all 5 main set spots",
  "/achievements/[gallery_main_7]/name": "Shining Mannequin",
@@ -196,5 +196,13 @@
  "/achievements/[gallery_visit_30]/name": "Gallery Pilgrim",
  "/achievements/[gallery_visit_30]/desc": "Visit 30 other smiths' galleries",
  "/achievements/[gallery_visit_100]/name": "Gallery Connoisseur",
- "/achievements/[gallery_visit_100]/desc": "Visit 100 other smiths' galleries"
+ "/achievements/[gallery_visit_100]/desc": "Visit 100 other smiths' galleries",
+ "/achievements/[gallery_rare_5]/name": "Treasure Vault Vibes",
+ "/achievements/[gallery_rare_5]/desc": "Display 5 rare or tier Ⅴ+ pieces",
+ "/achievements/[gallery_plus10_5]/name": "Blinding Showcase",
+ "/achievements/[gallery_plus10_5]/desc": "Display 5 pieces at +10",
+ "/achievements/[gallery_unique]/name": "One of a Kind",
+ "/achievements/[gallery_unique]/desc": "Display an \"Only one on server!\" piece",
+ "/achievements/[gallery_value]/name": "Priceless Museum",
+ "/achievements/[gallery_value]/desc": "Display worth 500+ crystals"
 }

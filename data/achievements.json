@@ -721,10 +721,10 @@
     {
       "id": "gallery_full",
       "name": "꽉 찬 전시실",
-      "desc": "전시실 칸을 각인 장비로 모두 채우기",
-      "key": "galleryFull",
+      "desc": "20칸 전부 +7 이상 장비로 채우기",
+      "key": "galleryFull7",
       "goal": 1,
-      "crystals": 20,
+      "crystals": 40,
       "gate": "gallery"
     },
     {
@@ -757,10 +757,10 @@
     {
       "id": "gallery_put_10",
       "name": "작은 박물관",
-      "desc": "전시실에 장비 10개 진열하기",
-      "key": "galleryMost",
+      "desc": "전시실에 +7 이상 장비 10개 진열하기",
+      "key": "galleryPlus7",
       "goal": 10,
-      "crystals": 15,
+      "crystals": 20,
       "gate": "gallery"
     },
     {
@@ -788,6 +788,42 @@
       "key": "galleryMainLv",
       "goal": 10,
       "crystals": 40,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_rare_5",
+      "name": "보물 창고급",
+      "desc": "Ⅴ등급 이상이나 레어 장비 5개 진열하기",
+      "key": "galleryRare",
+      "goal": 5,
+      "crystals": 20,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_plus10_5",
+      "name": "번쩍번쩍 진열장",
+      "desc": "+10 장비 5개 진열하기",
+      "key": "galleryPlus10",
+      "goal": 5,
+      "crystals": 30,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_unique",
+      "name": "서버에 하나뿐",
+      "desc": "'서버 유일!' 장비를 진열해요",
+      "key": "galleryUnique",
+      "goal": 1,
+      "crystals": 30,
+      "gate": "gallery"
+    },
+    {
+      "id": "gallery_value",
+      "name": "억 소리 나는 전시실",
+      "desc": "전시품 가치를 합쳐 수정 500개 넘기기",
+      "key": "galleryValue",
+      "goal": 500,
+      "crystals": 30,
       "gate": "gallery"
     },
     {
