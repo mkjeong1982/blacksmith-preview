@@ -1,0 +1,331 @@
+{
+  "version": 1,
+  "stage": 1,
+  "coordinateSpace": "pixels in each transparent PNG canvas, origin at top-left; anchors are fixed for every future item in the same slot",
+  "weaponDisplay": "upright bow held by two vertically spaced rack cradles, lower tip in socket; no rotation",
+  "furniture": {
+    "mannequin": {
+      "file": "display-mannequin-1.png",
+      "canvas": [
+        192,
+        384
+      ],
+      "anchors": {
+        "helmetNeck": [
+          96,
+          42
+        ],
+        "armorNeck": [
+          96,
+          90
+        ],
+        "shoulderLeft": [
+          36,
+          90
+        ],
+        "shoulderRight": [
+          156,
+          90
+        ],
+        "foot": [
+          96,
+          380
+        ]
+      },
+      "stage1RoomBox": [
+        305,
+        393,
+        159,
+        319
+      ]
+    },
+    "weaponRack": {
+      "file": "display-weapon-rack-1.png",
+      "canvas": [
+        128,
+        320
+      ],
+      "anchors": {
+        "upperHook": [
+          64,
+          97
+        ],
+        "lowerHook": [
+          64,
+          184
+        ],
+        "socket": [
+          64,
+          274
+        ]
+      },
+      "stage1RoomBox": [
+        208,
+        382,
+        94,
+        305
+      ]
+    },
+    "shieldHook": {
+      "file": "display-shield-hook-1.png",
+      "canvas": [
+        128,
+        208
+      ],
+      "anchors": {
+        "hook": [
+          64,
+          77
+        ]
+      },
+      "stage1RoomBox": [
+        452,
+        493,
+        121,
+        195
+      ]
+    }
+  },
+  "slots": {
+    "helm": {
+      "canvas": [
+        160,
+        160
+      ],
+      "completed": 21,
+      "source": "384px bag icon, mirrored left/front half; temple_guard_helm keeps approved ART353 trial art; open faces have a dark backing over the wooden head pin",
+      "generation": "python3 tools/gallery_front_items.py --slot helm",
+      "normalizedInkBox": [
+        12,
+        4,
+        149,
+        155
+      ],
+      "ids": [
+        "iron_helm",
+        "iron_halfhelm",
+        "steel_helm",
+        "silver_helm",
+        "mana_helm",
+        "mana_hood",
+        "mithril_helm",
+        "flame_hood",
+        "dragon_helm",
+        "dragon_crown",
+        "frost_helm",
+        "sky_crown",
+        "breath_helm",
+        "temple_guard_helm",
+        "lava_crown_helm",
+        "snowwolf_helm",
+        "hill_woodcutter_helm",
+        "mine_lantern_helm",
+        "relic_golden_helm",
+        "frost_wolf_helm",
+        "vault_crownless_crown"
+      ],
+      "anchors": {
+        "neck": [
+          80,
+          151
+        ]
+      },
+      "prototype": "temple_guard_helm.png"
+    },
+    "armor": {
+      "canvas": [
+        192,
+        192
+      ],
+      "completed": 21,
+      "source": "384px bag icon, mirrored left/front half; cloudsilk_armor keeps approved ART353 trial art",
+      "generation": "python3 tools/gallery_front_items.py --slot armor",
+      "normalizedInkBox": [
+        6,
+        13,
+        185,
+        178
+      ],
+      "ids": [
+        "iron_armor",
+        "iron_chain",
+        "steel_armor",
+        "silver_chain",
+        "mana_armor",
+        "mana_plate",
+        "mithril_armor",
+        "mithril_chain",
+        "dragon_armor",
+        "dragon_plate",
+        "frost_armor",
+        "sky_plate",
+        "ember_mail",
+        "glacier_plate",
+        "dragonscale_plate",
+        "cloudsilk_armor",
+        "goblin_leaf_armor",
+        "sky_feather_armor",
+        "goblin_toadstool_cloak",
+        "dragon_scale_cloak",
+        "vault_gold_cloak"
+      ],
+      "anchors": {
+        "neck": [
+          96,
+          22
+        ],
+        "shoulderLeft": [
+          27,
+          48
+        ],
+        "shoulderRight": [
+          165,
+          48
+        ]
+      },
+      "prototype": "cloudsilk_armor.png"
+    },
+    "right": {
+      "canvas": [
+        128,
+        256
+      ],
+      "anchors": {
+        "upperHook": [
+          64,
+          60
+        ],
+        "lowerHook": [
+          64,
+          165
+        ],
+        "socket": [
+          64,
+          248
+        ]
+      },
+      "prototype": "skyhawk_bow.png"
+    },
+    "left": {
+      "canvas": [
+        128,
+        160
+      ],
+      "completed": 13,
+      "source": "original 384px bag icon, alpha-preserving four-point perspective warp onto the leaning shield board",
+      "generation": "python3 tools/gallery_shield_perspective.py --all",
+      "drawAngleDegrees": 0,
+      "ids": [
+        "wood_shield",
+        "steel_shield",
+        "mana_shield",
+        "mithril_shield",
+        "dragon_shield",
+        "sky_shield",
+        "dragon_king_shield",
+        "magma_rock_shield",
+        "ice_mirror_shield",
+        "hill_oak_shield",
+        "relic_ancient_shield",
+        "frost_glacier_shield",
+        "vault_crest_shield"
+      ],
+      "anchors": {
+        "hook": [
+          79,
+          9
+        ]
+      },
+      "prototype": "sky_shield.png"
+    },
+    "boots": {
+      "canvas": [
+        160,
+        112
+      ],
+      "anchors": {
+        "soleLeft": [
+          52,
+          108
+        ],
+        "soleRight": [
+          108,
+          108
+        ],
+        "soleLineY": 108
+      },
+      "prototype": "cloudstep_boots.png"
+    }
+  },
+  "sampleSet": {
+    "helm": "temple_guard_helm",
+    "armor": "cloudsilk_armor",
+    "right": "skyhawk_bow",
+    "left": "sky_shield",
+    "boots": "cloudstep_boots"
+  },
+  "sampleNotes": [
+    "stage1RoomBox matches the existing JSON prop locations; preview draw sizes are illustrative and code integration remains separate.",
+    "Whether the mannequin needs four stage-specific furniture variants is undecided.",
+    "No tier 7 shield exists; the stage 4 shield perspective trial uses sky_shield (tier 6)."
+  ],
+  "stage4Trial": {
+    "approvedForRollout": true,
+    "room": "gallery-room-4.png",
+    "forgeLevel": 12,
+    "fixture": {
+      "mannequinShoulderSpanRoomPx": 149,
+      "armorInkTargetLogicalPx": [
+        78.5,
+        72
+      ],
+      "armorTopLogicalY": 292,
+      "helmetInkTargetLogicalPx": [
+        29,
+        33
+      ],
+      "helmetTopLogicalY": 270
+    },
+    "shieldStandFaceRoomQuad": [
+      [
+        497,
+        533
+      ],
+      [
+        553,
+        535
+      ],
+      [
+        540,
+        638
+      ],
+      [
+        469,
+        633
+      ]
+    ],
+    "shieldTrial": "sky_shield.png uses a four-point perspective warp from the original bag icon; draw at 0 degrees, with the lower tip tucked behind the existing shield-lip foreground prop."
+  },
+  "stageGeometry": {
+    "stages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "mannequinPropFrame": [
+      94,
+      490,
+      159,
+      319
+    ],
+    "shieldStandPropFrame": [
+      253,
+      490,
+      121,
+      195
+    ],
+    "alphaMasksEqualAcrossStages": true,
+    "anchorVariation": "none; all four stage props share the same opaque silhouette and room-layout coordinates"
+  }
+}
