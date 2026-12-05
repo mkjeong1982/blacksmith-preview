@@ -93,11 +93,31 @@
         160
       ],
       "completed": 21,
-      "source": "non-redrawn files use the 384px bag icon mirrored left/front half; temple_guard_helm keeps approved ART353 trial art; dragon_helm is the ART353C hand-drawn trial",
+      "source": "ART353C individual image-model redraw from each original bag icon; opaque dark face interiors cover the wooden mannequin head pin",
       "redrawn": [
-        "dragon_helm"
+        "iron_helm",
+        "iron_halfhelm",
+        "steel_helm",
+        "silver_helm",
+        "mana_helm",
+        "mana_hood",
+        "mithril_helm",
+        "flame_hood",
+        "dragon_helm",
+        "dragon_crown",
+        "frost_helm",
+        "sky_crown",
+        "breath_helm",
+        "temple_guard_helm",
+        "lava_crown_helm",
+        "snowwolf_helm",
+        "hill_woodcutter_helm",
+        "mine_lantern_helm",
+        "relic_golden_helm",
+        "frost_wolf_helm",
+        "vault_crownless_crown"
       ],
-      "generation": "python3 tools/gallery_front_items.py --slot helm",
+      "generation": "image model from each original bag icon, then python3 tools/gallery_fit_generated.py --slot helm --id <id> --input <generated PNG>",
       "normalizedInkBox": [
         12,
         4,
@@ -140,12 +160,29 @@
         192,
         192
       ],
-      "completed": 21,
-      "source": "non-redrawn files use the 384px bag icon mirrored left/front half; cloudsilk_armor keeps approved ART353 trial art; dragon_armor is the ART353C hand-drawn trial",
+      "completed": 18,
+      "source": "ART353C individual image-model redraw from each original bag icon; three cloaks fall back to bag art by PM temporary decision",
       "redrawn": [
-        "dragon_armor"
+        "iron_armor",
+        "iron_chain",
+        "steel_armor",
+        "silver_chain",
+        "mana_armor",
+        "mana_plate",
+        "mithril_armor",
+        "mithril_chain",
+        "dragon_armor",
+        "dragon_plate",
+        "frost_armor",
+        "sky_plate",
+        "ember_mail",
+        "glacier_plate",
+        "dragonscale_plate",
+        "cloudsilk_armor",
+        "goblin_leaf_armor",
+        "sky_feather_armor"
       ],
-      "generation": "python3 tools/gallery_front_items.py --slot armor",
+      "generation": "image model from each original bag icon, then python3 tools/gallery_fit_generated.py --slot armor --id <id> --input <generated PNG>",
       "normalizedInkBox": [
         6,
         13,
@@ -170,10 +207,7 @@
         "dragonscale_plate",
         "cloudsilk_armor",
         "goblin_leaf_armor",
-        "sky_feather_armor",
-        "goblin_toadstool_cloak",
-        "dragon_scale_cloak",
-        "vault_gold_cloak"
+        "sky_feather_armor"
       ],
       "anchors": {
         "neck": [
@@ -189,7 +223,12 @@
           48
         ]
       },
-      "prototype": "cloudsilk_armor.png"
+      "prototype": "cloudsilk_armor.png",
+      "fallbackToBag": [
+        "goblin_toadstool_cloak",
+        "dragon_scale_cloak",
+        "vault_gold_cloak"
+      ]
     },
     "right": {
       "canvas": [
@@ -314,7 +353,7 @@
   },
   "redrawTrial": {
     "task": "ART353C",
-    "status": "two dragon items for review; other 40 armor and helmet images retain ART353 art",
+    "status": "approved two-item trial followed by 17 more armor and 20 more helmet redraws; three cloaks use bag-art fallback by PM temporary decision",
     "ids": [
       "dragon_armor",
       "dragon_helm"
@@ -343,5 +382,17 @@
     ],
     "alphaMasksEqualAcrossStages": true,
     "anchorVariation": "none; all four stage props share the same opaque silhouette and room-layout coordinates"
+  },
+  "rollout": {
+    "task": "ART353C",
+    "galleryArmorCount": 18,
+    "galleryHelmetCount": 21,
+    "bagFallbackArmorIds": [
+      "goblin_toadstool_cloak",
+      "dragon_scale_cloak",
+      "vault_gold_cloak"
+    ],
+    "shieldCountUnchanged": 13,
+    "mirrorGeneratorRemoved": true
   }
 }
