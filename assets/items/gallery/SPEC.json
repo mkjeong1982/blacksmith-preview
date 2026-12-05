@@ -93,7 +93,10 @@
         160
       ],
       "completed": 21,
-      "source": "384px bag icon, mirrored left/front half; temple_guard_helm keeps approved ART353 trial art; open faces have a dark backing over the wooden head pin",
+      "source": "non-redrawn files use the 384px bag icon mirrored left/front half; temple_guard_helm keeps approved ART353 trial art; dragon_helm is the ART353C hand-drawn trial",
+      "redrawn": [
+        "dragon_helm"
+      ],
       "generation": "python3 tools/gallery_front_items.py --slot helm",
       "normalizedInkBox": [
         12,
@@ -138,7 +141,10 @@
         192
       ],
       "completed": 21,
-      "source": "384px bag icon, mirrored left/front half; cloudsilk_armor keeps approved ART353 trial art",
+      "source": "non-redrawn files use the 384px bag icon mirrored left/front half; cloudsilk_armor keeps approved ART353 trial art; dragon_armor is the ART353C hand-drawn trial",
+      "redrawn": [
+        "dragon_armor"
+      ],
       "generation": "python3 tools/gallery_front_items.py --slot armor",
       "normalizedInkBox": [
         6,
@@ -305,6 +311,16 @@
       ]
     ],
     "shieldTrial": "sky_shield.png uses a four-point perspective warp from the original bag icon; draw at 0 degrees, with the lower tip tucked behind the existing shield-lip foreground prop."
+  },
+  "redrawTrial": {
+    "task": "ART353C",
+    "status": "two dragon items for review; other 40 armor and helmet images retain ART353 art",
+    "ids": [
+      "dragon_armor",
+      "dragon_helm"
+    ],
+    "fittingTool": "python3 tools/gallery_fit_generated.py --slot <armor|helm> --id <id> --input <generated PNG>",
+    "comparison": "md_docs/shots/art353c-dragon-game-compare-full.png"
   },
   "stageGeometry": {
     "stages": [
