@@ -22,7 +22,7 @@
     },
     "crystals": 2
   },
-  "craftEarlyMinutes": 0,
+  "craftEarlyMinutes": 40,
   "weightBonus": {
     "_doc": "WP173 200 (임시): 가벼운 방어구(투구·갑옷·부츠·방패) 1개마다 파견 스태미나 소모 −staminaCutPct% · 탐험 시간 −tripCutPct%, 합 상한 capPct%. 보통·무거움은 보너스 없음(전투력이 더 높음).",
     "light": {
