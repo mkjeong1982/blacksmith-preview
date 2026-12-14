@@ -53,7 +53,7 @@
     ]
   },
   "raid": {
-    "_note": "WP623 (임시) 토벌전 일정·규칙. start: KST 요일(0=일)·시. hpCoef: 보스 HP = 길드 인원 × 모험가 평균 전투력(상위 3명 합) × hpCoef (분당 피해 = 전투력 — md_docs/guild-wp623.md 시뮬).",
+    "_note": "WP623 (임시) 토벌전 일정·규칙. start: KST 요일(0=일)·시. hpCoef: 보스 HP = 길드 인원 × 모험가 평균 전투력(상위 3명 합) × hpCoef (분당 피해 = 전투력 — md_docs/guild-wp623.md 시뮬). lendPct(WP625): 빌린 장비로 친 피해 중 그 장비 몫의 이 %를 빌려준 사람 기여에 더함(빌린 사람 몫은 그대로).",
     "dow": 6,
     "hour": 20,
     "hours": 48,
@@ -65,7 +65,8 @@
     "minPct": 10,
     "warnHours": 6,
     "drawMax": 12,
-    "showMax": 30
+    "showMax": 30,
+    "lendPct": 30
   },
   "anvil": {
     "_note": "WP624 (임시) 길드 의뢰 = 모루 할당. 모루 1칸을 hours 동안 맡김(동시 1칸, 모루 minAnvils칸 이상일 때만). 납품 = 시간 × itemsPerHour × 100/제작시간%(대장간 Lv). 주간 목표 = 인원 × goalHoursPerMember시간 분량(평균 대장간 Lv). 골드 = 맡긴 시간 × goldPerHour[Lv](개인 제작 중앙값의 95% — md_docs/guild-wp624.md), 길드 몫을 기여(시간 × 대장간 Lv) 비율로 나눔. 미달성 failPct%.",
