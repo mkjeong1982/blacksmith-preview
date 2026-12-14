@@ -66,5 +66,70 @@
     "warnHours": 6,
     "drawMax": 12,
     "showMax": 30
+  },
+  "anvil": {
+    "_note": "WP624 (임시) 길드 의뢰 = 모루 할당. 모루 1칸을 hours 동안 맡김(동시 1칸, 모루 minAnvils칸 이상일 때만). 납품 = 시간 × itemsPerHour × 100/제작시간%(대장간 Lv). 주간 목표 = 인원 × goalHoursPerMember시간 분량(평균 대장간 Lv). 골드 = 맡긴 시간 × goldPerHour[Lv](개인 제작 중앙값의 95% — md_docs/guild-wp624.md), 길드 몫을 기여(시간 × 대장간 Lv) 비율로 나눔. 미달성 failPct%.",
+    "hours": [
+      8,
+      24
+    ],
+    "minAnvils": 2,
+    "itemsPerHour": 2,
+    "goalHoursPerMember": 12,
+    "failPct": 30,
+    "goldPerHour": [
+      2900,
+      3300,
+      3700,
+      4100,
+      6500,
+      7000,
+      8000,
+      8600,
+      9300,
+      10200,
+      11500,
+      13100
+    ]
+  },
+  "fame": {
+    "_note": "WP624 (임시) 명성 — 주간 의뢰 달성 anvil · 토벌 성공 raidWon(실패: raidLostPct%). levels[i] = 단계 i+1 필요치(10단계 ≈ 매주 둘 다 한 길드 13주). perks: 그 단계부터(누적 아님, 높은 단계 값) — 제작 시간 −craftCut% · 판매 골드 +salePct%. soon: 2단계 작업 특전 자리(표시만).",
+    "anvil": 100,
+    "raidWon": 150,
+    "raidLostPct": 30,
+    "levels": [
+      0,
+      100,
+      250,
+      450,
+      700,
+      1000,
+      1400,
+      1850,
+      2450,
+      3250
+    ],
+    "perks": {
+      "2": {
+        "craftCut": 3
+      },
+      "3": {
+        "salePct": 3
+      },
+      "6": {
+        "craftCut": 6,
+        "salePct": 6
+      },
+      "10": {
+        "craftCut": 10,
+        "salePct": 10
+      }
+    },
+    "soon": [
+      4,
+      5,
+      7,
+      8
+    ]
   }
 }
