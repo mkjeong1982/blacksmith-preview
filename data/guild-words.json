@@ -1,0 +1,49 @@
+{
+  "_note": "WP622 (임시) 길드 이름 단어 — [꾸밈말(선택)] + [이름말] + [끝말]. 같은 id 조합은 한 길드만. ar 꾸밈말은 여성형(임시). order: 언어별 단어 순서, sep: 띄어쓰기.",
+  "order": { "ko": ["adj", "noun", "suffix"], "en": ["adj", "noun", "suffix"], "ja": ["adj", "noun", "suffix"], "zh": ["adj", "noun", "suffix"], "ar": ["suffix", "noun", "adj"] },
+  "sep": { "ko": " ", "en": " ", "ja": "", "zh": "", "ar": " " },
+  "adj": [
+    { "id": "flame", "ko": "불꽃", "en": "Flaming", "ja": "炎の", "zh": "烈焰", "ar": "الملتهبة" },
+    { "id": "iron", "ko": "무쇠", "en": "Iron", "ja": "鉄の", "zh": "鋼鐵", "ar": "الحديدية" },
+    { "id": "golden", "ko": "황금", "en": "Golden", "ja": "黄金の", "zh": "黃金", "ar": "الذهبية" },
+    { "id": "brave", "ko": "용감한", "en": "Brave", "ja": "勇敢な", "zh": "勇敢", "ar": "الشجاعة" },
+    { "id": "sleepy", "ko": "졸린", "en": "Sleepy", "ja": "眠たい", "zh": "愛睏", "ar": "الناعسة" },
+    { "id": "hungry", "ko": "배고픈", "en": "Hungry", "ja": "腹ペコ", "zh": "餓肚子", "ar": "الجائعة" },
+    { "id": "shiny", "ko": "반짝이는", "en": "Shiny", "ja": "キラキラ", "zh": "閃亮", "ar": "اللامعة" },
+    { "id": "mighty", "ko": "우렁찬", "en": "Mighty", "ja": "豪快な", "zh": "豪邁", "ar": "الجبارة" },
+    { "id": "swift", "ko": "날쌘", "en": "Swift", "ja": "素早い", "zh": "疾風", "ar": "السريعة" },
+    { "id": "lucky", "ko": "행운의", "en": "Lucky", "ja": "幸運の", "zh": "幸運", "ar": "المحظوظة" },
+    { "id": "silver", "ko": "은빛", "en": "Silver", "ja": "銀の", "zh": "銀色", "ar": "الفضية" },
+    { "id": "tiny", "ko": "꼬마", "en": "Tiny", "ja": "ちびっこ", "zh": "小小", "ar": "الصغيرة" },
+    { "id": "noble", "ko": "고귀한", "en": "Noble", "ja": "高貴な", "zh": "高貴", "ar": "النبيلة" },
+    { "id": "cheerful", "ko": "신난", "en": "Cheerful", "ja": "ご機嫌な", "zh": "開心", "ar": "المرحة" },
+    { "id": "stormy", "ko": "폭풍", "en": "Stormy", "ja": "嵐の", "zh": "暴風", "ar": "العاصفة" },
+    { "id": "midnight", "ko": "한밤의", "en": "Midnight", "ja": "真夜中の", "zh": "午夜", "ar": "الليلية" }
+  ],
+  "noun": [
+    { "id": "hammer", "ko": "망치", "en": "Hammer", "ja": "ハンマー", "zh": "鐵鎚", "ar": "المطرقة" },
+    { "id": "anvil", "ko": "모루", "en": "Anvil", "ja": "金床", "zh": "鐵砧", "ar": "السندان" },
+    { "id": "bellows", "ko": "풀무", "en": "Bellows", "ja": "ふいご", "zh": "風箱", "ar": "المنفاخ" },
+    { "id": "forge", "ko": "화로", "en": "Forge", "ja": "炉", "zh": "熔爐", "ar": "الكور" },
+    { "id": "spark", "ko": "불티", "en": "Spark", "ja": "火花", "zh": "火花", "ar": "الشرارة" },
+    { "id": "steel", "ko": "강철", "en": "Steel", "ja": "鋼", "zh": "精鋼", "ar": "الفولاذ" },
+    { "id": "dragon", "ko": "드래곤", "en": "Dragon", "ja": "ドラゴン", "zh": "巨龍", "ar": "التنين" },
+    { "id": "slime", "ko": "슬라임", "en": "Slime", "ja": "スライム", "zh": "史萊姆", "ar": "الهلام" },
+    { "id": "goblin", "ko": "고블린", "en": "Goblin", "ja": "ゴブリン", "zh": "哥布林", "ar": "العفريت" },
+    { "id": "shield", "ko": "방패", "en": "Shield", "ja": "盾", "zh": "盾牌", "ar": "الدرع" },
+    { "id": "axe", "ko": "도끼", "en": "Axe", "ja": "斧", "zh": "戰斧", "ar": "الفأس" },
+    { "id": "gem", "ko": "보석", "en": "Gem", "ja": "宝石", "zh": "寶石", "ar": "الجوهرة" },
+    { "id": "torch", "ko": "횃불", "en": "Torch", "ja": "たいまつ", "zh": "火炬", "ar": "الشعلة" },
+    { "id": "compass", "ko": "나침반", "en": "Compass", "ja": "羅針盤", "zh": "羅盤", "ar": "البوصلة" },
+    { "id": "bearpaw", "ko": "곰발", "en": "Bear Paw", "ja": "クマの手", "zh": "熊掌", "ar": "مخلب الدب" },
+    { "id": "wolf", "ko": "늑대", "en": "Wolf", "ja": "オオカミ", "zh": "狼群", "ar": "الذئب" }
+  ],
+  "suffix": [
+    { "id": "guild", "ko": "길드", "en": "Guild", "ja": "ギルド", "zh": "公會", "ar": "نقابة" },
+    { "id": "crew", "ko": "원정대", "en": "Crew", "ja": "遠征隊", "zh": "遠征隊", "ar": "فرقة" },
+    { "id": "union", "ko": "연합", "en": "Union", "ja": "連合", "zh": "聯盟", "ar": "اتحاد" },
+    { "id": "workshop", "ko": "공방", "en": "Workshop", "ja": "工房", "zh": "工坊", "ar": "ورشة" },
+    { "id": "brothers", "ko": "형제단", "en": "Brothers", "ja": "兄弟団", "zh": "兄弟會", "ar": "إخوة" },
+    { "id": "club", "ko": "클럽", "en": "Club", "ja": "クラブ", "zh": "俱樂部", "ar": "نادي" }
+  ]
+}

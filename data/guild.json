@@ -1,0 +1,25 @@
+{
+  "_note": "WP622 (임시) 길드 1단계-A 기본 — md_docs/GUILD-DESIGN.md v3 1·6·7장. 전부 임시.",
+  "unlockLodge": 3,
+  "createTitle": "smithHigh",
+  "goldPerForgeLv": 10000,
+  "crystals": 100,
+  "maxMembers": 10,
+  "autoLeaveDays": 10,
+  "rejoinHours": 24,
+  "invitesPerDay": 20,
+  "inviteDays": 3,
+  "saysPerDay": 30,
+  "requestsMax": 3,
+  "requestDays": 3,
+  "feedKeep": 50,
+  "recommend": 3,
+  "intros": 10,
+  "phrases": 12,
+  "stickers": ["greet", "thumbsup", "armscross", "drink", "yawn", "raise", "whistle", "wipe"],
+  "crest": {
+    "colors": ["#c0392b", "#2e6fb5", "#2f9e57", "#e0b020", "#7d3c98", "#e67e22", "#5d6d7e", "#16a085"],
+    "shapes": ["shield", "circle", "diamond", "hexagon", "banner", "star"],
+    "borders": ["thin", "thick", "double", "gold"]
+  }
+}
