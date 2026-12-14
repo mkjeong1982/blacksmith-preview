@@ -16,10 +16,55 @@
   "recommend": 3,
   "intros": 10,
   "phrases": 12,
-  "stickers": ["greet", "thumbsup", "armscross", "drink", "yawn", "raise", "whistle", "wipe"],
+  "stickers": [
+    "greet",
+    "thumbsup",
+    "armscross",
+    "drink",
+    "yawn",
+    "raise",
+    "whistle",
+    "wipe"
+  ],
   "crest": {
-    "colors": ["#c0392b", "#2e6fb5", "#2f9e57", "#e0b020", "#7d3c98", "#e67e22", "#5d6d7e", "#16a085"],
-    "shapes": ["shield", "circle", "diamond", "hexagon", "banner", "star"],
-    "borders": ["thin", "thick", "double", "gold"]
+    "colors": [
+      "#c0392b",
+      "#2e6fb5",
+      "#2f9e57",
+      "#e0b020",
+      "#7d3c98",
+      "#e67e22",
+      "#5d6d7e",
+      "#16a085"
+    ],
+    "shapes": [
+      "shield",
+      "circle",
+      "diamond",
+      "hexagon",
+      "banner",
+      "star"
+    ],
+    "borders": [
+      "thin",
+      "thick",
+      "double",
+      "gold"
+    ]
+  },
+  "raid": {
+    "_note": "WP623 (임시) 토벌전 일정·규칙. start: KST 요일(0=일)·시. hpCoef: 보스 HP = 길드 인원 × 모험가 평균 전투력(상위 3명 합) × hpCoef (분당 피해 = 전투력 — md_docs/guild-wp623.md 시뮬).",
+    "dow": 6,
+    "hour": 20,
+    "hours": 48,
+    "maxHeroes": 3,
+    "hpCoef": 900,
+    "cheerPct": 20,
+    "cheerHours": 24,
+    "failPct": 30,
+    "minPct": 10,
+    "warnHours": 6,
+    "drawMax": 12,
+    "showMax": 30
   }
 }

@@ -1,0 +1,93 @@
+{
+  "_note": "WP623 (임시) 토벌전 — 모험지별 전장·보스. on=false는 데이터만(1단계는 goblin_forest·volcano). minPower: 길드원 모험가 평균 전투력(상위 3명 평균) 하한 — 넘는 곳 중 가장 높은 곳, 없으면 가장 낮은 곳. 보스 그림은 기존 몬스터를 크게·색조(tint) — 스토어 전 교체 대상.",
+  "regions": [
+    {
+      "region": "back_hill",
+      "boss": "boar",
+      "faces": "right",
+      "on": false,
+      "minPower": 0,
+      "tint": "#ff9a7a",
+      "shard": null,
+      "goldPerMember": 2000,
+      "shardsPerMember": 0
+    },
+    {
+      "region": "old_mine",
+      "boss": "golem_kid",
+      "faces": "right",
+      "on": false,
+      "minPower": 30,
+      "tint": "#c8a0ff",
+      "shard": null,
+      "goldPerMember": 3000,
+      "shardsPerMember": 0
+    },
+    {
+      "region": "goblin_forest",
+      "boss": "giant_spider",
+      "faces": "right",
+      "on": true,
+      "minPower": 0,
+      "tint": "#b070ff",
+      "shard": "boss_shard_giant_spider",
+      "goldPerMember": 6000,
+      "shardsPerMember": 3
+    },
+    {
+      "region": "volcano",
+      "boss": "ash_imp",
+      "faces": "right",
+      "on": true,
+      "minPower": 200,
+      "tint": "#ff5030",
+      "shard": "boss_shard_ash_imp",
+      "goldPerMember": 12000,
+      "shardsPerMember": 3
+    },
+    {
+      "region": "dragon_nest",
+      "boss": "sleepy_dragon",
+      "faces": "left",
+      "on": false,
+      "minPower": 400,
+      "tint": "#ff8040",
+      "shard": null,
+      "goldPerMember": 20000,
+      "shardsPerMember": 0
+    },
+    {
+      "region": "frost_canyon",
+      "boss": "ice_golem",
+      "faces": "left",
+      "on": false,
+      "minPower": 700,
+      "tint": "#80c8ff",
+      "shard": null,
+      "goldPerMember": 30000,
+      "shardsPerMember": 0
+    },
+    {
+      "region": "sky_ruins",
+      "boss": "sky_drake",
+      "faces": "left",
+      "on": false,
+      "minPower": 880,
+      "tint": "#a0f0ff",
+      "shard": null,
+      "goldPerMember": 40000,
+      "shardsPerMember": 0
+    },
+    {
+      "region": "lost_vault",
+      "boss": "gold_golem",
+      "faces": "right",
+      "on": false,
+      "minPower": 500,
+      "tint": "#ffe060",
+      "shard": null,
+      "goldPerMember": 25000,
+      "shardsPerMember": 0
+    }
+  ]
+}

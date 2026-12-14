@@ -89,6 +89,18 @@
       "name": "하늘 핵",
       "grade": "legendary",
       "desc": "하늘 유적의 심장. 만지면 몸이 가벼워져요"
+    },
+    {
+      "id": "boss_shard_giant_spider",
+      "name": "왕거미 조각",
+      "grade": "rare",
+      "desc": "토벌한 왕거미의 단단한 껍질 조각. 길드 장비 재료예요"
+    },
+    {
+      "id": "boss_shard_ash_imp",
+      "name": "잿불 악마 조각",
+      "grade": "rare",
+      "desc": "토벌한 잿불 대악마가 남긴 뜨끈한 조각. 길드 장비 재료예요"
     }
   ]
 }

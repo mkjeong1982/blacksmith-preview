@@ -26,5 +26,9 @@
   "/materials/[dragon_scale]/desc": "真正的龍鱗！一般的刀都會被彈開",
   "/materials/[dragon_heart]/desc": "到現在還在怦怦跳…傳說裝備的素材！",
   "/materials/[frost_crystal]/desc": "閃著冷光的冰晶",
-  "/materials/[sky_core]/desc": "天空遺跡的心臟，一摸身體就變輕了"
+  "/materials/[sky_core]/desc": "天空遺跡的心臟，一摸身體就變輕了",
+  "/materials/[boss_shard_giant_spider]/name": "蛛后碎片",
+  "/materials/[boss_shard_giant_spider]/desc": "討伐蛛后得到的堅硬甲殼。公會裝備材料",
+  "/materials/[boss_shard_ash_imp]/name": "灰焰惡魔碎片",
+  "/materials/[boss_shard_ash_imp]/desc": "討伐灰焰大惡魔留下的溫熱碎片。公會裝備材料"
 }
