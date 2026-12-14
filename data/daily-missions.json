@@ -1,7 +1,12 @@
 {
   "perDay": 5,
   "bonusCrystals": 2,
-  "forgeBands": [1, 4, 7, 9],
+  "forgeBands": [
+    1,
+    4,
+    7,
+    9
+  ],
   "pool": [
     {
       "id": "craft",
@@ -11,7 +16,12 @@
       "reward": {
         "goldPacks": 0.5
       },
-      "goalByForge": [3, 6, 9, 12]
+      "goalByForge": [
+        3,
+        6,
+        9,
+        12
+      ]
     },
     {
       "id": "dispatch",
@@ -21,7 +31,12 @@
       "reward": {
         "goldPacks": 0.5
       },
-      "goalByForge": [3, 6, 9, 12]
+      "goalByForge": [
+        3,
+        6,
+        9,
+        12
+      ]
     },
     {
       "id": "enhance",
@@ -31,7 +46,12 @@
       "reward": {
         "goldPacks": 0.5
       },
-      "goalByForge": [1, 2, 3, 3]
+      "goalByForge": [
+        1,
+        2,
+        3,
+        3
+      ]
     },
     {
       "id": "sell",
@@ -41,7 +61,12 @@
       "reward": {
         "goldPacks": 0.5
       },
-      "goalByForge": [2, 4, 6, 8]
+      "goalByForge": [
+        2,
+        4,
+        6,
+        8
+      ]
     },
     {
       "id": "materials",
@@ -51,7 +76,12 @@
       "reward": {
         "goldPacks": 1
       },
-      "goalByForge": [30, 60, 90, 120]
+      "goalByForge": [
+        30,
+        60,
+        90,
+        120
+      ]
     },
     {
       "id": "reports",
@@ -61,7 +91,12 @@
       "reward": {
         "goldPacks": 0.5
       },
-      "goalByForge": [3, 6, 9, 12]
+      "goalByForge": [
+        3,
+        6,
+        9,
+        12
+      ]
     },
     {
       "id": "upgrade",
@@ -91,21 +126,168 @@
       "reward": {
         "goldPacks": 1
       },
-      "goalByForge": [10, 20, 40, 60]
+      "goalByForge": [
+        10,
+        20,
+        40,
+        60
+      ]
     },
-    {"id": "peek", "name": "모험 엿보기 미니게임 {n}번 성공", "desc": "탐험 중인 모험가를 눌러 엿보기! 반짝이를 톡, 또는 초록 칸에서 톡!", "key": "peekWins", "goal": 3, "reward": {"goldPacks": 0.5}},
-    {"id": "pvpPlay", "name": "대련 {n}판 하기", "desc": "숙소 Lv.3부터 열려요. 모험가 탭 [대련]에서 한 판!", "key": "pvpPlayed", "goal": 1, "reward": {"goldPacks": 0.5}, "goalByForge": [1, 2, 3, 3], "pvp": true},
-    {"id": "pvpWin", "name": "대련 {n}번 이기기", "desc": "숙소 Lv.3부터 열려요. 대련에서 이기면 끝!", "key": "pvpWins", "goal": 1, "reward": {"goldPacks": 0.5}, "goalByForge": [1, 1, 2, 2], "pvp": true},
-    {"id": "pvpChallenge", "name": "대련 도전 신청 {n}번 보내기", "desc": "숙소 Lv.3부터 열려요. 랭킹에서 다른 대장장이에게 도전장!", "key": "pvpChallenges", "goal": 1, "reward": {"goldPacks": 0.5}, "pvp": true},
-    {"id": "marketLook", "name": "거래소 매물 {n}개 구경하기", "desc": "장비 탭 [거래소]에서 매물을 눌러 자세히 봐요", "key": "marketLooks", "goal": 3, "reward": {"goldPacks": 0.5}, "market": true},
-    {"id": "marketFav", "name": "거래소 매물 {n}개 찜하기", "desc": "마음에 드는 매물에 [찜]!", "key": "marketFavs", "goal": 1, "reward": {"goldPacks": 0.5}, "market": true},
-    {"id": "vaultGo", "name": "잊혀진 보물고에 {n}번 보내기", "desc": "무료 입장으로 한 번! 보물고 장비가 나올지도?", "key": "vaultTrips", "goal": 1, "reward": {"goldPacks": 0.5}, "vault": true},
-    {"id": "marketTrade", "name": "거래소에서 {n}번 사거나 팔기", "desc": "매물을 사도, 내 장비를 올려도 돼요!", "key": "marketTrades", "goal": 1, "reward": {"crystals": 1}, "market": true, "trade": true},
-    {"id": "galleryGo", "name": "장비 전시실 {n}번 들르기", "desc": "공방 [장비 전시실] 또는 장비 탭 버튼으로!", "key": "galleryOpens", "goal": 1, "reward": {"goldPacks": 0.5}, "gallery": true},
-    {"id": "galleryLook", "name": "다른 대장장이 전시실 {n}곳 구경", "desc": "랭킹 맨 위 [오늘의 전시실]이나 이름을 눌러 구경!", "key": "galleryLookOwners", "goal": 2, "reward": {"goldPacks": 0.5}, "gallery": true},
-    {"id": "galleryLike", "name": "남의 전시실에 좋아요 {n}개 누르기", "desc": "마음에 드는 전시실에 [좋아요]를 꾹!", "key": "galleryLikes", "goal": 1, "reward": {"goldPacks": 0.5}, "gallery": true},
-    {"id": "galleryPut", "name": "전시실에 장비 {n}개 진열하기", "desc": "빈 칸에 놓거나 더 좋은 장비로 바꿔도 돼요", "key": "galleryPuts", "goal": 1, "reward": {"goldPacks": 0.5}, "gallery": true},
-    {"id": "galleryEngrave", "name": "장비 {n}개 각인하기", "desc": "내 이름을 새기면 강화 성공률도 올라요!", "key": "engraved", "goal": 1, "reward": {"crystals": 12}, "gallery": true},
+    {
+      "id": "peek",
+      "name": "모험 엿보기 미니게임 {n}번 성공",
+      "desc": "탐험 중인 모험가를 눌러 엿보기! 반짝이를 톡, 또는 초록 칸에서 톡!",
+      "key": "peekWins",
+      "goal": 3,
+      "reward": {
+        "goldPacks": 0.5
+      }
+    },
+    {
+      "id": "pvpPlay",
+      "name": "대련 {n}판 하기",
+      "desc": "숙소 Lv.3부터 열려요. 모험가 탭 [대련]에서 한 판!",
+      "key": "pvpPlayed",
+      "goal": 1,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "goalByForge": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "pvp": true
+    },
+    {
+      "id": "pvpWin",
+      "name": "대련 {n}번 이기기",
+      "desc": "숙소 Lv.3부터 열려요. 대련에서 이기면 끝!",
+      "key": "pvpWins",
+      "goal": 1,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "goalByForge": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "pvp": true
+    },
+    {
+      "id": "pvpChallenge",
+      "name": "대련 도전 신청 {n}번 보내기",
+      "desc": "숙소 Lv.3부터 열려요. 랭킹에서 다른 대장장이에게 도전장!",
+      "key": "pvpChallenges",
+      "goal": 1,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "pvp": true
+    },
+    {
+      "id": "marketLook",
+      "name": "거래소 매물 {n}개 구경하기",
+      "desc": "장비 탭 [거래소]에서 매물을 눌러 자세히 봐요",
+      "key": "marketLooks",
+      "goal": 3,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "market": true
+    },
+    {
+      "id": "marketFav",
+      "name": "거래소 매물 {n}개 찜하기",
+      "desc": "마음에 드는 매물에 [찜]!",
+      "key": "marketFavs",
+      "goal": 1,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "market": true
+    },
+    {
+      "id": "vaultGo",
+      "name": "잊혀진 보물고에 {n}번 보내기",
+      "desc": "무료 입장으로 한 번! 보물고 장비가 나올지도?",
+      "key": "vaultTrips",
+      "goal": 1,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "vault": true
+    },
+    {
+      "id": "marketTrade",
+      "name": "거래소에서 {n}번 사거나 팔기",
+      "desc": "매물을 사도, 내 장비를 올려도 돼요!",
+      "key": "marketTrades",
+      "goal": 1,
+      "reward": {
+        "crystals": 1
+      },
+      "market": true,
+      "trade": true
+    },
+    {
+      "id": "galleryGo",
+      "name": "장비 전시실 {n}번 들르기",
+      "desc": "공방 [장비 전시실] 또는 장비 탭 버튼으로!",
+      "key": "galleryOpens",
+      "goal": 1,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "gallery": true
+    },
+    {
+      "id": "galleryLook",
+      "name": "다른 대장장이 전시실 {n}곳 구경",
+      "desc": "랭킹 맨 위 [오늘의 전시실]이나 이름을 눌러 구경!",
+      "key": "galleryLookOwners",
+      "goal": 2,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "gallery": true
+    },
+    {
+      "id": "galleryLike",
+      "name": "남의 전시실에 좋아요 {n}개 누르기",
+      "desc": "마음에 드는 전시실에 [좋아요]를 꾹!",
+      "key": "galleryLikes",
+      "goal": 1,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "gallery": true
+    },
+    {
+      "id": "galleryPut",
+      "name": "전시실에 장비 {n}개 진열하기",
+      "desc": "빈 칸에 놓거나 더 좋은 장비로 바꿔도 돼요",
+      "key": "galleryPuts",
+      "goal": 1,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "gallery": true
+    },
+    {
+      "id": "galleryEngrave",
+      "name": "장비 {n}개 각인하기",
+      "desc": "내 이름을 새기면 강화 성공률도 올라요!",
+      "key": "engraved",
+      "goal": 1,
+      "reward": {
+        "crystals": 12
+      },
+      "gallery": true
+    },
     {
       "id": "ad",
       "name": "광고로 시간 단축 {n}번",
@@ -116,6 +298,44 @@
         "goldPacks": 0.5
       },
       "ad": true
+    },
+    {
+      "id": "guildAnvil",
+      "name": "길드 의뢰에 모루 {n}번 맡기기",
+      "desc": "길드 창 [의뢰]에서 모루를 맡겨요",
+      "key": "anvilLends",
+      "goal": 1,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "guild": true
+    },
+    {
+      "id": "guildRaid",
+      "name": "토벌전에 모험가 {n}번 보내기",
+      "desc": "토벌전이 열린 동안만 나와요",
+      "key": "raidJoins",
+      "goal": 1,
+      "reward": {
+        "crystals": 1
+      },
+      "guild": true,
+      "raid": true
+    },
+    {
+      "id": "guildSay",
+      "name": "길드에 한마디 {n}번 하기",
+      "desc": "길드 창 [소식]에서 [한마디]!",
+      "key": "guildSays",
+      "goal": 1,
+      "reward": {
+        "goldPacks": 0.5
+      },
+      "guild": true
     }
-  ]
+  ],
+  "guildRequires": {
+    "_note": "WP626 (임시): 길드 미션 칸 — 길드 가입 + 길드 업적(gate guild) 1개 이상 받은 사람에게만, 평소 5칸 위에 더함(보너스 셈에는 안 들어감). raid: 토벌 열린 동안만.",
+    "achievements": 1
+  }
 }

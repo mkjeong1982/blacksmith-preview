@@ -1,5 +1,10 @@
 {
-  "accessoryKindWeight": { "_doc": "WP253 (임시): 장신구가 나왔을 때 같은 단계 안에서 종류별 뽑힘 비중 — 부적 0.4 = 장신구의 약 17%", "ring": 1, "amulet": 1, "charm": 0.4 },
+  "accessoryKindWeight": {
+    "_doc": "WP253 (임시): 장신구가 나왔을 때 같은 단계 안에서 종류별 뽑힘 비중 — 부적 0.4 = 장신구의 약 17%",
+    "ring": 1,
+    "amulet": 1,
+    "charm": 0.4
+  },
   "craftTimeMult": {
     "1": 2.2,
     "2": 2.2,
@@ -4496,6 +4501,136 @@
       "vault": true,
       "uniq": {
         "goldPct": 15
+      }
+    },
+    {
+      "id": "guild_spider_sword",
+      "name": "여왕 거미 송곳검",
+      "slot": "right",
+      "kind": "sword",
+      "tier": 5,
+      "special": true,
+      "guild": true,
+      "boss": "giant_spider",
+      "unlockForgeLevel": 9,
+      "craftSec": 10800,
+      "power": 121,
+      "sellPrice": 60000,
+      "goldCost": 50000,
+      "recipe": [
+        {
+          "materialId": "boss_shard_giant_spider",
+          "qty": 8
+        },
+        {
+          "materialId": "mithril",
+          "qty": 20
+        },
+        {
+          "materialId": "dragon_scale",
+          "qty": 3
+        }
+      ],
+      "uniq": {
+        "raidPct": 8
+      }
+    },
+    {
+      "id": "guild_spider_plate",
+      "name": "거미줄 판금 갑옷",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "heavy",
+      "tier": 5,
+      "special": true,
+      "guild": true,
+      "boss": "giant_spider",
+      "unlockForgeLevel": 9,
+      "craftSec": 9000,
+      "power": 111,
+      "sellPrice": 45000,
+      "goldCost": 40000,
+      "recipe": [
+        {
+          "materialId": "boss_shard_giant_spider",
+          "qty": 6
+        },
+        {
+          "materialId": "mithril",
+          "qty": 15
+        },
+        {
+          "materialId": "leather",
+          "qty": 20
+        }
+      ],
+      "uniq": {
+        "anvilPct": 10
+      }
+    },
+    {
+      "id": "guild_ash_helm",
+      "name": "잿불 대악마 투구",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "heavy",
+      "tier": 5,
+      "special": true,
+      "guild": true,
+      "boss": "ash_imp",
+      "unlockForgeLevel": 9,
+      "craftSec": 9000,
+      "power": 65,
+      "sellPrice": 45000,
+      "goldCost": 40000,
+      "recipe": [
+        {
+          "materialId": "boss_shard_ash_imp",
+          "qty": 6
+        },
+        {
+          "materialId": "firestone",
+          "qty": 6
+        },
+        {
+          "materialId": "mithril",
+          "qty": 15
+        }
+      ],
+      "uniq": {
+        "shardPct": 25
+      }
+    },
+    {
+      "id": "guild_ash_ring",
+      "name": "잿불 인장 반지",
+      "slot": "ring",
+      "kind": "ring",
+      "tier": 5,
+      "special": true,
+      "guild": true,
+      "boss": "ash_imp",
+      "unlockForgeLevel": 9,
+      "craftSec": 7200,
+      "power": 39,
+      "sellPrice": 40000,
+      "goldCost": 40000,
+      "recipe": [
+        {
+          "materialId": "boss_shard_ash_imp",
+          "qty": 6
+        },
+        {
+          "materialId": "mana_stone",
+          "qty": 10
+        },
+        {
+          "materialId": "silver",
+          "qty": 10
+        }
+      ],
+      "uniq": {
+        "pvpGoldPct": 10
       }
     }
   ]

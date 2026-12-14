@@ -243,6 +243,22 @@
         "vaultPp": 15,
         "vaultFree": 1
       }
+    },
+    {
+      "id": "set_guild_raid",
+      "guild": true,
+      "items": [
+        "guild_spider_sword",
+        "guild_spider_plate",
+        "guild_ash_helm",
+        "guild_ash_ring"
+      ],
+      "half": {
+        "raidPct": 5
+      },
+      "full": {
+        "anvilPct": 10
+      }
     }
   ],
   "_doc222": "WP222 (임시): 세트는 지역과 떼어 rareSets — 2개 이상 던전 장비를 섞어, 한 세트 안 칸 중복 없음, 4~7조각. 절반(올림) 착용 half · 전부 착용 full 효과. 수치는 예전 4조각 세트(2세트·4세트) × 조각 수/4. regionLootPct는 그 세트 조각이 나오는 던전들의 파견에만. 드롭 표(regions[].items·loose)는 WP219 그대로.",

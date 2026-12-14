@@ -185,5 +185,9 @@
   "/items/[vault_queen_necklace]/name": "末代王后項鍊",
   "/items/[vault_mimic_dagger]/name": "寶箱怪牙短劍",
   "/items/[vault_golem_heart]/name": "黃金魔像之心",
-  "/items/[vault_lizard_tail]/name": "寶物蜥蜴尾巴"
+  "/items/[vault_lizard_tail]/name": "寶物蜥蜴尾巴",
+  "/items/[guild_spider_sword]/name": "蛛后刺劍",
+  "/items/[guild_spider_plate]/name": "蛛絲板甲",
+  "/items/[guild_ash_ring]/name": "餘燼印章戒指",
+  "/items/[guild_ash_helm]/name": "灰焰大惡魔頭盔"
 }

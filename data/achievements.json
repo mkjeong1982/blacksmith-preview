@@ -852,6 +852,105 @@
       "goal": 100,
       "crystals": 25,
       "gate": "gallery"
+    },
+    {
+      "id": "guild_join_1",
+      "name": "길드의 일원",
+      "desc": "길드에 처음 가입하기",
+      "key": "guildJoins",
+      "goal": 1,
+      "crystals": 10,
+      "gate": "guild"
+    },
+    {
+      "id": "guild_raid_1",
+      "name": "첫 토벌",
+      "desc": "토벌전에 모험가 보내기 1번",
+      "key": "raidJoins",
+      "goal": 1,
+      "crystals": 10,
+      "gate": "guild"
+    },
+    {
+      "id": "guild_raid_5",
+      "name": "토벌 단골",
+      "desc": "토벌전에 모험가 보내기 5번",
+      "key": "raidJoins",
+      "goal": 5,
+      "crystals": 30,
+      "gate": "guild"
+    },
+    {
+      "id": "guild_raid_20",
+      "name": "토벌 베테랑",
+      "desc": "토벌전에 모험가 보내기 20번",
+      "key": "raidJoins",
+      "goal": 20,
+      "crystals": 50,
+      "gate": "guild"
+    },
+    {
+      "id": "guild_boss_2",
+      "name": "보스 사냥꾼",
+      "desc": "토벌 보스 2종 처치",
+      "key": "raidBossKinds",
+      "goal": 2,
+      "crystals": 40,
+      "gate": "guild"
+    },
+    {
+      "id": "guild_gear_1",
+      "name": "길드 장인",
+      "desc": "길드 전용 장비 처음 만들기",
+      "key": "guildGear",
+      "goal": 1,
+      "crystals": 30,
+      "gate": "guild"
+    },
+    {
+      "id": "guild_set_2",
+      "name": "토벌 세트 절반",
+      "desc": "한 모험가가 길드 세트 2부위 착용",
+      "key": "guildSetMax",
+      "goal": 2,
+      "crystals": 30,
+      "gate": "guild"
+    },
+    {
+      "id": "guild_set_4",
+      "name": "토벌 세트 완성",
+      "desc": "한 모험가가 길드 세트 4부위 착용",
+      "key": "guildSetMax",
+      "goal": 4,
+      "crystals": 60,
+      "gate": "guild"
+    },
+    {
+      "id": "guild_raid_top",
+      "name": "토벌 에이스",
+      "desc": "토벌전 기여 1위 하기",
+      "key": "raidTop",
+      "goal": 1,
+      "crystals": 30,
+      "gate": "guild"
+    },
+    {
+      "id": "guild_anvil_10",
+      "name": "의뢰 일꾼",
+      "desc": "길드 의뢰에 모루 10번 맡기기",
+      "key": "anvilLends",
+      "goal": 10,
+      "crystals": 30,
+      "gate": "guild"
+    },
+    {
+      "id": "guild_lend_5",
+      "name": "나눔 대장장이",
+      "desc": "대여함 장비를 길드원이 5번 빌려 가기",
+      "key": "lendsGiven",
+      "goal": 5,
+      "crystals": 30,
+      "gate": "guild"
     }
   ]
 }
