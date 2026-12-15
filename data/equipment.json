@@ -4685,7 +4685,8 @@
       "sellPrice": 2952,
       "uniq": {
         "raidPct": 5
-      }
+      },
+      "art": "raid_spider_armor"
     },
     {
       "id": "raid_spider_armor_legend",
@@ -4703,7 +4704,8 @@
       "sellPrice": 4428,
       "uniq": {
         "raidPct": 10
-      }
+      },
+      "art": "raid_spider_armor"
     },
     {
       "id": "raid_spider_helm_rare",
@@ -4721,7 +4723,8 @@
       "sellPrice": 3220,
       "uniq": {
         "raidPct": 5
-      }
+      },
+      "art": "raid_spider_helm"
     },
     {
       "id": "raid_spider_helm_legend",
@@ -4739,7 +4742,8 @@
       "sellPrice": 4830,
       "uniq": {
         "raidPct": 10
-      }
+      },
+      "art": "raid_spider_helm"
     },
     {
       "id": "raid_spider_amulet_rare",
@@ -4757,7 +4761,8 @@
       "sellPrice": 2400,
       "uniq": {
         "raidPct": 5
-      }
+      },
+      "art": "raid_spider_amulet"
     },
     {
       "id": "raid_spider_amulet_legend",
@@ -4775,7 +4780,8 @@
       "sellPrice": 3600,
       "uniq": {
         "raidPct": 10
-      }
+      },
+      "art": "raid_spider_amulet"
     },
     {
       "id": "raid_ash_right_rare",
@@ -4792,7 +4798,8 @@
       "sellPrice": 10888,
       "uniq": {
         "raidPct": 5
-      }
+      },
+      "art": "raid_ash_weapon"
     },
     {
       "id": "raid_ash_right_legend",
@@ -4809,7 +4816,8 @@
       "sellPrice": 16332,
       "uniq": {
         "raidPct": 10
-      }
+      },
+      "art": "raid_ash_weapon"
     },
     {
       "id": "raid_ash_armor_rare",
@@ -4827,7 +4835,8 @@
       "sellPrice": 17856,
       "uniq": {
         "raidPct": 5
-      }
+      },
+      "art": "raid_ash_armor"
     },
     {
       "id": "raid_ash_armor_legend",
@@ -4845,7 +4854,8 @@
       "sellPrice": 26784,
       "uniq": {
         "raidPct": 10
-      }
+      },
+      "art": "raid_ash_armor"
     },
     {
       "id": "raid_ash_helm_rare",
@@ -4863,7 +4873,8 @@
       "sellPrice": 4016,
       "uniq": {
         "raidPct": 5
-      }
+      },
+      "art": "raid_ash_helm"
     },
     {
       "id": "raid_ash_helm_legend",
@@ -4881,7 +4892,8 @@
       "sellPrice": 6024,
       "uniq": {
         "raidPct": 10
-      }
+      },
+      "art": "raid_ash_helm"
     },
     {
       "id": "raid_ash_amulet_rare",
@@ -4899,7 +4911,8 @@
       "sellPrice": 3600,
       "uniq": {
         "raidPct": 5
-      }
+      },
+      "art": "raid_ash_amulet"
     },
     {
       "id": "raid_ash_amulet_legend",
@@ -4917,7 +4930,8 @@
       "sellPrice": 5400,
       "uniq": {
         "raidPct": 10
-      }
+      },
+      "art": "raid_ash_amulet"
     }
   ]
 }
