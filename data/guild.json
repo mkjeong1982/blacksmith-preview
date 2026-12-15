@@ -74,7 +74,7 @@
     "hour": 20,
     "hours": 48,
     "maxHeroes": 3, "maxTotal": 20,
-    "hpCoef": 1450, "heroShare": [0.46, 0.8, 1], "exp": { "base": 1.5, "perContrib": 3, "won": 1 }, "drops": { "legendPct": 15, "twoFrom": 10 },
+    "hpCoef": 1050, "fight": { "_note": "WP646 (임시) 서버 전투 시뮬(분 단위) — 최소 인원 = 정원 minCrewPct% (최소 minCrew)이 모이면 보스 등장, 보스 피해 = dmgPerMin × 전장 인원(HP 100 기준, 앞줄 ×frontTake·탱 ×tankTake 더 맞되 tankGuardPct% 막음, 강할수록 덜 아픔), 힐러 healEveryMin분마다 heal %(없으면 healDefault), 쓰러지면 recoverMin분 회복 뒤 재투입, 전장 0 + 멀쩡한 대기 0 = 전멸 실패. md_docs/guild-wp646.md", "minCrewPct": 50, "minCrew": 2, "dmgPerMin": 1.0, "frontTake": 2, "tankTake": 1.5, "tankGuardPct": 60, "healEveryMin": 1, "healDefault": 5, "recoverMin": 45, "regenPerMin": 0.1, "frontMax": 5, "backMax": 5 }, "heroShare": [0.46, 0.8, 1], "exp": { "base": 1.5, "perContrib": 3, "won": 1 }, "drops": { "legendPct": 15, "twoFrom": 10 },
     "cheerPct": 20,
     "cheerHours": 24,
     "failPct": 30,
