@@ -1,0 +1,1145 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>아이템 확장 제안</title><style>body{font:14px/1.55 -apple-system,sans-serif;max-width:1100px;margin:16px auto;padding:0 12px;color:#222}table{border-collapse:collapse;font-size:12.5px;margin:8px 0 18px;display:block;overflow-x:auto}th,td{border:1px solid #ccc;padding:4px 6px;vertical-align:top}th{background:#f3eee6;position:sticky;top:0}tr:nth-child(even) td{background:#fafafa}h2{border-bottom:2px solid #c96;padding-bottom:3px;margin-top:28px}code{background:#f2f2f2;padding:0 3px}</style><h1>아이템 확장 제안서 — 잊혀진 보물고 업그레이드 + 탐험지 대량 추가 + 비주류 개선 (2026-12-15, 전부 임시)</h1>
+<blockquote>
+<p>성격: <strong>설계 제안만</strong>. 코드·데이터·그래픽 변경 없음. 모든 수치는 <strong>임시</strong>(시뮬·로그 확인 전).
+기준 데이터: <code>public/data/equipment.json</code>(200종) · <code>regions.json</code>(vault) · <code>rare-recipes.json</code>(rareSets·treasures·relics) · <code>pvp.json</code>(effects·itemEffects·setSkills) · <code>raid.json</code>(roles) · <code>guild.json</code>(raid.fight) · <code>src/systems/{power,stats,rareSets,raid,guildGear,vault}.ts</code>.
+사용 데이터(보유율·장착률)는 서버 조회를 하지 않았으므로 <strong>수치·구조 근거로만</strong> 판단했다(“존재감 없음” = 같은 칸·같은 티어 대안보다 약하거나 효과·역할이 없음).</p>
+</blockquote>
+<hr>
+<h2>A. 현황 요약</h2>
+<h3>A-1. 탐험지 · 진행 단계</h3>
+<table>
+<thead>
+<tr>
+<th>탐험지</th>
+<th>필요 전투력</th>
+<th>시간</th>
+<th>장비 드롭 티어</th>
+<th>희귀 두루마리(귀환당)</th>
+<th>희귀(세트용 items / loose)</th>
+<th>명품(귀환당)</th>
+<th>토벌 보스</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>마을 뒷산</td>
+<td>0</td>
+<td>3분</td>
+<td>Ⅰ</td>
+<td>0.4%</td>
+<td>0 / 4</td>
+<td>0.05% · 2종</td>
+<td>(멧돼지, 꺼짐)</td>
+</tr>
+<tr>
+<td>폐광</td>
+<td>30</td>
+<td>10분</td>
+<td>Ⅰ~Ⅱ</td>
+<td>0.5%</td>
+<td>0 / 4</td>
+<td>0.06% · 2종</td>
+<td>(아기 골렘, 꺼짐)</td>
+</tr>
+<tr>
+<td>고블린 숲</td>
+<td>80</td>
+<td>30분</td>
+<td>Ⅱ~Ⅲ</td>
+<td>0.5%</td>
+<td>0 / 4</td>
+<td>0.07% · 2종</td>
+<td><strong>여왕 거미(켜짐)</strong></td>
+</tr>
+<tr>
+<td>화산 동굴</td>
+<td>200</td>
+<td>2시간</td>
+<td>Ⅲ~Ⅳ</td>
+<td>0.962%</td>
+<td>8 / 3</td>
+<td>0.09% · 2종</td>
+<td><strong>잿불 대악마(켜짐)</strong></td>
+</tr>
+<tr>
+<td>용의 둥지</td>
+<td>400</td>
+<td>4시간</td>
+<td>Ⅳ~Ⅴ</td>
+<td>1.238%</td>
+<td>8 / 3</td>
+<td>0.11% · 2종</td>
+<td>(꺼짐)</td>
+</tr>
+<tr>
+<td>잊혀진 보물고</td>
+<td>500</td>
+<td>4시간</td>
+<td>전용 Ⅵ</td>
+<td>보상 표(아래)</td>
+<td>—</td>
+<td>전용 10종</td>
+<td>(황금 골렘, 꺼짐)</td>
+</tr>
+<tr>
+<td>얼음 협곡</td>
+<td>700</td>
+<td>6시간</td>
+<td>Ⅴ</td>
+<td>1.513%</td>
+<td>8 / 3</td>
+<td>0.13% · 2종</td>
+<td>(꺼짐)</td>
+</tr>
+<tr>
+<td>하늘 유적</td>
+<td>880</td>
+<td>8시간</td>
+<td>Ⅴ~Ⅵ</td>
+<td>1.788%</td>
+<td>8 / 3</td>
+<td>0.15% · 2종</td>
+<td>(꺼짐)</td>
+</tr>
+</tbody></table>
+<ul>
+<li>장비 수: 일반 제작 Ⅰ<del>Ⅵ 92(검·도끼·창·활·망치·장궁·방패·투구 2종·갑옷 2종·장화 2종) · 장신구 18(반지·바람 목걸이·행운 부적 Ⅰ</del>Ⅵ) · 희귀 레시피 50 · 유물 6 · 지역 명품 14 · 보물고 전용 10 · 길드 제작 4 · 토벌 드롭 16.</li>
+<li>세트: 8종(set_trailhead·miner·hunter·bulwark·frostknight·storm·royal·guild_raid). 대련 세트 스킬은 앞 6종만(왕가·길드 세트는 없음).</li>
+<li>착용 레벨(wearLevel): Ⅰ 1 · Ⅱ 4 · Ⅲ 11 · Ⅳ 21 · Ⅴ 39 · Ⅵ 48 · Ⅶ 50(최대).</li>
+</ul>
+<h3>A-2. 보물고 현재 표 (WP436·438)</h3>
+<ul>
+<li>무료 3 → 광고 5 → 💎5(무제한). 귀환마다 1개 + 추가 1개(행운×0.25%p, 상한 25%p, 왕가 세트 7부위 +15%p).</li>
+<li>표: 조각 40 · 재료 26 · 두루마리 21.7 · 완성 희귀 9 · <strong>전용 3</strong> · 유물 0.3. 주말 전용 4.5.</li>
+<li>전용 10종 비중 합 104(왕가 7부위 = 68). 왕가 세트 혼자 완성 평균 약 120일(<code>vault-supply.md</code>), <strong>거래소 취소(WP480)로 거래 보충 불가</strong>.</li>
+</ul>
+<h3>A-3. 밸런스 기준값 (같은 티어 일반 장비 = “전투력 곡선”)</h3>
+<table>
+<thead>
+<tr>
+<th>티어</th>
+<th>한손검</th>
+<th>양손(망치)</th>
+<th>방패</th>
+<th>투구(무거움/보통)</th>
+<th>갑옷(무거움/보통)</th>
+<th>장화(무거움/보통)</th>
+<th>반지</th>
+<th>목걸이 행동력</th>
+<th>부적 행운</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ⅲ</td>
+<td>40</td>
+<td>75</td>
+<td>17</td>
+<td>22</td>
+<td>38</td>
+<td>18</td>
+<td>13</td>
+<td>14</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Ⅳ</td>
+<td>70</td>
+<td>129</td>
+<td>29</td>
+<td>38</td>
+<td>66</td>
+<td>32</td>
+<td>23</td>
+<td>22</td>
+<td>22</td>
+</tr>
+<tr>
+<td>Ⅴ</td>
+<td>115</td>
+<td>208</td>
+<td>47</td>
+<td>62</td>
+<td>106</td>
+<td>50</td>
+<td>37</td>
+<td>32</td>
+<td>32</td>
+</tr>
+<tr>
+<td>Ⅵ</td>
+<td>179</td>
+<td>333</td>
+<td>75</td>
+<td>99</td>
+<td>170</td>
+<td>80</td>
+<td>56</td>
+<td>48</td>
+<td>48</td>
+</tr>
+<tr>
+<td>Ⅶ(희귀만)</td>
+<td>—</td>
+<td>450</td>
+<td>—</td>
+<td>134</td>
+<td>241</td>
+<td>114</td>
+<td>—</td>
+<td>65</td>
+<td>—</td>
+</tr>
+</tbody></table>
+<ul>
+<li>등급별 배율(현행 관례): 희귀 레시피 = 곡선 ×1.05<del>1.15(+보석 칸) · 명품/보물고 전용 = 곡선 ×0.97</del>1.03 + 고유 효과 · 토벌 전설 = ×1.18(Ⅵ 검 211).</li>
+<li>강화 배율 +10 = ×3.0, 행운/행동력도 같은 배율.</li>
+<li>상한: 행운 → 희귀 재료 40에서, 덤 80에서, 보물고 추가 100에서 상한 · 행동력 60에서 시간 −30% 상한 · 팀 명품 효과 판매 15%·강화 5%p·제작 10% · 길드 장비 raidPct 30.</li>
+<li>대련 효과 13종(crit·thunder·bleed·burn·freeze·slow·shield·lifesteal·counter·double·heal·taunt·rage), 한 모험가 같은 효과 중복 X, 세트 스킬은 <strong>세트 전부 착용 시</strong> 1개.</li>
+<li>토벌 역할(WP642): heal 효과 → 힐러 · taunt/shield 효과·방패·망치 → 탱커 · 활 → 원거리 · 그 밖 무기 → 근접. 힐량 = 5% × (1 + (티어−1)×0.08), <strong>가장 좋은 1개만</strong>.</li>
+</ul>
+<h3>A-4. 구조적 문제 (이번 제안의 출발점)</h3>
+<ol>
+<li><strong>힐러 장비 4종뿐</strong>: cloudsilk_armor·sky_feather_armor(Ⅶ 하늘 유적) + 유물 2종(약 40일에 유물 1개). 켜진 토벌(고블린 숲·화산)을 뛰는 Ⅲ~Ⅴ 단계엔 사실상 힐러가 없음 → 전멸·회복 대기 의존.</li>
+<li><strong>창 계열 무주공산</strong>: 어느 직업의 주무기도 아님(주무기 +10% 없음), 전투력 = 검의 80%(Ⅵ 144 vs 179), 판매가도 최저.</li>
+<li><strong>도끼 &lt; 망치</strong>: 같은 전사 주무기인데 망치가 전투력 +3~5%·강화 +10%p·판매가↑ → 도끼는 그레고(선호 도끼) 말고 이유 없음.</li>
+<li><strong>명품·보물고 전용은 토벌 역할 판정에서 빠짐</strong>: <code>raidRoles</code>가 <code>special</code> 장비의 대련 효과만 봄 → 예: vault_golem_heart(shield)를 껴도 탱커 아님.</li>
+<li><strong>보물고 전용 7종 대련 효과 없음</strong> + 왕가 세트 대련 세트 스킬 없음.</li>
+<li><strong>희귀 레시피 25종이 세트 밖</strong>이고 그중 12종은 고유 효과도 없음(전투력만).</li>
+<li><strong>보물고 전용 Ⅵ인데 입장 단계(전투력 500 ≈ Ⅴ 장비)는 착용 Lv.48 이전</strong> → 들고 와도 한동안 못 낌.</li>
+</ol>
+<hr>
+<h2>B. 잊혀진 보물고 추가 레어템 (15종 V1~V15, 전부 임시)</h2>
+<p><strong>획득 구조(데이터만으로 가능)</strong>: 전용 비중 표에 15종(합 69)을 넣고, 보상 표 전용 3% → <strong>5%</strong>(조각 40 → 38), 주말 4.5 → <strong>7.5</strong>. 이러면 왕가 세트 부위 확률은 3%×68/104 = 1.96% → 5%×68/173 = <strong>1.96% 그대로</strong>(희소성 유지) — 새 아이템만 순증.
+아래 “귀환당”은 평일 기준 = 5% × 비중/173.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>이름</th>
+<th>부위(종류·무게)</th>
+<th>등급</th>
+<th>권장 단계</th>
+<th>기본 능력치</th>
+<th>고유 효과 / 대련 효과</th>
+<th>쓰임</th>
+<th>획득·확률</th>
+<th>밸런스 메모</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>V1</td>
+<td>잠든 근위대장의 대방패</td>
+<td>왼손(방패·무거움)</td>
+<td>보물고 전용</td>
+<td>Ⅵ(Lv.48)</td>
+<td>전투력 78</td>
+<td>부상 −10% / taunt</td>
+<td>토벌 탱커·대련 앞줄</td>
+<td>비중 5 · 0.145%</td>
+<td>일반 Ⅵ 방패 75의 1.04배. 무거운 Ⅵ 방패 첫 비희귀</td>
+</tr>
+<tr>
+<td>V2</td>
+<td>금고지기 사슬 투구</td>
+<td>투구(무거움)</td>
+<td>전용</td>
+<td>Ⅵ</td>
+<td>100</td>
+<td>방어구 칸 +5% / shield</td>
+<td>탱커</td>
+<td>5 · 0.145%</td>
+<td>armorPct는 세트 보너스 키 재사용(uniq로 합산됨)</td>
+</tr>
+<tr>
+<td>V3</td>
+<td>녹슨 근위 판금갑옷</td>
+<td>갑옷(무거움)</td>
+<td>전용</td>
+<td>Ⅵ</td>
+<td>168</td>
+<td>토벌 기여 +5%(raidPct) / counter</td>
+<td>탱커</td>
+<td>4 · 0.116%</td>
+<td>raidPct는 길드 장비 상한 30에 같이 묶음</td>
+</tr>
+<tr>
+<td>V4</td>
+<td>성유 등불 목걸이</td>
+<td>목걸이</td>
+<td>전용</td>
+<td><strong>Ⅴ(Lv.39)</strong></td>
+<td>행동력 30</td>
+<td>부상 회복 +20%(healPct) / <strong>heal</strong></td>
+<td><strong>토벌 힐러</strong></td>
+<td>6 · 0.173%</td>
+<td>보물고 입장 단계(Ⅴ)에서 바로 쓰는 힐러 장비. 행동력은 Ⅴ 32보다 낮게</td>
+</tr>
+<tr>
+<td>V5</td>
+<td>순례자의 은 성배</td>
+<td>반지 칸(부적)</td>
+<td>전용</td>
+<td>Ⅵ</td>
+<td>행운 40</td>
+<td>경험치 +8% / <strong>heal</strong></td>
+<td>힐러</td>
+<td>4 · 0.116%</td>
+<td>행운 Ⅵ 부적 48보다 낮음(효과값)</td>
+</tr>
+<tr>
+<td>V6</td>
+<td>사제의 비단 두건</td>
+<td>투구(가벼움)</td>
+<td>전용</td>
+<td><strong>Ⅴ</strong></td>
+<td>44</td>
+<td>부상 −8% / <strong>heal</strong></td>
+<td>힐러(궁수·척후병도 착용)</td>
+<td>6 · 0.173%</td>
+<td>가벼운 Ⅴ 투구 43 수준</td>
+</tr>
+<tr>
+<td>V7</td>
+<td>황금 미믹 혀 검</td>
+<td>오른손(검)</td>
+<td>전용</td>
+<td>Ⅵ</td>
+<td>182</td>
+<td>덤 골드 +10% / bleed</td>
+<td>근접 딜러</td>
+<td>4 · 0.116%</td>
+<td>하늘검 179의 1.02배, 희귀 고룡 송곳니 188 미만</td>
+</tr>
+<tr>
+<td>V8</td>
+<td>도둑왕의 그림자 장화</td>
+<td>장화(가벼움)</td>
+<td>전용</td>
+<td>Ⅵ</td>
+<td>56 · 행동력 12</td>
+<td>파견 시간 −5% / double</td>
+<td>근접(척후병)</td>
+<td>5 · 0.145%</td>
+<td>가벼운 Ⅵ 장화 54 수준</td>
+</tr>
+<tr>
+<td>V9</td>
+<td>왕실 사냥꾼 장궁</td>
+<td>오른손(장궁·양손)</td>
+<td>전용</td>
+<td>Ⅵ</td>
+<td>296 · itemPp 3</td>
+<td>주무기 +4%(weaponPct) / crit</td>
+<td>원거리 딜러</td>
+<td>4 · 0.116%</td>
+<td>서리여왕 장궁 308(희귀) 미만</td>
+</tr>
+<tr>
+<td>V10</td>
+<td>금화 화살 활</td>
+<td>오른손(활·양손)</td>
+<td>전용</td>
+<td><strong>Ⅴ</strong></td>
+<td>168</td>
+<td>덤 골드 +10% / double</td>
+<td>원거리</td>
+<td>5 · 0.145%</td>
+<td>용 활 164의 1.02배</td>
+</tr>
+<tr>
+<td>V11</td>
+<td>두드리면 금 나오는 망치</td>
+<td>오른손(망치·양손)</td>
+<td>전용</td>
+<td>Ⅵ</td>
+<td>335 · 강화 +10%p</td>
+<td>대장장이 강화 +2%p(팀 상한 5) / rage</td>
+<td>탱커+근접(망치)</td>
+<td>3 · 0.087%</td>
+<td>하늘 망치 333 수준. 상한 공유라 왕비 목걸이와 겹쳐도 5%p</td>
+</tr>
+<tr>
+<td>V12</td>
+<td>잊혀진 기사의 창</td>
+<td>오른손(창)</td>
+<td>전용</td>
+<td>Ⅵ</td>
+<td>165</td>
+<td>조각 +4%p(shardPp) / freeze</td>
+<td>근접(창+방패 탱 빌드, E-1)</td>
+<td>5 · 0.145%</td>
+<td>창 개선(E-1) 후 곡선 170 기준 0.97배</td>
+</tr>
+<tr>
+<td>V13</td>
+<td>황금 골렘 주먹 반지</td>
+<td>반지</td>
+<td>전용</td>
+<td>Ⅵ</td>
+<td>58</td>
+<td>토벌 기여 +4% / counter</td>
+<td>탱커</td>
+<td>5 · 0.145%</td>
+<td>반지 56의 1.04배</td>
+</tr>
+<tr>
+<td>V14</td>
+<td>멈춘 모래시계 목걸이</td>
+<td>목걸이</td>
+<td>전용</td>
+<td>Ⅵ</td>
+<td>행동력 48</td>
+<td>기력 소모 −8% / slow</td>
+<td>파견 효율·대련</td>
+<td>4 · 0.116%</td>
+<td>하늘 목걸이 48과 같음, 가치 = 기력</td>
+</tr>
+<tr>
+<td>V15</td>
+<td>먼지 비단 사냥복</td>
+<td>갑옷(가벼움)</td>
+<td>전용</td>
+<td><strong>Ⅴ</strong></td>
+<td>75</td>
+<td>파견 시간 −6% / shield</td>
+<td>원거리·척후</td>
+<td>4 · 0.116%</td>
+<td>가벼운 Ⅴ 갑옷 73 수준</td>
+</tr>
+</tbody></table>
+<ul>
+<li>Ⅴ 4종(V4·V6·V10·V15)은 <strong>보물고 입장 직후(전투력 500)에도 낄 수 있게</strong> 해 A-4 ⑦을 메움.</li>
+<li>힐러 3종(V4·V5·V6) 비중 합 16 → 하루 8회 입장 기준 약 0.04개/일(약 25일에 1개). 힐러 공급의 본류는 D(탐험지)에서.</li>
+<li>요일 표: 왕가 2종/일 그대로 두고, 새 15종은 <strong>주말 전용 비중 ×2</strong>(토·일 “깊은 방 열리는 날”) 제안.</li>
+<li>선택(신규 메커니즘, 코드 필요): <strong>왕가 인장</strong> — 전용이 안 나온 귀환마다 인장 1, 60개로 아직 없는 왕가 부위 1개 선택. 거래 없는 구조에서 120일 완성의 꼬리(상위 10% 52개)를 자름.</li>
+</ul>
+<hr>
+<h2>C. 신규 세트 (5종, 전부 임시)</h2>
+<p>세트 판정·보너스는 기존 <code>rareSets</code>(half = 절반 올림, full = 전부) 그대로. 대련 세트 스킬은 기존 효과를 base로(배율 기존 관례 ×1.5).</p>
+<table>
+<thead>
+<tr>
+<th>세트</th>
+<th>구성(부위 · 출처)</th>
+<th>절반 효과</th>
+<th>전부 효과</th>
+<th>대련 세트 스킬</th>
+<th>대상 역할 · 토벌 시너지</th>
+<th>획득처</th>
+<th>밸런스 메모</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>C1 금고 수호대</td>
+<td>V1 방패 · V2 투구 · V3 갑옷 · V13 반지 (4)</td>
+<td>2부위: 방어구 칸 +8%</td>
+<td>4부위: 부상 −20% · 토벌 기여 +5%</td>
+<td>taunt (chance ×1.5)</td>
+<td><strong>탱커</strong> — 앞줄 tankGuard 60%를 오래 버팀</td>
+<td>보물고</td>
+<td>전투력 보너스는 방어 칸만 → 대련 공격력 인플레 없음</td>
+</tr>
+<tr>
+<td>C2 성유 순례자</td>
+<td>V4 목걸이 · V5 부적 · V6 두건 · D-F1 설원 순례자 털장화 (4)</td>
+<td>2부위: 부상 회복 +25%</td>
+<td>4부위: 토벌 기여 +5% · <strong>토벌 힐량 ×1.3</strong>(신규 메커니즘, 코드 필요)</td>
+<td>heal (chance ×1.5)</td>
+<td><strong>힐러</strong> — 지금 힐량은 “가장 좋은 1개”라 세트가 아니면 더 낄 이유 없음 → 세트로 보상</td>
+<td>보물고 + 얼음 협곡</td>
+<td>힐량 ×1.3 = Ⅵ 6.5% → 8.5%. 전멸률 영향 커서 단독 시뮬 필수</td>
+</tr>
+<tr>
+<td>C3 그림자 도적단</td>
+<td>V7 검 · V8 장화 · D-E1 와이번 가죽 복면 · D-C4 소매치기 반지 (4)</td>
+<td>2부위: 주무기 +8%</td>
+<td>4부위: 덤 골드 +15% · 전체 전투력 +3%</td>
+<td>double (chance ×1.5)</td>
+<td><strong>근접 딜러</strong>(검사·척후병)</td>
+<td>보물고 + 용의 둥지 + 고블린 숲</td>
+<td>powerPct 3은 기존 frostknight 9·storm 10보다 작게(보물고 = 효용 중심)</td>
+</tr>
+<tr>
+<td>C4 별빛 사수</td>
+<td>V9 장궁 · V15 사냥복 · D-G1 별지기 깃털모 · D-F2 서리 별 목걸이 (4)</td>
+<td>2부위: 주무기 +8%</td>
+<td>4부위: 파견 시간 −8% · 행운 +10</td>
+<td>crit (chance ×1.5)</td>
+<td><strong>원거리 딜러</strong>(궁수·엘라린)</td>
+<td>보물고 + 얼음 협곡 + 하늘 유적</td>
+<td>set_hunter(행운·시간)와 역할 겹침 → 이쪽은 무기 % 쪽으로</td>
+</tr>
+<tr>
+<td>C5 황금 골렘 토벌대(길드)</td>
+<td>골렘 망치 · 골렘 방패 · 골렘 투구 · 골렘 목걸이 (4, <code>guild: true</code>) — 보스 조각 <code>boss_shard_gold_golem</code> + 골드 제작</td>
+<td>2부위: 토벌 기여 +5%</td>
+<td>4부위: <strong>보물고 추가 보상 +8%p</strong>(vaultPp)</td>
+<td>없음(기존 길드 세트 관례)</td>
+<td>길드 토벌 “잊혀진 보물고 — 황금 골렘”(raid.json 이미 on:false로 존재) 개방과 묶음 → <strong>길드 + 보물고 업그레이드 연결고리</strong></td>
+<td>길드 토벌(황금 골렘) 조각</td>
+<td>vaultPp 합산 상한 신설 필요: 행운 25 + 왕가 15 + 골렘 8 = 48 → <strong>상한 40%p</strong>(신규, 코드 한 줄)</td>
+</tr>
+</tbody></table>
+<ul>
+<li>C5 아이템 4종 수치(임시): 골렘 망치 Ⅵ 335(enhancePp 10, raidPct 8) · 골렘 방패 Ⅵ 78(무거움, anvilPct 10) · 골렘 투구 Ⅵ 100(무거움, shardPct 25) · 골렘 목걸이 Ⅵ 행동력 48(pvpGoldPct 10) — 기존 guild_* 4종과 같은 키·같은 상한(guildGear CAP).</li>
+<li>황금 골렘 토벌 드롭(WP641 방식) rare/legend 8종 추가는 그래픽 부담이 커서 <strong>2차</strong>로 미룸(F-4).</li>
+</ul>
+<hr>
+<h2>D. 기존 탐험지 추가 아이템 (31종, 전부 임시)</h2>
+<ul>
+<li>종류 표기: <strong>일반</strong>(대장간 제작 목록, unlockForgeLevel) · <strong>희귀</strong>(지역 두루마리 <code>loose</code>, 세트 밖) · <strong>명품</strong>(<code>treasures</code>, 완성품 드롭).</li>
+<li>원칙: 각 지역에 <strong>힐러 장비 1개 이상</strong>(A-4 ①), <strong>창·무거운 방패 보강</strong>(②·탱커), 새 재료 없음(기존 재료만).</li>
+<li>두루마리·명품 풀이 커지는 만큼 지역 확률을 같이 올려 <strong>기존 세트 수집 속도 유지</strong>(F-2).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>지역</th>
+<th>이름</th>
+<th>부위(무게)</th>
+<th>종류</th>
+<th>티어</th>
+<th>능력치</th>
+<th>고유 / 대련 효과</th>
+<th>쓰임</th>
+<th>메모</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A1</td>
+<td>마을 뒷산</td>
+<td>꿀벌 지킴이 모자</td>
+<td>투구(가벼움)</td>
+<td>희귀</td>
+<td>Ⅰ</td>
+<td>5</td>
+<td>부상 −5% / counter</td>
+<td>초반 탱커 맛보기</td>
+<td></td>
+</tr>
+<tr>
+<td>A2</td>
+<td>〃</td>
+<td>멧돼지 엄니 창</td>
+<td>오른손(창)</td>
+<td>희귀</td>
+<td>Ⅱ</td>
+<td>21</td>
+<td>경험치 +6% / bleed</td>
+<td>근접</td>
+<td>강철 창 18 → 개선 후 21</td>
+</tr>
+<tr>
+<td>A3</td>
+<td>〃</td>
+<td>약초꾼 손가방</td>
+<td>반지 칸(부적)</td>
+<td>명품</td>
+<td>Ⅰ</td>
+<td>행운 5</td>
+<td>부상 회복 +10% / <strong>heal</strong></td>
+<td><strong>최초 힐러</strong></td>
+<td>고블린 숲 토벌(필요 0) 입문용</td>
+</tr>
+<tr>
+<td>A4</td>
+<td>〃</td>
+<td>통나무 대방패</td>
+<td>왼손(무거움)</td>
+<td>일반</td>
+<td>Ⅱ</td>
+<td>11</td>
+<td>—</td>
+<td>전사 첫 무거운 방패</td>
+<td>재료 목재 6·철광석 2, F3</td>
+</tr>
+<tr>
+<td>B1</td>
+<td>폐광</td>
+<td>광부 조합장 판금</td>
+<td>갑옷(무거움)</td>
+<td>희귀</td>
+<td>Ⅲ</td>
+<td>42</td>
+<td>부상 −8% / shield</td>
+<td>탱커</td>
+<td>마석 판금 38의 1.1배</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>〃</td>
+<td>박쥐 날개 망토</td>
+<td>갑옷(가벼움)</td>
+<td>희귀</td>
+<td>Ⅱ</td>
+<td>16</td>
+<td>파견 시간 −4% / slow</td>
+<td>궁수·척후</td>
+<td></td>
+</tr>
+<tr>
+<td>B3</td>
+<td>〃</td>
+<td>수은등 성수병</td>
+<td>목걸이</td>
+<td>명품</td>
+<td>Ⅱ</td>
+<td>행동력 8</td>
+<td>부상 회복 +10% / <strong>heal</strong></td>
+<td>힐러</td>
+<td></td>
+</tr>
+<tr>
+<td>B4</td>
+<td>〃</td>
+<td>철골 대방패</td>
+<td>왼손(무거움)</td>
+<td>일반</td>
+<td>Ⅲ</td>
+<td>20</td>
+<td>—</td>
+<td>탱커</td>
+<td>F5, 철·석탄·은</td>
+</tr>
+<tr>
+<td>C1</td>
+<td>고블린 숲</td>
+<td>거미줄 붕대 목걸이</td>
+<td>목걸이</td>
+<td>희귀</td>
+<td>Ⅲ</td>
+<td>행동력 15</td>
+<td>부상 회복 +15% / <strong>heal</strong></td>
+<td><strong>여왕 거미 토벌 힐러</strong></td>
+<td>토벌 보스 지역에 힐러 직결</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>〃</td>
+<td>고블린 북채 망치</td>
+<td>오른손(망치·양손)</td>
+<td>희귀</td>
+<td>Ⅲ</td>
+<td>80 · 강화 +10%p</td>
+<td>토벌 기여 +3% / taunt</td>
+<td>탱커</td>
+<td>마석 망치 75의 1.07배</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>〃</td>
+<td>정찰병 사냥 창</td>
+<td>오른손(창)</td>
+<td>희귀</td>
+<td>Ⅲ</td>
+<td>38</td>
+<td>파견 시간 −4% / double</td>
+<td>근접</td>
+<td></td>
+</tr>
+<tr>
+<td>C4</td>
+<td>〃</td>
+<td>소매치기 반지</td>
+<td>반지</td>
+<td>명품</td>
+<td>Ⅲ</td>
+<td>14</td>
+<td>덤 골드 +8% / bleed</td>
+<td>근접(C3 세트)</td>
+<td>세트 C3 부위 — Ⅲ이지만 세트 효과용(기존 set_trailhead도 혼합)</td>
+</tr>
+<tr>
+<td>D1</td>
+<td>화산 동굴</td>
+<td>화산 수도승 묵주</td>
+<td>반지 칸(부적)</td>
+<td>희귀</td>
+<td>Ⅳ</td>
+<td>행운 22</td>
+<td>부상 회복 +20% / <strong>heal</strong></td>
+<td><strong>잿불 대악마 토벌 힐러</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>D2</td>
+<td>〃</td>
+<td>흑요석 대방패</td>
+<td>왼손(무거움)</td>
+<td>일반</td>
+<td>Ⅳ</td>
+<td>32</td>
+<td>—</td>
+<td>탱커</td>
+<td>F7, 미스릴·화염석</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>〃</td>
+<td>불도마뱀 꼬리 검</td>
+<td>오른손(검)</td>
+<td>희귀</td>
+<td>Ⅳ</td>
+<td>76</td>
+<td>덤 골드 +8% / burn</td>
+<td>근접</td>
+<td>미스릴검 70의 1.09배</td>
+</tr>
+<tr>
+<td>D4</td>
+<td>〃</td>
+<td>꼬마 악마 뿔피리</td>
+<td>목걸이</td>
+<td>명품</td>
+<td>Ⅳ</td>
+<td>행동력 22</td>
+<td>토벌 기여 +3% / rage</td>
+<td>토벌</td>
+<td></td>
+</tr>
+<tr>
+<td>D5</td>
+<td>〃</td>
+<td>화염 정찰 창</td>
+<td>오른손(창)</td>
+<td>희귀</td>
+<td>Ⅳ</td>
+<td>64</td>
+<td>경험치 +8% / burn</td>
+<td>근접</td>
+<td></td>
+</tr>
+<tr>
+<td>E1</td>
+<td>용의 둥지</td>
+<td>와이번 가죽 복면</td>
+<td>투구(가벼움)</td>
+<td>희귀</td>
+<td>Ⅴ</td>
+<td>46</td>
+<td>파견 시간 −5% / double</td>
+<td>근접(C3 세트)</td>
+<td>용 왕관 43의 1.07배</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>〃</td>
+<td>알껍데기 대방패</td>
+<td>왼손(무거움)</td>
+<td>희귀</td>
+<td>Ⅴ</td>
+<td>52</td>
+<td>부상 −10% / taunt</td>
+<td>탱커</td>
+<td>화산암 방패 50 수준</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>〃</td>
+<td>졸린 용의 오르골</td>
+<td>목걸이</td>
+<td>명품</td>
+<td>Ⅴ</td>
+<td>행동력 32</td>
+<td>기력 소모 −6% / <strong>heal</strong></td>
+<td>힐러</td>
+<td></td>
+</tr>
+<tr>
+<td>E4</td>
+<td>〃</td>
+<td>용비늘 투창</td>
+<td>오른손(창)</td>
+<td>희귀</td>
+<td>Ⅴ</td>
+<td>104</td>
+<td>주무기 +3% / crit</td>
+<td>근접·창 탱</td>
+<td>개선 후 용 창 기준</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>〃</td>
+<td>파수꾼의 졸음 반지</td>
+<td>반지</td>
+<td>명품</td>
+<td>Ⅴ</td>
+<td>38</td>
+<td>부상 회복 +15% / slow</td>
+<td>탱커</td>
+<td></td>
+</tr>
+<tr>
+<td>F1</td>
+<td>얼음 협곡</td>
+<td>설원 순례자 털장화</td>
+<td>장화(가벼움)</td>
+<td>희귀</td>
+<td>Ⅵ</td>
+<td>56</td>
+<td>기력 소모 −6% / shield</td>
+<td>힐러(C2 세트)</td>
+<td></td>
+</tr>
+<tr>
+<td>F2</td>
+<td>〃</td>
+<td>서리 별 목걸이</td>
+<td>목걸이</td>
+<td>희귀</td>
+<td>Ⅵ</td>
+<td>행동력 50</td>
+<td>파견 시간 −4% / freeze</td>
+<td>원거리(C4 세트)</td>
+<td></td>
+</tr>
+<tr>
+<td>F3</td>
+<td>〃</td>
+<td>얼음 골렘 심장 갑옷</td>
+<td>갑옷(무거움)</td>
+<td>희귀</td>
+<td>Ⅵ</td>
+<td>174</td>
+<td>방어구 칸 +4% / counter</td>
+<td>탱커</td>
+<td>빙하 수호 179 미만</td>
+</tr>
+<tr>
+<td>F4</td>
+<td>〃</td>
+<td>눈보라 사수 활</td>
+<td>오른손(활·양손)</td>
+<td>명품</td>
+<td>Ⅵ</td>
+<td>265</td>
+<td>(itemPp 2) / slow</td>
+<td>원거리</td>
+<td>하늘 활 262 수준</td>
+</tr>
+<tr>
+<td>G1</td>
+<td>하늘 유적</td>
+<td>별지기 깃털모</td>
+<td>투구(가벼움)</td>
+<td>희귀</td>
+<td>Ⅶ</td>
+<td>100</td>
+<td>행운 +6 / crit</td>
+<td>원거리(C4 세트)</td>
+<td>Ⅶ 가벼운 투구 첫 종</td>
+</tr>
+<tr>
+<td>G2</td>
+<td>〃</td>
+<td>천공 사제의 홀</td>
+<td>오른손(망치·양손)</td>
+<td>희귀</td>
+<td>Ⅶ</td>
+<td>430 · 강화 +10%p</td>
+<td>부상 회복 +20% / <strong>heal</strong></td>
+<td><strong>힐러+탱커</strong>(망치)</td>
+<td>별빛 망치 450보다 낮게(힐 값)</td>
+</tr>
+<tr>
+<td>G3</td>
+<td>〃</td>
+<td>구름 고래 반지</td>
+<td>반지</td>
+<td>명품</td>
+<td>Ⅶ</td>
+<td>75</td>
+<td>경험치 +10% / lifesteal</td>
+<td>딜러</td>
+<td>Ⅶ 반지 첫 종</td>
+</tr>
+<tr>
+<td>G4</td>
+<td>〃</td>
+<td>하늘 정원 창</td>
+<td>오른손(창)</td>
+<td>희귀</td>
+<td>Ⅶ</td>
+<td>246</td>
+<td>조각 +4%p / double</td>
+<td>근접</td>
+<td>천둥 창 254 미만</td>
+</tr>
+<tr>
+<td>G5</td>
+<td>〃</td>
+<td>바람결 구두</td>
+<td>장화(가벼움)</td>
+<td>일반</td>
+<td>Ⅵ</td>
+<td>58</td>
+<td>—</td>
+<td>궁수·척후</td>
+<td>가벼운 Ⅵ 장화 54 보강(F10)</td>
+</tr>
+</tbody></table>
+<ul>
+<li>힐러 장비: Ⅰ A3 · Ⅱ B3 · Ⅲ C1 · Ⅳ D1 · Ⅴ E3 · Ⅵ F1(세트) · Ⅶ G2 → <strong>모든 단계에 1개 이상</strong>.</li>
+<li>무거운 방패: 일반 Ⅱ·Ⅲ·Ⅳ(A4·B4·D2) + 희귀 Ⅴ(E2) + 보물고 Ⅵ(V1) → 전사 방패 탱 라인 완성.</li>
+<li>창: 각 단계 희귀 1종(A2·C3·D5·E4·G4) + 보물고 V12.</li>
+</ul>
+<hr>
+<h2>E. 기존 비주류 아이템 개선안 (18건, 전부 임시)</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>대상</th>
+<th>현재 문제(수치 근거)</th>
+<th>개선안</th>
+<th>데이터만?</th>
+<th>기대 효과</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E1</td>
+<td>창 계열 6종(철~하늘 창)</td>
+<td>주무기인 직업 0, 전투력 = 검 ×0.80(Ⅵ 144/179), 판매가 최저</td>
+<td>전투력 = 검 ×0.95(Ⅵ 170)로 올리고 <strong>전사 mainKinds에 spear 추가</strong> → “창+무거운 방패” 한손 탱 빌드</td>
+<td>예(equipment·jobs)</td>
+<td>망치(양손) 외 전사 탱 선택지, 창이 쓰레기 칸에서 탈출</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>도끼 계열 6종</td>
+<td>같은 전사 주무기 망치가 전투력 +3~5%·강화 +10%p·판매↑ → 도끼 지배당함</td>
+<td>도끼 전투력 = 망치 ×1.06(Ⅵ 353), 망치는 강화 보너스로 차별</td>
+<td>예</td>
+<td>“센 도끼 vs 강화 잘 되는 망치” 선택</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>명품 14·보물고 전용 10의 토벌 역할</td>
+<td><code>raidRoles</code>가 <code>special</code>만 봄 → 명품·전용의 대련 효과(shield·taunt 등)가 토벌 역할에 무시됨</td>
+<td>판정에 <code>treasure</code>도 포함</td>
+<td><strong>코드 한 줄</strong></td>
+<td>보물고 탱커/힐러 장비(B·D 명품)가 토벌에서 제 역할</td>
+</tr>
+<tr>
+<td>E4</td>
+<td>보물고 전용 7종(문장 방패·왕관·금실 망토·대관식 장화·왕관 없는 반지·왕비 목걸이·도마뱀 꼬리)</td>
+<td>대련 효과 없음</td>
+<td>효과 추가: 방패 taunt · 왕관 crit · 망토 shield · 장화 double · 반지 counter · 목걸이 heal · 꼬리 lifesteal</td>
+<td>예(pvp.json)</td>
+<td>수집품 → 실전 장비, 목걸이로 Ⅵ 힐러 1종 추가</td>
+</tr>
+<tr>
+<td>E5</td>
+<td>왕가 세트(set_royal)</td>
+<td>대련 세트 스킬 없음(앞 6세트만 있음)</td>
+<td>setSkills.set_royal = crit chance ×1.5</td>
+<td>예</td>
+<td>120일 수집 보상에 전투 의미 추가(효과 크기는 기존과 같음)</td>
+</tr>
+<tr>
+<td>E6</td>
+<td>vault_royal_sword(비중 8, 최희귀)</td>
+<td>전투력 185 = 하늘검 ×1.03, 고유 효과 없음</td>
+<td>고유: 전체 전투력 +3%(powerPct)</td>
+<td>예</td>
+<td>가장 귀한 부위다운 값. 대련 영향 = 일반 루비 1개의 3/8</td>
+</tr>
+<tr>
+<td>E7</td>
+<td>vault_mimic_dagger</td>
+<td>175 &lt; 하늘검 179, 고유 없음</td>
+<td>185 + 덤 골드 +10%</td>
+<td>예</td>
+<td>전용인데 일반보다 약한 역전 해소</td>
+</tr>
+<tr>
+<td>E8</td>
+<td>vault_golem_heart</td>
+<td>행동력 50 vs 하늘 목걸이 48, 고유 없음</td>
+<td>고유: 토벌 기여 +5%</td>
+<td>예</td>
+<td>황금 골렘 토벌(C5)과 이야기 연결</td>
+</tr>
+<tr>
+<td>E9</td>
+<td>sky_halo_charm</td>
+<td>행운 101(+고유 10) → 희귀 재료 상한 40·덤 80·보물고 100을 혼자 넘김(초과분 낭비)</td>
+<td>행운 80 + 고유 보물고 추가 +5%p(vaultPp)</td>
+<td>예</td>
+<td>낭비 행운 → 보물고 가치로 전환</td>
+</tr>
+<tr>
+<td>E10</td>
+<td>frost_wolf_claw(명품 0.13%)</td>
+<td>37 = 용의 힘반지 37과 동일, 고유 없음</td>
+<td>40 + 토벌 기여 +3%</td>
+<td>예</td>
+<td>명품이 일반 드롭과 같은 문제 해소</td>
+</tr>
+<tr>
+<td>E11</td>
+<td>volcano_phoenix_feather</td>
+<td>행동력 24 vs 화염 목걸이 22(+2뿐)</td>
+<td>고유: 부상 회복 +25%</td>
+<td>예</td>
+<td>“불사조” 이름값</td>
+</tr>
+<tr>
+<td>E12</td>
+<td>goblin_toadstool_cloak</td>
+<td>고유 없음, Ⅲ 명품인데 가치 = 둔화뿐</td>
+<td>고유: 파견 시간 −5%</td>
+<td>예</td>
+<td></td>
+</tr>
+<tr>
+<td>E13</td>
+<td>deepvein_spear</td>
+<td>24, 고유·세트 없음(폐광 loose)</td>
+<td>고유: 강화 재료 덤 +5%p(matPlusPp) + E1 창 상향</td>
+<td>예</td>
+<td></td>
+</tr>
+<tr>
+<td>E14</td>
+<td>세트 밖·고유 없는 희귀 12종(용암 심장 대도끼·화염혀 검·용뼈 망치·비룡 장궁·용의 눈 목걸이·서리여왕 장궁·빙하 수호 갑옷·눈보라 창·빙결 도끼·천공의 대검·별빛 망치·하늘매 활)</td>
+<td>보석 칸·전투력만, 세트 미소속</td>
+<td>각자 작은 고유 1개(주무기 +3% 또는 토벌 기여 +3%) — 무기류는 토벌 딜러 강화 쪽</td>
+<td>예</td>
+<td>후반 희귀 25종 중 “숫자만 큰 것” 0</td>
+</tr>
+<tr>
+<td>E15</td>
+<td>set_trailhead 전부 효과</td>
+<td>지역 재료 +20%가 뒷산·폐광·고블린 숲에서만 → 중반 이후 무의미</td>
+<td>전부: 경험치 +10%(전 지역)</td>
+<td>예</td>
+<td>초반 세트를 부캐(새 모험가) 육성용으로</td>
+</tr>
+<tr>
+<td>E16</td>
+<td>초반 희귀(뒷산·폐광 Ⅰ~Ⅱ) 전반</td>
+<td>Ⅲ 이후 즉시 퇴물, 판매가 수백 G</td>
+<td><strong>계승</strong>: 같은 칸 상위 장비 제작 시 재료로 넣으면 고유 효과를 그 장비에 1개 옮김</td>
+<td>신규 메커니즘(코드 필요)</td>
+<td>초반 수집 가치 유지. 규모 커서 2차</td>
+</tr>
+<tr>
+<td>E17</td>
+<td>힐러 판정(힐량 = 가장 좋은 1개)</td>
+<td>힐 장비 2개 이상 낄 이유 없음</td>
+<td>C2 세트로만 보상(×1.3), 개별 합산은 하지 않음</td>
+<td>신규(C2와 같이)</td>
+<td>힐러 1명 몰빵 과잉 방지</td>
+</tr>
+<tr>
+<td>E18</td>
+<td>보물고 추가 보상 상한</td>
+<td>행운 25 + 왕가 15 = 40, 여기에 E9·C5가 더해지면 50+</td>
+<td>vaultPp 포함 합 <strong>상한 40%p</strong> 신설</td>
+<td>코드 한 줄</td>
+<td>보물고 공급 폭주 방지</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>F. 밸런스·레벨 디자인 원칙 &amp; 리스크</h2>
+<h3>F-1. 원칙</h3>
+<ol>
+<li><strong>전투력 천장</strong>: 보물고·명품 = 같은 티어 일반 ×0.97<del>1.04, 희귀 = ×1.05</del>1.12. <strong>하늘 유적 Ⅶ 희귀·토벌 전설보다 위로 가는 새 장비 0</strong>. 가치는 고유 효과·대련 효과·토벌 역할·세트로 준다.</li>
+<li><strong>새 효과 메커니즘 최소화</strong>: 대련은 기존 13효과·기존 세트 스킬 배율(×1.5)만 재사용 → 대련 서버 rules 변경 없음(itemEffects/setSkills 데이터만). 고유 효과도 기존 키(healPct·raidPct·vaultPp·armorPct 등)만.</li>
+<li><strong>역할 공백 메우기 우선</strong>: 힐러(전 단계), 무거운 방패·창 탱(전사), Ⅴ 단계 보물고 장비.</li>
+<li><strong>희소성 보존</strong>: 보물고 전용 비율 3→5%로 늘리되 왕가 세트 부위 확률은 1.96%로 고정. 지역 두루마리·명품 확률은 늘어난 종류 수만큼 올려 기존 세트 수집 속도 유지(WP219 방식: chancePct × (기존+신규)/기존).</li>
+</ol>
+<h3>F-2. 리스크</h3>
+<table>
+<thead>
+<tr>
+<th>리스크</th>
+<th>내용</th>
+<th>대응(임시)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>파워 크립</td>
+<td>새 장비 46종 + 개선 18건 → 평균 전투력 상승 → 토벌 보스 HP도 자동 상승(HP = 인원 × 상위 3 평균 × hpCoef 1050)이라 토벌은 자가 보정, <strong>대련 점수·탐험 해금은 보정 안 됨</strong></td>
+<td>전투력 상향은 E1·E2·E6·E7(창·도끼·전용 2)뿐. 출시 전 <code>balance.test</code>/progressSim으로 첫 Ⅴ·Ⅵ 도달일 ±5% 이내 확인</td>
+</tr>
+<tr>
+<td>힐러 추가로 토벌 난이도 하락</td>
+<td>지금 전멸·회복 대기 전제로 hpCoef 1050 맞춤 → 힐러가 흔해지면 성공률↑</td>
+<td>hpCoef 그대로 2주 운영 → 성공률이 기존 대비 +15%p 넘으면 hpCoef 상향. C2 ×1.3은 시뮬(guild-wp646 방식) 통과 후에만</td>
+</tr>
+<tr>
+<td>대련 공정성</td>
+<td>보물고는 💎5 무제한 입장 → 과금 유저 전용 장비 공급↑</td>
+<td>전용 장비 전투력 천장(F-1 ①), 대련 효과는 한 사람 같은 효과 중복 X. 대련 영향 큰 E6(+3%)은 E5와 함께 로그 확인</td>
+</tr>
+<tr>
+<td>과금 가치 훼손</td>
+<td>유료 상품은 수정·패스뿐(장비 직판 없음). 수정 → 보물고 입장 가치가 오르는 방향이라 훼손 아님</td>
+<td>무료 입장 수(3)·광고 수(5)는 그대로. 왕가 인장(선택)은 무료·광고 입장도 똑같이 쌓이게</td>
+</tr>
+<tr>
+<td>유저 간 이전</td>
+<td>한국 등급 분류(유료 재화 거래 = 분류 거부, WP480)</td>
+<td>신규 아이템 전부 거래·선물 불가. 길드 <strong>대여(WP625)</strong> 는 소유 이전 아님 → 허용 유지, C5 길드 장비는 기존 guild 장비와 같은 규칙</td>
+</tr>
+<tr>
+<td>도감·업적</td>
+<td>희귀 레시피 +20종·명품 +11종 → 도감 % 하락, “희귀 32종” 업적은 이미 달성자 그대로</td>
+<td>도감 새 칸 NEW 보상(골드 + 💎2) × 46 = 💎92/인 — 수정 경제(<code>crystal-economy.md</code>) 기준 일회성 허용 범위인지 확인</td>
+</tr>
+<tr>
+<td>5개 언어</td>
+<td>이름·설명 46종 × 5언어</td>
+<td>한국어 확정 후 길이 맞춰 의역(기존 규칙)</td>
+</tr>
+</tbody></table>
+<h3>F-3. 구현 단계 제안</h3>
+<table>
+<thead>
+<tr>
+<th>단계</th>
+<th>내용</th>
+<th>종류</th>
+<th>의존</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>E1·E2·E4~E15 수치·효과 조정</td>
+<td><strong>데이터만</strong> (equipment·jobs·pvp·rare-recipes)</td>
+<td>없음 — 그래픽 불필요, 바로 가능</td>
+</tr>
+<tr>
+<td>2</td>
+<td>E3·E18 (토벌 역할에 명품 포함, 보물고 추가 상한 40)</td>
+<td>코드 소량(각 1~3줄 + 테스트)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>B 15종 + C1·C3·C4 세트 + D 31종 데이터</td>
+<td>데이터만(vault.exclusive·weekdays, rare-recipes regions·treasures·rareSets, pvp itemEffects·setSkills, equipment)</td>
+<td><strong>아이콘 46장 필요</strong> — 그래픽 없이는 출시 X(코드 그림 금지 규칙)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>C2(힐량 ×1.3) · 왕가 인장 · C5 황금 골렘 토벌(raid.json on, 보스 조각, 길드 제작 4종)</td>
+<td>신규 메커니즘(코드 필요) + 서버 배포(토벌)</td>
+<td>3, 시뮬</td>
+</tr>
+<tr>
+<td>5</td>
+<td>E16 계승 · 황금 골렘 토벌 드롭 8종</td>
+<td>신규 메커니즘(큼)</td>
+<td>4 이후, 로그 보고 판단</td>
+</tr>
+</tbody></table>
+<h3>F-4. 그래픽 필요 목록 (요청하지 않음 — 목록만)</h3>
+<ul>
+<li>장비 아이콘: B 15 + D 31 + C5 길드 4 = <strong>50장</strong>(기존 아이콘 크기·화풍).</li>
+<li>황금 골렘 토벌: 보스 그림·전장 배경·졸개 1종 + 보스 조각 재료 아이콘 1.</li>
+<li>(2차) 황금 골렘 토벌 드롭 rare/legend 8장.</li>
+<li>단계 1·2는 그래픽 0장으로 진행 가능.</li>
+</ul>
