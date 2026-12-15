@@ -35,7 +35,7 @@
       "tint": "#b070ff",
       "shard": "boss_shard_giant_spider",
       "goldPerMember": 6000,
-      "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "poison", "minion": "giant_spider", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2600, 4200]}},
+      "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "poison", "minion": "giant_spider", "minionArt": "minion_spiderling", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2600, 4200]}},
     {
       "region": "volcano",
       "bossArt": "boss_ash_demon",
@@ -47,7 +47,7 @@
       "tint": "#ff5030",
       "shard": "boss_shard_ash_imp",
       "goldPerMember": 12000,
-      "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "fire", "minion": "ash_imp", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2400, 4000]}},
+      "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "fire", "minion": "ash_imp", "minionArt": "minion_ember_imp", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2400, 4000]}},
     {
       "region": "dragon_nest",
       "boss": "sleepy_dragon",
