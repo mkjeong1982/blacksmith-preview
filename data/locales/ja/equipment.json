@@ -189,5 +189,21 @@
   "/items/[guild_spider_sword]/name": "女王グモの刺突剣",
   "/items/[guild_spider_plate]/name": "クモ糸の板金鎧",
   "/items/[guild_ash_ring]/name": "残り火の印章指輪",
-  "/items/[guild_ash_helm]/name": "灰炎の大悪魔の兜"
+  "/items/[guild_ash_helm]/name": "灰炎の大悪魔の兜",
+  "/items/[raid_spider_right_rare]/name": "蜘蛛の毒牙剣",
+  "/items/[raid_spider_right_legend]/name": "女王の深紅毒牙剣",
+  "/items/[raid_spider_armor_rare]/name": "蜘蛛絹のマント",
+  "/items/[raid_spider_armor_legend]/name": "女王の絹マント",
+  "/items/[raid_spider_helm_rare]/name": "八つ目の兜",
+  "/items/[raid_spider_helm_legend]/name": "女王の八つ目王冠",
+  "/items/[raid_spider_amulet_rare]/name": "蜘蛛の涙ペンダント",
+  "/items/[raid_spider_amulet_legend]/name": "女王の涙ペンダント",
+  "/items/[raid_ash_right_rare]/name": "残り火の剣",
+  "/items/[raid_ash_right_legend]/name": "大悪魔の業火剣",
+  "/items/[raid_ash_armor_rare]/name": "残り火の板金鎧",
+  "/items/[raid_ash_armor_legend]/name": "大悪魔の黒炎鎧",
+  "/items/[raid_ash_helm_rare]/name": "残り火の角兜",
+  "/items/[raid_ash_helm_legend]/name": "大悪魔の角王冠",
+  "/items/[raid_ash_amulet_rare]/name": "残り火の心臓ペンダント",
+  "/items/[raid_ash_amulet_legend]/name": "大悪魔の火種の心臓"
 }

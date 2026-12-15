@@ -189,5 +189,21 @@
   "/items/[guild_spider_sword]/name": "蛛后刺劍",
   "/items/[guild_spider_plate]/name": "蛛絲板甲",
   "/items/[guild_ash_ring]/name": "餘燼印章戒指",
-  "/items/[guild_ash_helm]/name": "灰焰大惡魔頭盔"
+  "/items/[guild_ash_helm]/name": "灰焰大惡魔頭盔",
+  "/items/[raid_spider_right_rare]/name": "蜘蛛毒牙劍",
+  "/items/[raid_spider_right_legend]/name": "女王的深紅毒牙劍",
+  "/items/[raid_spider_armor_rare]/name": "蛛絲披風",
+  "/items/[raid_spider_armor_legend]/name": "女王的絲綢斗篷",
+  "/items/[raid_spider_helm_rare]/name": "八眼頭盔",
+  "/items/[raid_spider_helm_legend]/name": "女王的八眼王冠",
+  "/items/[raid_spider_amulet_rare]/name": "蜘蛛之淚項鍊",
+  "/items/[raid_spider_amulet_legend]/name": "女王之淚項鍊",
+  "/items/[raid_ash_right_rare]/name": "餘燼之劍",
+  "/items/[raid_ash_right_legend]/name": "大惡魔業火劍",
+  "/items/[raid_ash_armor_rare]/name": "餘燼板甲",
+  "/items/[raid_ash_armor_legend]/name": "大惡魔黑焰鎧甲",
+  "/items/[raid_ash_helm_rare]/name": "餘燼角盔",
+  "/items/[raid_ash_helm_legend]/name": "大惡魔角冠",
+  "/items/[raid_ash_amulet_rare]/name": "餘燼之心項鍊",
+  "/items/[raid_ash_amulet_legend]/name": "大惡魔火種之心"
 }

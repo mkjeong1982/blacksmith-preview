@@ -74,7 +74,7 @@
     "hour": 20,
     "hours": 48,
     "maxHeroes": 3, "maxTotal": 20,
-    "hpCoef": 1450, "heroShare": [0.46, 0.8, 1], "exp": { "base": 1.5, "perContrib": 3, "won": 1 },
+    "hpCoef": 1450, "heroShare": [0.46, 0.8, 1], "exp": { "base": 1.5, "perContrib": 3, "won": 1 }, "drops": { "legendPct": 15, "twoFrom": 10 },
     "cheerPct": 20,
     "cheerHours": 24,
     "failPct": 30,

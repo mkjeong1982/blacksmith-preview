@@ -4632,6 +4632,292 @@
       "uniq": {
         "pvpGoldPct": 10
       }
+    },
+    {
+      "id": "raid_spider_right_rare",
+      "name": "거미 독니검",
+      "slot": "right",
+      "kind": "sword",
+      "tier": 5,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "rare",
+      "boss": "giant_spider",
+      "power": 124,
+      "sellPrice": 5336,
+      "uniq": {
+        "raidPct": 5
+      },
+      "art": "raid_spider_weapon"
+    },
+    {
+      "id": "raid_spider_right_legend",
+      "name": "여왕의 진홍 독니검",
+      "slot": "right",
+      "kind": "sword",
+      "tier": 5,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "legend",
+      "boss": "giant_spider",
+      "power": 136,
+      "sellPrice": 8004,
+      "uniq": {
+        "raidPct": 10
+      },
+      "art": "raid_spider_weapon"
+    },
+    {
+      "id": "raid_spider_armor_rare",
+      "name": "거미줄 비단 망토",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "light",
+      "tier": 5,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "rare",
+      "boss": "giant_spider",
+      "power": 114,
+      "sellPrice": 2952,
+      "uniq": {
+        "raidPct": 5
+      }
+    },
+    {
+      "id": "raid_spider_armor_legend",
+      "name": "여왕의 비단 망토",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "light",
+      "tier": 5,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "legend",
+      "boss": "giant_spider",
+      "power": 125,
+      "sellPrice": 4428,
+      "uniq": {
+        "raidPct": 10
+      }
+    },
+    {
+      "id": "raid_spider_helm_rare",
+      "name": "여덟 눈 투구",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "light",
+      "tier": 5,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "rare",
+      "boss": "giant_spider",
+      "power": 67,
+      "sellPrice": 3220,
+      "uniq": {
+        "raidPct": 5
+      }
+    },
+    {
+      "id": "raid_spider_helm_legend",
+      "name": "여왕의 여덟 눈 왕관",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "light",
+      "tier": 5,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "legend",
+      "boss": "giant_spider",
+      "power": 73,
+      "sellPrice": 4830,
+      "uniq": {
+        "raidPct": 10
+      }
+    },
+    {
+      "id": "raid_spider_amulet_rare",
+      "name": "거미 눈물 목걸이",
+      "slot": "amulet",
+      "kind": "amulet",
+      "tier": 5,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "rare",
+      "boss": "giant_spider",
+      "power": 0,
+      "agility": 35,
+      "sellPrice": 2400,
+      "uniq": {
+        "raidPct": 5
+      }
+    },
+    {
+      "id": "raid_spider_amulet_legend",
+      "name": "여왕의 눈물 목걸이",
+      "slot": "amulet",
+      "kind": "amulet",
+      "tier": 5,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "legend",
+      "boss": "giant_spider",
+      "power": 0,
+      "agility": 38,
+      "sellPrice": 3600,
+      "uniq": {
+        "raidPct": 10
+      }
+    },
+    {
+      "id": "raid_ash_right_rare",
+      "name": "잿불 검",
+      "slot": "right",
+      "kind": "sword",
+      "tier": 6,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "rare",
+      "boss": "ash_imp",
+      "power": 193,
+      "sellPrice": 10888,
+      "uniq": {
+        "raidPct": 5
+      }
+    },
+    {
+      "id": "raid_ash_right_legend",
+      "name": "대악마의 업화검",
+      "slot": "right",
+      "kind": "sword",
+      "tier": 6,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "legend",
+      "boss": "ash_imp",
+      "power": 211,
+      "sellPrice": 16332,
+      "uniq": {
+        "raidPct": 10
+      }
+    },
+    {
+      "id": "raid_ash_armor_rare",
+      "name": "잿불 판금갑옷",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "heavy",
+      "tier": 6,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "rare",
+      "boss": "ash_imp",
+      "power": 184,
+      "sellPrice": 17856,
+      "uniq": {
+        "raidPct": 5
+      }
+    },
+    {
+      "id": "raid_ash_armor_legend",
+      "name": "대악마의 흑염 갑옷",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "heavy",
+      "tier": 6,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "legend",
+      "boss": "ash_imp",
+      "power": 201,
+      "sellPrice": 26784,
+      "uniq": {
+        "raidPct": 10
+      }
+    },
+    {
+      "id": "raid_ash_helm_rare",
+      "name": "잿불 뿔 투구",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "heavy",
+      "tier": 6,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "rare",
+      "boss": "ash_imp",
+      "power": 107,
+      "sellPrice": 4016,
+      "uniq": {
+        "raidPct": 5
+      }
+    },
+    {
+      "id": "raid_ash_helm_legend",
+      "name": "대악마의 뿔 왕관",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "heavy",
+      "tier": 6,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "legend",
+      "boss": "ash_imp",
+      "power": 117,
+      "sellPrice": 6024,
+      "uniq": {
+        "raidPct": 10
+      }
+    },
+    {
+      "id": "raid_ash_amulet_rare",
+      "name": "잿불 심장 목걸이",
+      "slot": "amulet",
+      "kind": "amulet",
+      "tier": 6,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "rare",
+      "boss": "ash_imp",
+      "power": 0,
+      "agility": 52,
+      "sellPrice": 3600,
+      "uniq": {
+        "raidPct": 5
+      }
+    },
+    {
+      "id": "raid_ash_amulet_legend",
+      "name": "대악마의 불씨 심장",
+      "slot": "amulet",
+      "kind": "amulet",
+      "tier": 6,
+      "special": true,
+      "dropOnly": true,
+      "raidDrop": true,
+      "grade": "legend",
+      "boss": "ash_imp",
+      "power": 0,
+      "agility": 57,
+      "sellPrice": 5400,
+      "uniq": {
+        "raidPct": 10
+      }
     }
   ]
 }

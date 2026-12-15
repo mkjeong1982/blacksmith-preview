@@ -189,5 +189,21 @@
   "/items/[guild_spider_sword]/name": "Spider Queen Stinger",
   "/items/[guild_spider_plate]/name": "Webweave Plate",
   "/items/[guild_ash_ring]/name": "Ember Seal Ring",
-  "/items/[guild_ash_helm]/name": "Ash Fiend Helm"
+  "/items/[guild_ash_helm]/name": "Ash Fiend Helm",
+  "/items/[raid_spider_right_rare]/name": "Spider Fang Blade",
+  "/items/[raid_spider_right_legend]/name": "Queen's Crimson Fang",
+  "/items/[raid_spider_armor_rare]/name": "Spidersilk Cloak",
+  "/items/[raid_spider_armor_legend]/name": "Queen's Silk Mantle",
+  "/items/[raid_spider_helm_rare]/name": "Eight-Eye Helm",
+  "/items/[raid_spider_helm_legend]/name": "Queen's Eight-Eye Crown",
+  "/items/[raid_spider_amulet_rare]/name": "Spider Tear Pendant",
+  "/items/[raid_spider_amulet_legend]/name": "Queen's Tear Pendant",
+  "/items/[raid_ash_right_rare]/name": "Ember Blade",
+  "/items/[raid_ash_right_legend]/name": "Archfiend's Hellfire Blade",
+  "/items/[raid_ash_armor_rare]/name": "Ember Plate",
+  "/items/[raid_ash_armor_legend]/name": "Archfiend's Blackflame Armor",
+  "/items/[raid_ash_helm_rare]/name": "Ember Horn Helm",
+  "/items/[raid_ash_helm_legend]/name": "Archfiend's Horn Crown",
+  "/items/[raid_ash_amulet_rare]/name": "Ember Heart Pendant",
+  "/items/[raid_ash_amulet_legend]/name": "Archfiend's Cinder Heart"
 }

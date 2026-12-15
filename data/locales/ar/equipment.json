@@ -189,5 +189,21 @@
   "/items/[guild_spider_sword]/name": "لاسعة ملكة العناكب",
   "/items/[guild_spider_plate]/name": "درع نسيج العنكبوت",
   "/items/[guild_ash_ring]/name": "خاتم ختم الجمر",
-  "/items/[guild_ash_helm]/name": "خوذة شيطان الرماد"
+  "/items/[guild_ash_helm]/name": "خوذة شيطان الرماد",
+  "/items/[raid_spider_right_rare]/name": "سيف ناب العنكبوت",
+  "/items/[raid_spider_right_legend]/name": "ناب الملكة القرمزي",
+  "/items/[raid_spider_armor_rare]/name": "عباءة حرير العنكبوت",
+  "/items/[raid_spider_armor_legend]/name": "عباءة الملكة الحريرية",
+  "/items/[raid_spider_helm_rare]/name": "خوذة العيون الثماني",
+  "/items/[raid_spider_helm_legend]/name": "تاج الملكة ذو العيون الثماني",
+  "/items/[raid_spider_amulet_rare]/name": "قلادة دمعة العنكبوت",
+  "/items/[raid_spider_amulet_legend]/name": "قلادة دمعة الملكة",
+  "/items/[raid_ash_right_rare]/name": "سيف الجمر",
+  "/items/[raid_ash_right_legend]/name": "سيف جحيم الشيطان الأعظم",
+  "/items/[raid_ash_armor_rare]/name": "درع الجمر",
+  "/items/[raid_ash_armor_legend]/name": "درع اللهب الأسود للشيطان",
+  "/items/[raid_ash_helm_rare]/name": "خوذة قرن الجمر",
+  "/items/[raid_ash_helm_legend]/name": "تاج قرن الشيطان الأعظم",
+  "/items/[raid_ash_amulet_rare]/name": "قلادة قلب الجمر",
+  "/items/[raid_ash_amulet_legend]/name": "قلب جمرة الشيطان"
 }
