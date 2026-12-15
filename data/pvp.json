@@ -46,7 +46,8 @@
     "set_hunter": { "base": "bleed", "chanceX": 1.5, "color": "#ff7a4a" },
     "set_bulwark": { "base": "counter", "magX": 1.5, "color": "#e0603a" },
     "set_frostknight": { "base": "freeze", "chanceX": 1.5, "cooldownMs": 4000, "color": "#8fd8ff" },
-    "set_storm": { "base": "thunder", "chanceX": 1.5, "cooldownMs": 4000, "color": "#c9a0ff" }
+    "set_storm": { "base": "thunder", "chanceX": 1.5, "cooldownMs": 4000, "color": "#c9a0ff" },
+    "set_royal": { "base": "crit", "chanceX": 1.5, "color": "#ffd27a" }
   },
   "itemEffects": {
     "raid_spider_right_rare": "crit",
@@ -71,6 +72,13 @@
     "vault_royal_sword": "crit",
     "vault_mimic_dagger": "freeze",
     "vault_golem_heart": "shield",
+    "vault_crest_shield": "taunt",
+    "vault_crownless_crown": "crit",
+    "vault_gold_cloak": "shield",
+    "vault_coronation_boots": "double",
+    "vault_crownless_ring": "counter",
+    "vault_queen_necklace": "heal",
+    "vault_lizard_tail": "lifesteal",
     "miner_silver_sword": "crit",
     "deepvein_spear": "crit",
     "lava_heart_axe": "burn",

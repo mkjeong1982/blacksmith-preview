@@ -38,7 +38,7 @@
       ]
     },
     "warrior": {
-      "mainKinds": ["axe", "hammer"],
+      "mainKinds": ["axe", "hammer", "spear"],
       "mainBonusPct": 10,
       "armorWeights": ["light", "medium", "heavy"],
       "name": "전사",

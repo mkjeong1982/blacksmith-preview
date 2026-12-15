@@ -694,7 +694,7 @@
     }
   },
   "vault": {
-    "_doc": "WP436 (임시): 잊혀진 보물고 — 반복 X · 1명씩 · 하루(자정) 무료 freePerDay → 광고 adPerDay → 💎crystalCost(무제한). 귀환마다 table 하나(pct 합 100) + 행운 1당 extraPerLuck %p로 하나 더(최대 extraMaxPct). shard 해금 지역 조각 min~max · material 해금 지역 희귀 레시피 재료 min~max · recipe 해금 지역 두루마리(없는 것 먼저) · rare 해금 지역 희귀 장비 완성품 +0~levelMax · exclusive 전용(weight) · relic 방랑 장인 유물 두루마리. injuryPp 부상 확률 +%p(얼음 협곡 수준).",
+    "_doc": "WP436 (임시): 잊혀진 보물고 — 반복 X · 1명씩 · 하루(자정) 무료 freePerDay → 광고 adPerDay → 💎crystalCost(무제한). 귀환마다 table 하나(pct 합 100) + 행운 1당 extraPerLuck %p로 하나 더(최대 extraMaxPct). shard 해금 지역 조각 min~max · material 해금 지역 희귀 레시피 재료 min~max · recipe 해금 지역 두루마리(없는 것 먼저) · rare 해금 지역 희귀 장비 완성품 +0~levelMax · exclusive 전용(weight) · relic 방랑 장인 유물 두루마리. injuryPp 부상 확률 +%p(얼음 협곡 수준). WP651: extraTotalMaxPct = 행운분 + 세트·장비 vaultPp 합의 상한(%p).",
     "regionId": "lost_vault",
     "freePerDay": 3,
     "adPerDay": 5,
@@ -807,6 +807,7 @@
         "exclusivePct": 4.5,
         "recipePp": 3
       }
-    }
+    },
+    "extraTotalMaxPct": 40
   }
 }
