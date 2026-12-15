@@ -15,7 +15,7 @@
   "feedKeep": 50,
   "recommend": 3,
   "intros": 10,
-  "phrases": 12,
+  "phrases": 12, "raidPhrases": 5,
   "stickers": [
     "greet",
     "thumbsup",
