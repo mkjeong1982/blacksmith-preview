@@ -85,12 +85,13 @@
     "lendPct": 30
   },
   "anvil": {
-    "_note": "WP624 (임시) 길드 의뢰 = 모루 할당. 모루 1칸을 hours 동안 맡김(동시 1칸, 모루 minAnvils칸 이상일 때만). 납품 = 시간 × itemsPerHour × 100/제작시간%(대장간 Lv). 주간 목표 = 인원 × goalHoursPerMember시간 분량(평균 대장간 Lv). 골드 = 맡긴 시간 × goldPerHour[Lv](개인 제작 중앙값의 95% — md_docs/guild-wp624.md), 길드 몫을 기여(시간 × 대장간 Lv) 비율로 나눔. 미달성 failPct%.",
+    "_note": "WP624 (임시) 길드 의뢰 = 모루 할당. 모루 1칸을 hours 동안 맡김(동시 1칸, 모루 minAnvils칸 이상일 때만 — WP638 임시: slots = 대장간 Lv별 동시 칸 수, Lv.9부터 2칸, 개인 제작용 2칸은 남김, 2칸 = 기여 2배). 납품 = 시간 × itemsPerHour × 100/제작시간%(대장간 Lv). 주간 목표 = 인원 × goalHoursPerMember시간 분량(평균 대장간 Lv). 골드 = 맡긴 시간 × goldPerHour[Lv](개인 제작 중앙값의 95% — md_docs/guild-wp624.md), 길드 몫을 기여(시간 × 대장간 Lv) 비율로 나눔. 미달성 failPct%.",
     "hours": [
       8,
       24
     ],
     "minAnvils": 2,
+    "slots": [{ "minForge": 1, "n": 1 }, { "minForge": 9, "n": 2 }],
     "itemsPerHour": 2,
     "goalHoursPerMember": 12,
     "failPct": 30,
