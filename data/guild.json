@@ -73,7 +73,7 @@
     "dow": 6,
     "hour": 20,
     "hours": 48,
-    "maxHeroes": 3,
+    "maxHeroes": 3, "maxTotal": 20,
     "hpCoef": 900,
     "cheerPct": 20,
     "cheerHours": 24,
