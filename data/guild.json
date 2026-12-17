@@ -4,6 +4,7 @@
   "createTitle": "smithMid",
   "goldPerForgeLv": 10000,
   "crystals": 100,
+  "createSale": { "_note": "WP678 (임시) 길드 오픈 기념 — 창설비(골드·수정) pct% 할인, KST from~until(양 끝 포함), 올림. 끝나면 이 줄을 지우거나 날짜만 지나면 자동으로 원가.", "pct": 50, "from": "2026-12-22", "until": "2027-01-21" },
   "maxMembers": 10,
   "autoLeaveDays": 10,
   "rejoinHours": 24,
