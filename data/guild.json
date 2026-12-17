@@ -69,6 +69,14 @@
   "_name": "WP631 (임시): 직접 입력한 길드 이름 글자 수(최소·최대), 이름 변경 간격(일).",
   "nameLen": [2, 20],
   "renameDays": 7,
+  "decor": {
+    "_note": "WP682 (임시) 길드 꾸미기 — 길드장이 수정으로 사면 길드 전체 영구. colors: 이름 글자색(바탕에 맞춰 밝기만 맞춰 그림 — 대비 4.5 이상), colorCost 💎, colorDays: 산 뒤 색 바꾸기는 이 날수에 1번(재구매 X). borders·flags: 문장 테두리·토벌 깃발 — 그림(ART376) 경로 art, 빌드에 그림 없으면 앱에서 안 보임. 켜기/끄기는 소유하면 자유.",
+    "colors": ["#c0392b", "#d35400", "#b7950b", "#1e8449", "#00838f", "#2e86c1", "#8e44ad", "#c2185b"],
+    "colorCost": 100,
+    "colorDays": 7,
+    "borders": [{ "id": "gold", "cost": 300, "art": "ui/guild/border_gold.png" }, { "id": "silver", "cost": 300, "art": "ui/guild/border_silver.png" }],
+    "flags": [{ "id": "banner", "cost": 200, "art": "ui/guild/raid_flag.png" }]
+  },
   "raid": {
     "_note": "WP623 (임시) 토벌전 일정·규칙. start: KST 요일(0=일)·시. hpCoef: 보스 HP = 길드 인원 × 모험가 평균 전투력(상위 3명 합) × hpCoef (분당 피해 = 전투력 — md_docs/guild-wp623.md 시뮬). lendPct(WP625): 빌린 장비로 친 피해 중 그 장비 몫의 이 %를 빌려준 사람 기여에 더함(빌린 사람 몫은 그대로).",
     "dow": 6,
@@ -78,6 +86,7 @@
     "hpCoef": 1050, "fight": { "_note": "WP646 (임시) 서버 전투 시뮬(분 단위) — 최소 인원 = 정원 minCrewPct% (최소 minCrew)이 모이면 보스 등장, 보스 피해 = dmgPerMin × 전장 인원(HP 100 기준, 앞줄 ×frontTake·탱 ×tankTake 더 맞되 tankGuardPct% 막음, 강할수록 덜 아픔), 힐러 healEveryMin분마다 heal %(없으면 healDefault), 쓰러지면 recoverMin분 회복 뒤 재투입, 전장 0 + 멀쩡한 대기 0 = 전멸 실패. md_docs/guild-wp646.md · WP661 (임시) rotateMin분마다 같은 쪽 멀쩡한 대기가 있으면 가장 오래 선 1명 교대(들어갈 순서: 아직 못 선 길드원 → 오래 기다린 순 → 전투력)", "minCrewPct": 50, "minCrew": 2, "dmgPerMin": 1.0, "frontTake": 2, "tankTake": 1.5, "tankGuardPct": 60, "healEveryMin": 1, "healDefault": 5, "recoverMin": 45, "regenPerMin": 0.1, "frontMax": 5, "backMax": 5, "rotateMin": 30 }, "advice": { "_note": "WP652 (임시) 미나의 파견 추천 — 탱커 0이면 탱커, 힐러 healerMin 미만이면 힐러, 그다음 딜러(전투력 순). 전투력이 토벌대 평균의 riskPct% 미만이면 '아직 위험'(맨 뒤).", "healerMin": 2, "riskPct": 50 }, "heroShare": [0.46, 0.8, 1], "exp": { "base": 1.5, "perContrib": 3, "won": 1 }, "drops": { "legendPct": 15, "twoFrom": 10 },
     "cheerPct": 20,
     "cheerHours": 24,
+    "cheerCrystals": 20,
     "failPct": 30,
     "minPct": 10,
     "warnHours": 6,
