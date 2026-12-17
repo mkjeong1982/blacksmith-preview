@@ -4989,6 +4989,1162 @@
         "raidPct": 10
       },
       "art": "raid_ash_amulet"
+    },
+    {
+      "id": "hill_acorn_shield",
+      "name": "도토리 참나무 방패",
+      "slot": "left",
+      "kind": "shield",
+      "weight": "light",
+      "tier": 1,
+      "special": true,
+      "rareFrom": "back_hill",
+      "unlockForgeLevel": 1,
+      "craftSec": 120,
+      "power": 6,
+      "sellPrice": 210,
+      "goldCost": 210,
+      "recipe": [
+        {
+          "materialId": "wood",
+          "qty": 3
+        },
+        {
+          "materialId": "iron_ore",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "injuryCutPct": 6
+      },
+      "art": "r30_back_hill_left",
+      "needArt": true
+    },
+    {
+      "id": "hill_rabbit_boots",
+      "name": "산토끼 폴짝 장화",
+      "slot": "boots",
+      "kind": "boots",
+      "weight": "light",
+      "tier": 2,
+      "special": true,
+      "rareFrom": "back_hill",
+      "unlockForgeLevel": 1,
+      "craftSec": 270,
+      "power": 13,
+      "sellPrice": 815,
+      "goldCost": 1020,
+      "recipe": [
+        {
+          "materialId": "wood",
+          "qty": 5
+        },
+        {
+          "materialId": "iron_ore",
+          "qty": 3
+        }
+      ],
+      "uniq": {
+        "tripCutPct": 5
+      },
+      "art": "r30_back_hill_boots",
+      "needArt": true
+    },
+    {
+      "id": "hill_nest_cap",
+      "name": "새둥지 모자 투구",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "light",
+      "tier": 2,
+      "special": true,
+      "rareFrom": "back_hill",
+      "unlockForgeLevel": 1,
+      "craftSec": 285,
+      "power": 16,
+      "sellPrice": 829,
+      "goldCost": 1040,
+      "recipe": [
+        {
+          "materialId": "wood",
+          "qty": 5
+        },
+        {
+          "materialId": "iron_ore",
+          "qty": 3
+        }
+      ],
+      "uniq": {
+        "expPct": 8
+      },
+      "art": "r30_back_hill_helm",
+      "needArt": true
+    },
+    {
+      "id": "hill_boarhide_vest",
+      "name": "멧돼지 가죽 조끼 갑옷",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "light",
+      "tier": 2,
+      "special": true,
+      "rareFrom": "back_hill",
+      "unlockForgeLevel": 1,
+      "craftSec": 285,
+      "power": 23,
+      "sellPrice": 829,
+      "goldCost": 1040,
+      "recipe": [
+        {
+          "materialId": "wood",
+          "qty": 5
+        },
+        {
+          "materialId": "iron_ore",
+          "qty": 3
+        }
+      ],
+      "uniq": {
+        "staminaCutPct": 6
+      },
+      "art": "r30_back_hill_armor",
+      "needArt": true
+    },
+    {
+      "id": "hill_clover_pendant",
+      "name": "네잎클로버 펜던트",
+      "slot": "amulet",
+      "kind": "amulet",
+      "tier": 1,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "back_hill",
+      "power": 0,
+      "agility": 5,
+      "sellPrice": 800,
+      "uniq": {
+        "matPlusPp": 4
+      },
+      "art": "r30_back_hill_amulet",
+      "needArt": true
+    },
+    {
+      "id": "mine_cart_lid_shield",
+      "name": "광차 뚜껑 방패",
+      "slot": "left",
+      "kind": "shield",
+      "weight": "heavy",
+      "tier": 3,
+      "special": true,
+      "rareFrom": "old_mine",
+      "unlockForgeLevel": 1,
+      "craftSec": 742,
+      "power": 21,
+      "sellPrice": 2295,
+      "goldCost": 2460,
+      "recipe": [
+        {
+          "materialId": "iron_ore",
+          "qty": 6
+        },
+        {
+          "materialId": "silver",
+          "qty": 4
+        },
+        {
+          "materialId": "leather",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "injuryCutPct": 8
+      },
+      "art": "r30_old_mine_left",
+      "needArt": true
+    },
+    {
+      "id": "mine_steeltoe_boots",
+      "name": "강철코 광부 장화",
+      "slot": "boots",
+      "kind": "boots",
+      "weight": "heavy",
+      "tier": 3,
+      "special": true,
+      "rareFrom": "old_mine",
+      "unlockForgeLevel": 1,
+      "craftSec": 742,
+      "power": 19,
+      "sellPrice": 2295,
+      "goldCost": 2460,
+      "recipe": [
+        {
+          "materialId": "iron_ore",
+          "qty": 6
+        },
+        {
+          "materialId": "silver",
+          "qty": 4
+        },
+        {
+          "materialId": "leather",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "staminaCutPct": 8
+      },
+      "art": "r30_old_mine_boots",
+      "needArt": true
+    },
+    {
+      "id": "mine_canary_helm",
+      "name": "카나리아 동반 투구",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "medium",
+      "tier": 3,
+      "special": true,
+      "rareFrom": "old_mine",
+      "unlockForgeLevel": 1,
+      "craftSec": 742,
+      "power": 29,
+      "sellPrice": 2295,
+      "goldCost": 2460,
+      "recipe": [
+        {
+          "materialId": "iron_ore",
+          "qty": 6
+        },
+        {
+          "materialId": "silver",
+          "qty": 4
+        },
+        {
+          "materialId": "leather",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "gemPp": 2
+      },
+      "art": "r30_old_mine_helm",
+      "needArt": true
+    },
+    {
+      "id": "mine_coalproof_apron",
+      "name": "석탄 방염 앞치마 갑옷",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "medium",
+      "tier": 3,
+      "special": true,
+      "rareFrom": "old_mine",
+      "unlockForgeLevel": 1,
+      "craftSec": 742,
+      "power": 40,
+      "sellPrice": 2295,
+      "goldCost": 2460,
+      "recipe": [
+        {
+          "materialId": "iron_ore",
+          "qty": 6
+        },
+        {
+          "materialId": "silver",
+          "qty": 4
+        },
+        {
+          "materialId": "leather",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "gemPp": 3
+      },
+      "art": "r30_old_mine_armor",
+      "needArt": true
+    },
+    {
+      "id": "mine_lucky_nugget",
+      "name": "행운의 금덩이",
+      "slot": "ring",
+      "kind": "charm",
+      "tier": 2,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "old_mine",
+      "power": 0,
+      "luck": 10,
+      "sellPrice": 1800,
+      "uniq": {
+        "matPlusPp": 6
+      },
+      "art": "r30_old_mine_ring",
+      "needArt": true
+    },
+    {
+      "id": "goblin_cauldron_lid",
+      "name": "고블린 솥뚜껑 방패",
+      "slot": "left",
+      "kind": "shield",
+      "weight": "medium",
+      "tier": 3,
+      "special": true,
+      "rareFrom": "goblin_forest",
+      "unlockForgeLevel": 1,
+      "craftSec": 562,
+      "power": 21,
+      "sellPrice": 1731,
+      "goldCost": 300,
+      "recipe": [
+        {
+          "materialId": "leather",
+          "qty": 6
+        },
+        {
+          "materialId": "mana_stone",
+          "qty": 4
+        }
+      ],
+      "uniq": {
+        "goldPct": 8
+      },
+      "art": "r30_goblin_forest_left",
+      "needArt": true
+    },
+    {
+      "id": "goblin_sneak_boots",
+      "name": "살금살금 고블린 신",
+      "slot": "boots",
+      "kind": "boots",
+      "weight": "light",
+      "tier": 3,
+      "special": true,
+      "rareFrom": "goblin_forest",
+      "unlockForgeLevel": 1,
+      "craftSec": 562,
+      "power": 19,
+      "sellPrice": 1731,
+      "goldCost": 300,
+      "recipe": [
+        {
+          "materialId": "leather",
+          "qty": 6
+        },
+        {
+          "materialId": "mana_stone",
+          "qty": 4
+        }
+      ],
+      "uniq": {
+        "tripCutPct": 6
+      },
+      "art": "r30_goblin_forest_boots",
+      "needArt": true
+    },
+    {
+      "id": "goblin_pot_helm",
+      "name": "냄비 쓴 대장 투구",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "medium",
+      "tier": 3,
+      "special": true,
+      "rareFrom": "goblin_forest",
+      "unlockForgeLevel": 1,
+      "craftSec": 562,
+      "power": 29,
+      "sellPrice": 1731,
+      "goldCost": 300,
+      "recipe": [
+        {
+          "materialId": "leather",
+          "qty": 6
+        },
+        {
+          "materialId": "mana_stone",
+          "qty": 4
+        }
+      ],
+      "uniq": {
+        "luck": 5
+      },
+      "art": "r30_goblin_forest_helm",
+      "needArt": true
+    },
+    {
+      "id": "goblin_mossmail",
+      "name": "이끼 덮인 버섯 갑옷",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "medium",
+      "tier": 3,
+      "special": true,
+      "rareFrom": "goblin_forest",
+      "unlockForgeLevel": 1,
+      "craftSec": 562,
+      "power": 40,
+      "sellPrice": 1731,
+      "goldCost": 300,
+      "recipe": [
+        {
+          "materialId": "leather",
+          "qty": 6
+        },
+        {
+          "materialId": "mana_stone",
+          "qty": 4
+        }
+      ],
+      "uniq": {
+        "injuryCutPct": 10
+      },
+      "art": "r30_goblin_forest_armor",
+      "needArt": true
+    },
+    {
+      "id": "goblin_tooth_necklace",
+      "name": "금니 목걸이",
+      "slot": "amulet",
+      "kind": "amulet",
+      "tier": 3,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "goblin_forest",
+      "power": 0,
+      "agility": 15,
+      "sellPrice": 4000,
+      "uniq": {
+        "salePct": 2
+      },
+      "art": "r30_goblin_forest_amulet",
+      "needArt": true
+    },
+    {
+      "id": "volcano_salamander_shield",
+      "name": "샐러맨더 등딱지 방패",
+      "slot": "left",
+      "kind": "shield",
+      "weight": "medium",
+      "tier": 5,
+      "special": true,
+      "rareFrom": "volcano",
+      "unlockForgeLevel": 1,
+      "craftSec": 6300,
+      "power": 51,
+      "sellPrice": 61277,
+      "goldCost": 72000,
+      "recipe": [
+        {
+          "materialId": "firestone",
+          "qty": 6
+        },
+        {
+          "materialId": "mithril",
+          "qty": 18
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "armorPct": 6
+      },
+      "art": "r30_volcano_left",
+      "needArt": true
+    },
+    {
+      "id": "volcano_ashwalker_boots",
+      "name": "잿길 걷는 장화",
+      "slot": "boots",
+      "kind": "boots",
+      "weight": "medium",
+      "tier": 5,
+      "special": true,
+      "rareFrom": "volcano",
+      "unlockForgeLevel": 1,
+      "craftSec": 6750,
+      "power": 53,
+      "sellPrice": 61277,
+      "goldCost": 72000,
+      "recipe": [
+        {
+          "materialId": "firestone",
+          "qty": 6
+        },
+        {
+          "materialId": "mithril",
+          "qty": 18
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "tripCutPct": 8
+      },
+      "art": "r30_volcano_boots",
+      "needArt": true
+    },
+    {
+      "id": "volcano_forge_mask",
+      "name": "대장장이 화로 가면",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "heavy",
+      "tier": 5,
+      "special": true,
+      "rareFrom": "volcano",
+      "unlockForgeLevel": 1,
+      "craftSec": 7200,
+      "power": 66,
+      "sellPrice": 61277,
+      "goldCost": 72000,
+      "recipe": [
+        {
+          "materialId": "firestone",
+          "qty": 6
+        },
+        {
+          "materialId": "mithril",
+          "qty": 18
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "craftCutPct": 4
+      },
+      "art": "r30_volcano_helm",
+      "needArt": true
+    },
+    {
+      "id": "volcano_obsidian_mail",
+      "name": "흑요석 비늘 갑옷",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "heavy",
+      "tier": 5,
+      "special": true,
+      "rareFrom": "volcano",
+      "unlockForgeLevel": 1,
+      "craftSec": 11700,
+      "power": 115,
+      "sellPrice": 61277,
+      "goldCost": 72000,
+      "recipe": [
+        {
+          "materialId": "firestone",
+          "qty": 6
+        },
+        {
+          "materialId": "mithril",
+          "qty": 18
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "injuryCutPct": 12
+      },
+      "art": "r30_volcano_armor",
+      "needArt": true
+    },
+    {
+      "id": "volcano_magma_maul",
+      "name": "용암 균열 망치",
+      "slot": "right",
+      "kind": "hammer",
+      "tier": 5,
+      "special": true,
+      "rareFrom": "volcano",
+      "unlockForgeLevel": 1,
+      "craftSec": 19800,
+      "power": 231,
+      "sellPrice": 99281,
+      "goldCost": 120000,
+      "recipe": [
+        {
+          "materialId": "firestone",
+          "qty": 9
+        },
+        {
+          "materialId": "mithril",
+          "qty": 30
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        }
+      ],
+      "twoHanded": true,
+      "uniq": {
+        "weaponPct": 3
+      },
+      "art": "r30_volcano_right",
+      "needArt": true
+    },
+    {
+      "id": "dragon_egg_shield",
+      "name": "용알 껍데기 방패",
+      "slot": "left",
+      "kind": "shield",
+      "weight": "heavy",
+      "tier": 6,
+      "special": true,
+      "rareFrom": "dragon_nest",
+      "unlockForgeLevel": 1,
+      "craftSec": 12350,
+      "power": 79,
+      "sellPrice": 107688,
+      "goldCost": 130000,
+      "recipe": [
+        {
+          "materialId": "dragon_scale",
+          "qty": 11
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        },
+        {
+          "materialId": "mithril",
+          "qty": 14
+        }
+      ],
+      "uniq": {
+        "armorPct": 8
+      },
+      "art": "r30_dragon_nest_left",
+      "needArt": true
+    },
+    {
+      "id": "dragon_claw_boots",
+      "name": "용발톱 장화",
+      "slot": "boots",
+      "kind": "boots",
+      "weight": "heavy",
+      "tier": 6,
+      "special": true,
+      "rareFrom": "dragon_nest",
+      "unlockForgeLevel": 1,
+      "craftSec": 7935,
+      "power": 87,
+      "sellPrice": 11735,
+      "goldCost": 2520,
+      "recipe": [
+        {
+          "materialId": "dragon_scale",
+          "qty": 5
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 3
+        },
+        {
+          "materialId": "mithril",
+          "qty": 1
+        }
+      ],
+      "uniq": {
+        "raidPct": 3
+      },
+      "art": "r30_dragon_nest_boots",
+      "needArt": true
+    },
+    {
+      "id": "dragon_crest_helm",
+      "name": "용볏 투구",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "medium",
+      "tier": 6,
+      "special": true,
+      "rareFrom": "dragon_nest",
+      "unlockForgeLevel": 1,
+      "craftSec": 14110,
+      "power": 104,
+      "sellPrice": 107688,
+      "goldCost": 130000,
+      "recipe": [
+        {
+          "materialId": "dragon_scale",
+          "qty": 11
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        },
+        {
+          "materialId": "mithril",
+          "qty": 14
+        }
+      ],
+      "uniq": {
+        "weaponPct": 3
+      },
+      "art": "r30_dragon_nest_helm",
+      "needArt": true
+    },
+    {
+      "id": "dragon_ember_heart",
+      "name": "용의 불씨 심장",
+      "slot": "amulet",
+      "kind": "amulet",
+      "tier": 5,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "dragon_nest",
+      "power": 0,
+      "agility": 40,
+      "sellPrice": 12000,
+      "uniq": {
+        "healPct": 25
+      },
+      "art": "r30_dragon_nest_amulet",
+      "needArt": true
+    },
+    {
+      "id": "dragon_gold_lance",
+      "name": "금비늘 용창",
+      "slot": "right",
+      "kind": "spear",
+      "tier": 6,
+      "special": true,
+      "rareFrom": "dragon_nest",
+      "unlockForgeLevel": 1,
+      "craftSec": 12600,
+      "power": 188,
+      "sellPrice": 184630,
+      "goldCost": 220000,
+      "recipe": [
+        {
+          "materialId": "dragon_scale",
+          "qty": 18
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 5
+        },
+        {
+          "materialId": "mithril",
+          "qty": 24
+        }
+      ],
+      "uniq": {
+        "raidPct": 3
+      },
+      "art": "r30_dragon_nest_right",
+      "needArt": true
+    },
+    {
+      "id": "frost_snowflake_shield",
+      "name": "눈송이 결정 방패",
+      "slot": "left",
+      "kind": "shield",
+      "weight": "light",
+      "tier": 6,
+      "special": true,
+      "rareFrom": "frost_canyon",
+      "unlockForgeLevel": 1,
+      "craftSec": 12345,
+      "power": 99,
+      "sellPrice": 21308,
+      "goldCost": 0,
+      "recipe": [
+        {
+          "materialId": "frost_crystal",
+          "qty": 8
+        },
+        {
+          "materialId": "mithril",
+          "qty": 5
+        },
+        {
+          "materialId": "dragon_scale",
+          "qty": 1
+        }
+      ],
+      "uniq": {
+        "injuryCutPct": 12
+      },
+      "art": "r30_frost_canyon_left",
+      "needArt": true
+    },
+    {
+      "id": "frost_skate_boots",
+      "name": "얼음 썰매 장화",
+      "slot": "boots",
+      "kind": "boots",
+      "weight": "light",
+      "tier": 6,
+      "special": true,
+      "rareFrom": "frost_canyon",
+      "unlockForgeLevel": 1,
+      "craftSec": 13230,
+      "power": 84,
+      "sellPrice": 133042,
+      "goldCost": 150000,
+      "recipe": [
+        {
+          "materialId": "frost_crystal",
+          "qty": 8
+        },
+        {
+          "materialId": "dragon_scale",
+          "qty": 6
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "tripCutPct": 8
+      },
+      "art": "r30_frost_canyon_boots",
+      "needArt": true
+    },
+    {
+      "id": "frost_yeti_hood",
+      "name": "설인 털 두건 투구",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "heavy",
+      "tier": 6,
+      "special": true,
+      "rareFrom": "frost_canyon",
+      "unlockForgeLevel": 1,
+      "craftSec": 14115,
+      "power": 134,
+      "sellPrice": 23191,
+      "goldCost": 2690,
+      "recipe": [
+        {
+          "materialId": "frost_crystal",
+          "qty": 8
+        },
+        {
+          "materialId": "mithril",
+          "qty": 5
+        },
+        {
+          "materialId": "dragon_scale",
+          "qty": 1
+        }
+      ],
+      "uniq": {
+        "staminaCutPct": 10
+      },
+      "art": "r30_frost_canyon_helm",
+      "needArt": true
+    },
+    {
+      "id": "frost_aurora_mail",
+      "name": "오로라 비늘 갑옷",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "medium",
+      "tier": 6,
+      "special": true,
+      "rareFrom": "frost_canyon",
+      "unlockForgeLevel": 1,
+      "craftSec": 22930,
+      "power": 179,
+      "sellPrice": 133042,
+      "goldCost": 150000,
+      "recipe": [
+        {
+          "materialId": "frost_crystal",
+          "qty": 8
+        },
+        {
+          "materialId": "dragon_scale",
+          "qty": 6
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "raidPct": 3
+      },
+      "art": "r30_frost_canyon_armor",
+      "needArt": true
+    },
+    {
+      "id": "frost_tear_pendant",
+      "name": "얼어붙은 눈물 펜던트",
+      "slot": "amulet",
+      "kind": "amulet",
+      "tier": 5,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "frost_canyon",
+      "power": 0,
+      "agility": 34,
+      "sellPrice": 12000,
+      "uniq": {
+        "expPct": 12
+      },
+      "art": "r30_frost_canyon_amulet",
+      "needArt": true
+    },
+    {
+      "id": "sky_cloud_aegis",
+      "name": "뭉게구름 방패",
+      "slot": "left",
+      "kind": "shield",
+      "weight": "light",
+      "tier": 7,
+      "special": true,
+      "rareFrom": "sky_ruins",
+      "unlockForgeLevel": 1,
+      "craftSec": 16932,
+      "power": 103,
+      "sellPrice": 40168,
+      "goldCost": 0,
+      "recipe": [
+        {
+          "materialId": "sky_core",
+          "qty": 6
+        },
+        {
+          "materialId": "frost_crystal",
+          "qty": 4
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 1
+        }
+      ],
+      "uniq": {
+        "injuryCutPct": 12
+      },
+      "art": "r30_sky_ruins_left",
+      "needArt": true
+    },
+    {
+      "id": "sky_gale_sandals",
+      "name": "돌풍 샌들",
+      "slot": "boots",
+      "kind": "boots",
+      "weight": "light",
+      "tier": 7,
+      "special": true,
+      "rareFrom": "sky_ruins",
+      "unlockForgeLevel": 1,
+      "craftSec": 16630,
+      "power": 112,
+      "sellPrice": 149337,
+      "goldCost": 150000,
+      "recipe": [
+        {
+          "materialId": "sky_core",
+          "qty": 5
+        },
+        {
+          "materialId": "frost_crystal",
+          "qty": 7
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "staminaCutPct": 10
+      },
+      "art": "r30_sky_ruins_boots",
+      "needArt": true
+    },
+    {
+      "id": "sky_thunder_crown",
+      "name": "천둥 왕관 투구",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "medium",
+      "tier": 7,
+      "special": true,
+      "rareFrom": "sky_ruins",
+      "unlockForgeLevel": 1,
+      "craftSec": 16130,
+      "power": 134,
+      "sellPrice": 149337,
+      "goldCost": 150000,
+      "recipe": [
+        {
+          "materialId": "sky_core",
+          "qty": 5
+        },
+        {
+          "materialId": "frost_crystal",
+          "qty": 7
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 2
+        }
+      ],
+      "uniq": {
+        "weaponPct": 3
+      },
+      "art": "r30_sky_ruins_helm",
+      "needArt": true
+    },
+    {
+      "id": "sky_windweave_armor",
+      "name": "바람결 깃털 갑옷",
+      "slot": "armor",
+      "kind": "armor",
+      "weight": "light",
+      "tier": 7,
+      "special": true,
+      "rareFrom": "sky_ruins",
+      "unlockForgeLevel": 1,
+      "craftSec": 16932,
+      "power": 242,
+      "sellPrice": 40168,
+      "goldCost": 0,
+      "recipe": [
+        {
+          "materialId": "sky_core",
+          "qty": 6
+        },
+        {
+          "materialId": "frost_crystal",
+          "qty": 4
+        },
+        {
+          "materialId": "dragon_heart",
+          "qty": 1
+        }
+      ],
+      "uniq": {
+        "tripCutPct": 8
+      },
+      "art": "r30_sky_ruins_armor",
+      "needArt": true
+    },
+    {
+      "id": "sky_feather_charm",
+      "name": "구름깃 부적",
+      "slot": "ring",
+      "kind": "charm",
+      "tier": 6,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "sky_ruins",
+      "power": 0,
+      "luck": 50,
+      "sellPrice": 20000,
+      "uniq": {
+        "vaultPp": 4
+      },
+      "art": "r30_sky_ruins_ring",
+      "needArt": true
+    },
+    {
+      "id": "vault_gilded_door",
+      "name": "금칠 금고문 방패",
+      "slot": "left",
+      "kind": "shield",
+      "weight": "heavy",
+      "tier": 6,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "lost_vault",
+      "vault": true,
+      "power": 76,
+      "sellPrice": 30000,
+      "uniq": {
+        "salePct": 2
+      },
+      "art": "r30_lost_vault_left",
+      "needArt": true
+    },
+    {
+      "id": "vault_mimic_shield",
+      "name": "미믹 이빨 방패",
+      "slot": "left",
+      "kind": "shield",
+      "weight": "medium",
+      "tier": 6,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "lost_vault",
+      "vault": true,
+      "power": 75,
+      "sellPrice": 30000,
+      "uniq": {
+        "goldPct": 10
+      },
+      "art": "r30_lost_vault_left2",
+      "needArt": true
+    },
+    {
+      "id": "vault_ruby_buckler",
+      "name": "왕실 루비 버클러",
+      "slot": "left",
+      "kind": "shield",
+      "weight": "light",
+      "tier": 6,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "lost_vault",
+      "vault": true,
+      "power": 74,
+      "sellPrice": 30000,
+      "uniq": {
+        "luck": 6
+      },
+      "art": "r30_lost_vault_left3",
+      "needArt": true
+    },
+    {
+      "id": "vault_velvet_slippers",
+      "name": "왕실 벨벳 실내화",
+      "slot": "boots",
+      "kind": "boots",
+      "weight": "light",
+      "tier": 6,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "lost_vault",
+      "vault": true,
+      "power": 59,
+      "sellPrice": 30000,
+      "uniq": {
+        "goldPct": 10
+      },
+      "art": "r30_lost_vault_boots",
+      "needArt": true
+    },
+    {
+      "id": "vault_jester_crown",
+      "name": "어릿광대 왕관",
+      "slot": "helm",
+      "kind": "helm",
+      "weight": "light",
+      "tier": 6,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "lost_vault",
+      "vault": true,
+      "power": 85,
+      "sellPrice": 30000,
+      "uniq": {
+        "luck": 8
+      },
+      "art": "r30_lost_vault_helm",
+      "needArt": true
     }
   ]
 }

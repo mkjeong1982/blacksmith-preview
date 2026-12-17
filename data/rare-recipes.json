@@ -14,7 +14,11 @@
         "hill_squirrel_bow",
         "hill_oak_shield",
         "hill_shepherd_boots",
-        "hill_woodcutter_helm"
+        "hill_woodcutter_helm",
+        "hill_acorn_shield",
+        "hill_rabbit_boots",
+        "hill_nest_cap",
+        "hill_boarhide_vest"
       ]
     },
     {
@@ -25,7 +29,11 @@
         "miner_silver_sword",
         "deepvein_spear",
         "mine_lantern_helm",
-        "mine_pickaxe_hammer"
+        "mine_pickaxe_hammer",
+        "mine_cart_lid_shield",
+        "mine_steeltoe_boots",
+        "mine_canary_helm",
+        "mine_coalproof_apron"
       ]
     },
     {
@@ -36,7 +44,11 @@
         "goblin_chief_axe",
         "goblin_leaf_armor",
         "goblin_trickster_ring",
-        "goblin_toadstool_spear"
+        "goblin_toadstool_spear",
+        "goblin_cauldron_lid",
+        "goblin_sneak_boots",
+        "goblin_pot_helm",
+        "goblin_mossmail"
       ]
     },
     {
@@ -55,7 +67,12 @@
       "loose": [
         "volcano_obsidian_spear",
         "volcano_salamander_ring",
-        "volcano_cinder_longbow"
+        "volcano_cinder_longbow",
+        "volcano_salamander_shield",
+        "volcano_ashwalker_boots",
+        "volcano_forge_mask",
+        "volcano_obsidian_mail",
+        "volcano_magma_maul"
       ]
     },
     {
@@ -74,7 +91,11 @@
       "loose": [
         "dragon_fang_hammer",
         "dragon_wing_boots",
-        "dragon_horn_amulet"
+        "dragon_horn_amulet",
+        "dragon_egg_shield",
+        "dragon_claw_boots",
+        "dragon_crest_helm",
+        "dragon_gold_lance"
       ]
     },
     {
@@ -93,7 +114,11 @@
       "loose": [
         "frost_glacier_shield",
         "frost_wolf_helm",
-        "frost_icicle_bow"
+        "frost_icicle_bow",
+        "frost_snowflake_shield",
+        "frost_skate_boots",
+        "frost_yeti_hood",
+        "frost_aurora_mail"
       ]
     },
     {
@@ -112,7 +137,11 @@
       "loose": [
         "sky_feather_armor",
         "sky_halo_charm",
-        "sky_storm_sword"
+        "sky_storm_sword",
+        "sky_cloud_aegis",
+        "sky_gale_sandals",
+        "sky_thunder_crown",
+        "sky_windweave_armor"
       ]
     }
   ],
@@ -281,7 +310,8 @@
       "chancePct": 0.05,
       "items": [
         "hill_acorn_charm",
-        "hill_shepherd_flute"
+        "hill_shepherd_flute",
+        "hill_clover_pendant"
       ]
     },
     {
@@ -289,7 +319,8 @@
       "chancePct": 0.06,
       "items": [
         "mine_goldvein_lamp",
-        "mine_master_pendant"
+        "mine_master_pendant",
+        "mine_lucky_nugget"
       ]
     },
     {
@@ -297,7 +328,8 @@
       "chancePct": 0.07,
       "items": [
         "goblin_vault_key",
-        "goblin_toadstool_cloak"
+        "goblin_toadstool_cloak",
+        "goblin_tooth_necklace"
       ]
     },
     {
@@ -313,7 +345,8 @@
       "chancePct": 0.11,
       "items": [
         "dragon_scale_cloak",
-        "dragon_treasure_map"
+        "dragon_treasure_map",
+        "dragon_ember_heart"
       ]
     },
     {
@@ -321,7 +354,8 @@
       "chancePct": 0.13,
       "items": [
         "frost_heart_necklace",
-        "frost_wolf_claw"
+        "frost_wolf_claw",
+        "frost_tear_pendant"
       ]
     },
     {
@@ -329,7 +363,8 @@
       "chancePct": 0.15,
       "items": [
         "sky_star_compass",
-        "sky_wing_boots"
+        "sky_wing_boots",
+        "sky_feather_charm"
       ]
     }
   ],

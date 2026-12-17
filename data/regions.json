@@ -772,6 +772,26 @@
       {
         "id": "vault_lizard_tail",
         "weight": 12
+      },
+      {
+        "id": "vault_gilded_door",
+        "weight": 8
+      },
+      {
+        "id": "vault_mimic_shield",
+        "weight": 8
+      },
+      {
+        "id": "vault_ruby_buckler",
+        "weight": 8
+      },
+      {
+        "id": "vault_velvet_slippers",
+        "weight": 8
+      },
+      {
+        "id": "vault_jester_crown",
+        "weight": 8
       }
     ],
     "weekdays": {
