@@ -986,6 +986,8 @@
 "ui/guild/guild_lend.png": "q82|capNone|showNone|srcd450ce469696",
 "ui/guild/guild_perk.png": "q82|capNone|showNone|src7db0f926dfc3",
 "ui/guild/guild_raid.png": "q82|capNone|showNone|srcd063d2497367",
+"ui/guild/raid_mvp_crown.png": "q82|capNone|showNone|src3b75bb404455",
+"ui/guild/raid_panel_emblem.png": "q82|capNone|showNone|src85c20f0a800a",
 "ui/guild/raid_sword.png": "q82|capNone|showNone|src75607f5c2c99",
 "ui/icon-help.png": "q82|capNone|showNone|src687b4410a59a",
 "ui/icon-market.png": "q82|capNone|showNone|src458a4374065f",
