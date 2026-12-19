@@ -307,7 +307,7 @@
   "treasures": [
     {
       "regionId": "back_hill",
-      "chancePct": 0.05,
+      "chancePct": 0.015,
       "items": [
         "hill_acorn_charm",
         "hill_shepherd_flute",
@@ -316,7 +316,7 @@
     },
     {
       "regionId": "old_mine",
-      "chancePct": 0.06,
+      "chancePct": 0.03,
       "items": [
         "mine_goldvein_lamp",
         "mine_master_pendant",
