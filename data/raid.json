@@ -36,7 +36,7 @@
       "tint": "#b070ff",
       "shard": "boss_shard_giant_spider",
       "goldPerMember": 6000,
-      "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "poison", "minion": "giant_spider", "minionArt": "minion_spiderling", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2600, 4200]}, "attack": {"kind": "shot", "fx": "fx_spider_web", "fw": 128, "fh": 128, "hit": "fx_spider_web_hit", "hw": 192, "hh": 192, "everyMs": [4000, 7000], "mouth": {"x": -0.2, "y": 0.55}, "size": 46, "flyMs": 620, "playMs": 520, "sfx": "slow"}},
+      "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "poison", "minion": "giant_spider", "minionArt": "minion_spiderling", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2600, 4200]}, "attack": {"kind": "shot", "fx": "fx_spider_web", "fw": 128, "fh": 128, "hit": "fx_spider_web_hit", "hw": 192, "hh": 192, "everyMs": [4000, 7000], "mouth": {"x": -0.19, "y": 0.45}, "size": 46, "flyMs": 620, "playMs": 520, "sfx": "slow"}},
     {
       "region": "volcano",
       "bossArt": "boss_ash_demon",
@@ -48,7 +48,7 @@
       "tint": "#ff5030",
       "shard": "boss_shard_ash_imp",
       "goldPerMember": 12000,
-      "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "fire", "minion": "ash_imp", "minionArt": "minion_ember_imp", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2400, 4000]}, "attack": {"kind": "shot", "fx": "fx_ash_fireball", "fw": 128, "fh": 128, "hit": "fx_ash_fireball_hit", "hw": 192, "hh": 192, "everyMs": [4000, 7000], "mouth": {"x": -0.28, "y": 0.55}, "size": 46, "flyMs": 560, "playMs": 520, "sfx": "burn"}},
+      "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "fire", "minion": "ash_imp", "minionArt": "minion_ember_imp", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2400, 4000]}, "attack": {"kind": "shot", "fx": "fx_ash_fireball", "fw": 128, "fh": 128, "hit": "fx_ash_fireball_hit", "hw": 192, "hh": 192, "everyMs": [4000, 7000], "mouth": {"x": -0.18, "y": 0.59}, "size": 46, "flyMs": 560, "playMs": 520, "sfx": "burn"}},
     {
       "region": "dragon_nest",
       "bossArt": "boss_nest_dragon",
@@ -61,7 +61,7 @@
       "shard": null,
       "goldPerMember": 20000,
       "shardsPerMember": 0,
-      "attack": {"kind": "breath", "fx": "fx_dragon_fire", "fw": 384, "fh": 192, "everyMs": [4000, 7000], "mouth": {"x": -0.27, "y": 0.51}, "size": 0, "flyMs": 0, "playMs": 760, "sfx": "burn"}
+      "attack": {"kind": "breath", "fx": "fx_dragon_fire", "fw": 384, "fh": 192, "edge": 0.958, "everyMs": [4000, 7000], "mouth": {"x": -0.26, "y": 0.34}, "size": 0, "flyMs": 0, "playMs": 760, "sfx": "burn"}
     },
     {
       "region": "frost_canyon",
