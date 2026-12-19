@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width"><title>광전사 다시</title>
+<style>body{background:#2a1d14;color:#f3e3c3;font-family:sans-serif;margin:12px}h3{margin:16px 0 6px}
+#a{image-rendering:pixelated;width:256px}.card{position:relative;width:320px;height:192px;display:inline-block}
+.card .base{position:absolute;inset:24px;background:#5b3b7a;border-radius:8px;color:#fff;font-size:22px;padding:14px}
+.card .fl{position:absolute;inset:0;background:url(berserk_card.png) 0 0/1920px 192px;animation:c .72s steps(6) infinite}
+@keyframes c{to{background-position:-1920px 0}}img.s{max-width:100%;background:#3b2a1d}</style>
+<h3>① 전장 캐릭터 + 오라 (실제 전투 도트 캐릭터, 2배 확대, 6프레임 재생)</h3>
+<img id=a src=f0.png><script>let i=0;setInterval(()=>{i=(i+1)%6;a.src='f'+i+'.png'},130)</script>
+<h3>② 카드 테두리 (보라 카드 위 예시)</h3><div class=card><div class=base>루카<br>근딜</div><div class=fl></div></div>
+<h3>워커 미리보기</h3><img class=s src=review-berserk-overlay.png>
+<h3>시트 원본</h3><img class=s src=berserk_aura.png><br><img class=s src=berserk_card.png>
