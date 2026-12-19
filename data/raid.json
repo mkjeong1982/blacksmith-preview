@@ -54,13 +54,14 @@
       "bossArt": "boss_nest_dragon",
       "boss": "sleepy_dragon",
       "faces": "left",
+      "pattern": {"_note": "WP707 추가 3 (임시): 부하 = 새끼 용(minion_whelp), 스킬 불 — 수치는 volcano 기준", "melee": 3, "ranged": 2, "summon": 1, "skill": "fire", "minion": "sleepy_dragon", "minionArt": "minion_whelp", "minionFaces": "left", "minionN": [2, 4], "everyMs": [2400, 4000]},
       "on": false,
       "minPower": 400,
       "tint": "#ff8040",
       "shard": null,
       "goldPerMember": 20000,
       "shardsPerMember": 0,
-      "attack": {"kind": "breath", "fx": "fx_dragon_fire", "fw": 384, "fh": 192, "everyMs": [4000, 7000], "mouth": {"x": -0.36, "y": 0.68}, "size": 0, "flyMs": 0, "playMs": 760, "sfx": "burn"}
+      "attack": {"kind": "breath", "fx": "fx_dragon_fire", "fw": 384, "fh": 192, "everyMs": [4000, 7000], "mouth": {"x": -0.27, "y": 0.51}, "size": 0, "flyMs": 0, "playMs": 760, "sfx": "burn"}
     },
     {
       "region": "frost_canyon",
