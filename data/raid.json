@@ -51,7 +51,7 @@
       "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "fire", "minion": "ash_imp", "minionArt": "minion_ember_imp", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2400, 4000]}, "attack": {"kind": "shot", "fx": "fx_ash_fireball", "fw": 128, "fh": 128, "hit": "fx_ash_fireball_hit", "hw": 192, "hh": 192, "everyMs": [4000, 7000], "mouth": {"x": -0.18, "y": 0.59}, "size": 46, "flyMs": 560, "playMs": 520, "sfx": "burn"}},
     {
       "region": "dragon_nest",
-      "bossArt": "boss_nest_dragon",
+      "bossArt": "boss_nest_dragon", "fieldArt": "field_dragon_nest",
       "boss": "sleepy_dragon",
       "faces": "left",
       "pattern": {"_note": "WP707 추가 3 (임시): 부하 = 새끼 용(minion_whelp), 스킬 불 — 수치는 volcano 기준", "melee": 3, "ranged": 2, "summon": 1, "skill": "fire", "minion": "sleepy_dragon", "minionArt": "minion_whelp", "minionFaces": "left", "minionN": [2, 4], "everyMs": [2400, 4000]},
