@@ -8,5 +8,19 @@
  "/lines/[jackpot]/text": "تحفة واحدة وأرتاح طول العمر!",
  "/lines/[rest_is_work]/text": "الراحة شغل أيضًا. على الأرجح.",
  "/lines/[cat]/text": "يا قطّتي، تريدين سيفًا خاصًا بك؟",
- "/lines/[big_day]/text": "غلّة كبيرة اليوم. أحسّ بها!"
+ "/lines/[big_day]/text": "غلّة كبيرة اليوم. أحسّ بها!",
+ "/guildWork/[gw_focus]/text": "عمل النقابة لا يحتمل التهاون. كل ضربة مهمة!",
+ "/guildWork/[gw_team]/text": "النقابة تنتظر~ لنسرع قليلًا!",
+ "/guildWork/[gw_week]/text": "هدف هذا الأسبوع؟ مطرقتي ستتكفل به!",
+ "/guildWork/[gw_two]/text": "طلباتي وطلبات النقابة… مشغول جدًا!",
+ "/guildWork/[gw_royal]/text": "إنه للقصر الملكي… مطرقة لطيفة~",
+ "/guildWork/[gw_merchant]/text": "التجار يعدّون كل قطعة. واحدة أخرى!",
+ "/guildWork/[gw_adventurer]/text": "للمغامرين، يجب أن تكون متينة! اسمي عليها.",
+ "/guildWork/[gw_knight]/text": "عتاد الفرسان؟ السر كله في اللمعان.",
+ "/guildWork/[gw_festival]/text": "إنها للمهرجان! حتى مطرقتي ترقص~",
+ "/guildDeliver/[gd_one]/text": "واحدة جاهزة! إلى النقابة~",
+ "/guildDeliver/[gd_go]/text": "وداعًا~ كن لطيفًا في النقابة!",
+ "/guildDeliver/[gd_count]/text": "تسليم آخر! نحو الهدف!",
+ "/guildDeliver/[gd_hot]/text": "آخ، ساخنة! كان يجب تبريدها… هيا انطلقي!",
+ "/guildDeliver/[gd_next]/text": "التالية في الطريق فورًا!"
 }

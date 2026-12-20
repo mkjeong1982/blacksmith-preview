@@ -8,5 +8,19 @@
  "/lines/[jackpot]/text": "名剣一本で人生逆転なんだけどなあ!",
  "/lines/[rest_is_work]/text": "休むのも仕事のうち。…たぶん。",
  "/lines/[cat]/text": "よう猫、お前にも一本打ってやろうか?",
- "/lines/[big_day]/text": "今日の素材、大当たりの予感!"
+ "/lines/[big_day]/text": "今日の素材、大当たりの予感!",
+ "/guildWork/[gw_focus]/text": "ギルドの依頼は手を抜けない。一打一打だ！",
+ "/guildWork/[gw_team]/text": "ギルドのみんなが待ってる～ペース上げるか！",
+ "/guildWork/[gw_week]/text": "今週の目標、オレの槌で埋めてやる！",
+ "/guildWork/[gw_two]/text": "自分の分もギルドの分も…忙しい忙しい！",
+ "/guildWork/[gw_royal]/text": "王室への納品だから、槌もそーっと～",
+ "/guildWork/[gw_merchant]/text": "商人組合は数にうるさいからな。もう一個！",
+ "/guildWork/[gw_adventurer]/text": "冒険者が使うから頑丈に！折れたらオレの名折れだ。",
+ "/guildWork/[gw_knight]/text": "騎士団の装備はピカピカに磨くのがキモだ。",
+ "/guildWork/[gw_festival]/text": "祭りで使う物だからか、槌打ちも楽しいな～",
+ "/guildDeliver/[gd_one]/text": "一個完成！ギルドへ出発～",
+ "/guildDeliver/[gd_go]/text": "行ってらっしゃい～ギルドで可愛がられろよ！",
+ "/guildDeliver/[gd_count]/text": "これで納品ひとつ追加！目標までぐいぐい！",
+ "/guildDeliver/[gd_hot]/text": "あちっ！冷ましてから…まあいいや、出発！",
+ "/guildDeliver/[gd_next]/text": "次のもすぐ行くぞ！"
 }

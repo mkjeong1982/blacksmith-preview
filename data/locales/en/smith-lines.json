@@ -8,5 +8,19 @@
  "/lines/[jackpot]/text": "One masterpiece and I'm set for life!",
  "/lines/[rest_is_work]/text": "Resting is work too. Probably.",
  "/lines/[cat]/text": "Hey kitty, want a sword of your own?",
- "/lines/[big_day]/text": "Big haul coming today. I can feel it!"
+ "/lines/[big_day]/text": "Big haul coming today. I can feel it!",
+ "/guildWork/[gw_focus]/text": "No cutting corners on guild work. Every stroke counts!",
+ "/guildWork/[gw_team]/text": "The guild's waiting~ Better speed up!",
+ "/guildWork/[gw_week]/text": "This week's goal? My hammer's got it!",
+ "/guildWork/[gw_two]/text": "My orders AND the guild's… busy busy!",
+ "/guildWork/[gw_royal]/text": "It's for the royals, so… gentle hammer~",
+ "/guildWork/[gw_merchant]/text": "The merchants count every piece. One more!",
+ "/guildWork/[gw_adventurer]/text": "Adventurers will use this. Sturdy! My name's on it.",
+ "/guildWork/[gw_knight]/text": "Knight gear's all about the shine.",
+ "/guildWork/[gw_festival]/text": "Festival gear! Even my hammering's dancing~",
+ "/guildDeliver/[gd_one]/text": "One done! Off to the guild~",
+ "/guildDeliver/[gd_go]/text": "Bye now~ Be good at the guild!",
+ "/guildDeliver/[gd_count]/text": "One more delivered! Onward to the goal!",
+ "/guildDeliver/[gd_hot]/text": "Ow, hot! Should cool it… eh, off you go!",
+ "/guildDeliver/[gd_next]/text": "Next one, coming right up!"
 }

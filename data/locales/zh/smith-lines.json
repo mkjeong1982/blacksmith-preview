@@ -8,5 +8,19 @@
   "/lines/[jackpot]/text": "只要打出一把名劍，人生就翻身了！",
   "/lines/[rest_is_work]/text": "休息也是工作。大概吧。",
   "/lines/[cat]/text": "貓咪，你也想要一把嗎？",
-  "/lines/[big_day]/text": "今天素材一到，感覺會大賺！"
+  "/lines/[big_day]/text": "今天素材一到，感覺會大賺！",
+  "/guildWork/[gw_focus]/text": "公會委託可不能馬虎。一錘一錘來！",
+  "/guildWork/[gw_team]/text": "公會的大家在等呢～加快速度吧？",
+  "/guildWork/[gw_week]/text": "這週的目標，我的鐵鎚包了！",
+  "/guildWork/[gw_two]/text": "自己的也做，公會的也做…忙死啦！",
+  "/guildWork/[gw_royal]/text": "要交給王室的，鐵鎚也要輕輕的～",
+  "/guildWork/[gw_merchant]/text": "商人公會對數量很挑剔。再來一個！",
+  "/guildWork/[gw_adventurer]/text": "冒險者要用的，要結實！斷了我可丟臉。",
+  "/guildWork/[gw_knight]/text": "騎士團的裝備，重點是要閃閃發亮。",
+  "/guildWork/[gw_festival]/text": "是祭典要用的，打鐵都變開心了～",
+  "/guildDeliver/[gd_one]/text": "完成一個！出發去公會～",
+  "/guildDeliver/[gd_go]/text": "慢走～在公會要乖喔！",
+  "/guildDeliver/[gd_count]/text": "又交了一個！朝目標衝衝衝！",
+  "/guildDeliver/[gd_hot]/text": "好燙！該冷一下再送…算了，出發！",
+  "/guildDeliver/[gd_next]/text": "下一個馬上來！"
 }
