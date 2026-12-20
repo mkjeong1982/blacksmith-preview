@@ -245,5 +245,8 @@
   "/items/[vault_mimic_shield]/name": "ミミックの牙の盾",
   "/items/[vault_ruby_buckler]/name": "王家のルビー小盾",
   "/items/[vault_velvet_slippers]/name": "王家のベルベット室内ばき",
-  "/items/[vault_jester_crown]/name": "道化師の王冠"
+  "/items/[vault_jester_crown]/name": "道化師の王冠",
+  "/items/[heal_web_bandage_necklace]/name": "蜘蛛糸包帯の首飾り",
+  "/items/[heal_volcano_monk_beads]/name": "火山修行者のロザリオ",
+  "/items/[heal_sleepy_dragon_music_box]/name": "眠り竜のオルゴール"
 }

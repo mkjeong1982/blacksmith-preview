@@ -245,5 +245,8 @@
   "/items/[vault_mimic_shield]/name": "Mimic-Fang Shield",
   "/items/[vault_ruby_buckler]/name": "Royal Ruby Buckler",
   "/items/[vault_velvet_slippers]/name": "Royal Velvet Slippers",
-  "/items/[vault_jester_crown]/name": "Jester's Crown"
+  "/items/[vault_jester_crown]/name": "Jester's Crown",
+  "/items/[heal_web_bandage_necklace]/name": "Web Bandage Necklace",
+  "/items/[heal_volcano_monk_beads]/name": "Volcano Monk Beads",
+  "/items/[heal_sleepy_dragon_music_box]/name": "Sleepy Dragon Music Box"
 }

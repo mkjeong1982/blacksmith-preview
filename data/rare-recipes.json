@@ -38,7 +38,7 @@
     },
     {
       "regionId": "goblin_forest",
-      "chancePct": 0.5,
+      "chancePct": 0.5625,
       "items": [],
       "loose": [
         "goblin_chief_axe",
@@ -48,12 +48,13 @@
         "goblin_cauldron_lid",
         "goblin_sneak_boots",
         "goblin_pot_helm",
-        "goblin_mossmail"
+        "goblin_mossmail",
+        "heal_web_bandage_necklace"
       ]
     },
     {
       "regionId": "volcano",
-      "chancePct": 0.962,
+      "chancePct": 1.0822,
       "items": [
         "lava_heart_axe",
         "flame_lord_bow",
@@ -72,7 +73,8 @@
         "volcano_ashwalker_boots",
         "volcano_forge_mask",
         "volcano_obsidian_mail",
-        "volcano_magma_maul"
+        "volcano_magma_maul",
+        "heal_volcano_monk_beads"
       ]
     },
     {
@@ -342,11 +344,12 @@
     },
     {
       "regionId": "dragon_nest",
-      "chancePct": 0.11,
+      "chancePct": 0.13,
       "items": [
         "dragon_scale_cloak",
         "dragon_treasure_map",
-        "dragon_ember_heart"
+        "dragon_ember_heart",
+        "heal_sleepy_dragon_music_box"
       ]
     },
     {

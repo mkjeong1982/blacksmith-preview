@@ -245,5 +245,8 @@
   "/items/[vault_mimic_shield]/name": "درع أنياب المقلد",
   "/items/[vault_ruby_buckler]/name": "ترس الياقوت الملكي",
   "/items/[vault_velvet_slippers]/name": "خف المخمل الملكي",
-  "/items/[vault_jester_crown]/name": "تاج المهرج"
+  "/items/[vault_jester_crown]/name": "تاج المهرج",
+  "/items/[heal_web_bandage_necklace]/name": "قلادة ضماد خيوط العنكبوت",
+  "/items/[heal_volcano_monk_beads]/name": "مسبحة راهب البركان",
+  "/items/[heal_sleepy_dragon_music_box]/name": "صندوق موسيقى التنين النعسان"
 }

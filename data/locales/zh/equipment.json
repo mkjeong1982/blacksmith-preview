@@ -245,5 +245,8 @@
   "/items/[vault_mimic_shield]/name": "寶箱怪尖牙盾",
   "/items/[vault_ruby_buckler]/name": "王室紅寶石圓盾",
   "/items/[vault_velvet_slippers]/name": "王室天鵝絨拖鞋",
-  "/items/[vault_jester_crown]/name": "小丑王冠"
+  "/items/[vault_jester_crown]/name": "小丑王冠",
+  "/items/[heal_web_bandage_necklace]/name": "蛛絲繃帶項鍊",
+  "/items/[heal_volcano_monk_beads]/name": "火山修行者念珠",
+  "/items/[heal_sleepy_dragon_music_box]/name": "瞌睡龍音樂盒"
 }

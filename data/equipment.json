@@ -6145,6 +6145,89 @@
       },
       "art": "r30_lost_vault_helm",
       "needArt": true
+    },
+    {
+      "id": "heal_web_bandage_necklace",
+      "name": "거미줄 붕대 목걸이",
+      "slot": "amulet",
+      "kind": "amulet",
+      "tier": 3,
+      "special": true,
+      "rareFrom": "goblin_forest",
+      "unlockForgeLevel": 1,
+      "craftSec": 4050,
+      "power": 0,
+      "agility": 15,
+      "sellPrice": 2711,
+      "goldCost": 1600,
+      "recipe": [
+        {
+          "materialId": "leather",
+          "qty": 6
+        },
+        {
+          "materialId": "mana_stone",
+          "qty": 4
+        },
+        {
+          "materialId": "silver",
+          "qty": 1
+        }
+      ],
+      "uniq": {
+        "healPct": 15
+      },
+      "needArt": true
+    },
+    {
+      "id": "heal_volcano_monk_beads",
+      "name": "화산 수도승 묵주",
+      "slot": "ring",
+      "kind": "charm",
+      "tier": 4,
+      "special": true,
+      "rareFrom": "volcano",
+      "unlockForgeLevel": 1,
+      "craftSec": 7200,
+      "power": 0,
+      "luck": 24,
+      "sellPrice": 5825,
+      "goldCost": 1930,
+      "recipe": [
+        {
+          "materialId": "mithril",
+          "qty": 8
+        },
+        {
+          "materialId": "firestone",
+          "qty": 5
+        },
+        {
+          "materialId": "silver",
+          "qty": 1
+        }
+      ],
+      "uniq": {
+        "healPct": 20
+      },
+      "needArt": true
+    },
+    {
+      "id": "heal_sleepy_dragon_music_box",
+      "name": "졸린 용의 오르골",
+      "slot": "amulet",
+      "kind": "amulet",
+      "tier": 5,
+      "dropOnly": true,
+      "treasure": true,
+      "rareFrom": "dragon_nest",
+      "power": 0,
+      "agility": 32,
+      "sellPrice": 12000,
+      "uniq": {
+        "staminaCutPct": 6
+      },
+      "needArt": true
     }
   ]
 }
