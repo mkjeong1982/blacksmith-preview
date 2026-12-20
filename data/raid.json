@@ -36,7 +36,7 @@
       "tint": "#b070ff",
       "shard": "boss_shard_giant_spider",
       "goldPerMember": 6000,
-      "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "poison", "minion": "giant_spider", "minionArt": "minion_spiderling", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2600, 4200]}, "attack": {"kind": "shot", "fx": "fx_spider_web", "fw": 128, "fh": 128, "hit": "fx_spider_web_hit", "hw": 192, "hh": 192, "everyMs": [4000, 7000], "mouth": {"x": -0.19, "y": 0.45}, "size": 46, "flyMs": 620, "playMs": 520, "sfx": "slow"}},
+      "shardsPerMember": 3, "pattern": {"melee": 3, "ranged": 2, "summon": 1, "skill": "poison", "minion": "giant_spider", "minionArt": "minion_spiderling", "minionFaces": "right", "minionN": [2, 4], "everyMs": [2600, 4200]}, "attack": {"kind": "shot", "fx": "fx_spider_web", "fw": 128, "fh": 128, "hit": "fx_spider_web_hit", "hw": 192, "hh": 192, "everyMs": [4000, 7000], "mouth": {"x": -0.14, "y": 0.38}, "size": 46, "flyMs": 620, "playMs": 520, "sfx": "slow"}},
     {
       "region": "volcano",
       "bossArt": "boss_ash_demon",
