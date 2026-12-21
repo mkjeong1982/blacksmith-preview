@@ -86,10 +86,12 @@
   "decor": {
     "_note": "WP682 (임시) 길드 꾸미기 — 길드장이 수정으로 사면 길드 전체 영구. colors: 이름 글자색(바탕에 맞춰 밝기만 맞춰 그림 — 대비 4.5 이상), colorCost 💎, colorDays: 산 뒤 색 바꾸기는 이 날수에 1번(재구매 X). borders·flags: 문장 테두리·토벌 깃발 — 그림(ART376) 경로 art, 빌드에 그림 없으면 앱에서 안 보임. 켜기/끄기는 소유하면 자유.",
     "colors": ["#c0392b", "#d35400", "#b7950b", "#1e8449", "#00838f", "#2e86c1", "#8e44ad", "#c2185b"],
-    "colorCost": 100,
+    "colorCost": 30,
     "colorDays": 7,
-    "borders": [{ "id": "gold", "cost": 300, "art": "ui/guild/border_gold.png" }, { "id": "silver", "cost": 300, "art": "ui/guild/border_silver.png" }],
-    "flags": [{ "id": "banner", "cost": 200, "art": "ui/guild/raid_flag.png" }]
+    "borders": [{ "id": "gold", "cost": 200, "art": "ui/guild/crest_frame_gold.png" }, { "id": "silver", "cost": 200, "art": "ui/guild/crest_frame_silver.png" }],
+    "flags": [{ "id": "banner", "cost": 150, "art": "raid/guild_flag.png" }],
+    "_effects": "WP757 (임시) 이름 글자 효과 — 그림 없이 글자 스타일만. grad: 이름 글자색 목록 2색 위→아래 그러데이션(첫 색 = 이름 색), shine: 2~3초마다 빛이 쓸고 지나감(가벼운 모드: 멈춘 그러데이션). 길드장이 사면 길드 전체 영구, 켜기/끄기 자유. WP757 가격 인하: 이름 색 100→30, 테두리 300→200, 깃발 200→150 (이미 산 길드 차액 환불 X).",
+    "effects": [{ "id": "grad", "cost": 80 }, { "id": "shine", "cost": 150 }]
   },
   "raid": {
     "_note": "WP623 (임시) 토벌전 일정·규칙. start: KST 요일(0=일)·시. hpCoef: 보스 HP = 길드 인원 × 모험가 평균 전투력(상위 3명 합) × hpCoef (분당 피해 = 전투력 — md_docs/guild-wp623.md 시뮬). lendPct(WP625): 빌린 장비로 친 피해 중 그 장비 몫의 이 %를 빌려준 사람 기여에 더함(빌린 사람 몫은 그대로).",
