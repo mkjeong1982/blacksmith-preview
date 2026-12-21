@@ -22,5 +22,8 @@
  "/guildDeliver/[gd_go]/text": "行ってらっしゃい～ギルドで可愛がられろよ！",
  "/guildDeliver/[gd_count]/text": "これで納品ひとつ追加！目標までぐいぐい！",
  "/guildDeliver/[gd_hot]/text": "あちっ！冷ましてから…まあいいや、出発！",
- "/guildDeliver/[gd_next]/text": "次のもすぐ行くぞ！"
+ "/guildDeliver/[gd_next]/text": "次のもすぐ行くぞ！",
+ "/guildRest/[gr_shop]/text": "ギルドの金床はギルド工房で動いてるし…ちょっと休もう〜",
+ "/guildRest/[gr_trust]/text": "依頼はギルド工房にお任せ中！私は充電〜",
+ "/guildRest/[gr_back]/text": "しっかり休んで、ギルドの納品を手伝いに戻らなきゃ！"
 }

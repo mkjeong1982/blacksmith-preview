@@ -22,5 +22,8 @@
  "/guildDeliver/[gd_go]/text": "وداعًا~ كن لطيفًا في النقابة!",
  "/guildDeliver/[gd_count]/text": "تسليم آخر! نحو الهدف!",
  "/guildDeliver/[gd_hot]/text": "آخ، ساخنة! كان يجب تبريدها… هيا انطلقي!",
- "/guildDeliver/[gd_next]/text": "التالية في الطريق فورًا!"
+ "/guildDeliver/[gd_next]/text": "التالية في الطريق فورًا!",
+ "/guildRest/[gr_shop]/text": "سندان النقابة يعمل في ورشتها… استراحة قصيرة~",
+ "/guildRest/[gr_trust]/text": "الورشة تتولى الطلب! وأنا أشحن طاقتي~",
+ "/guildRest/[gr_back]/text": "أرتاح جيدًا ثم أعود لأساعد في تسليمات النقابة!"
 }
