@@ -139,6 +139,9 @@
     "_noteV2": "WP752 (임시) 의뢰 규칙 2(guild_weeks.v=2, 배포 뒤 새로 시작하는 주부터): goldPerHour = 개인 제작 중앙값의 55% · 주간 목표 인원 = max(실제, goalMinMembers) · 최우수 +topPct%는 그 주 맡긴 사람 commission.topMinLenders명 이상일 때만. 그 전 주(v null·1)는 goldPerHourV1(95%)·옛 규칙.",
     "goldPerHourV1": [2900, 3300, 3700, 4100, 6500, 7000, 8000, 8600, 9300, 10200, 11500, 13100],
     "goalMinMembers": 3,
+    "_noteV3": "WP782 (임시) 의뢰 규칙 3(guild_weeks.v=3, v3From 주부터): 주간 목표 = max(현재 인원, goalMinMembers) × goalHoursPerMemberV3시간 분량(1인 24h×2회 = 달성 선) — 맡길 때마다 지금 인원·평균 대장간 Lv로 다시 셈해 오르기만 함(줄면 유지). 그 전 주(v 2 이하)는 만들 때 목표 그대로(goalHoursPerMember 12).",
+    "goalHoursPerMemberV3": 48,
+    "v3From": "2026-12-28",
     "commission": {"_note": "WP747 (임시) 의뢰처 5곳(주마다 1곳, kstWeek+길드 해시, 2주 연속 같은 곳 X) · 평가 4단계(납품/목표 %: 150+ 훌륭 ×1.2·명성 ×1.5 / 100+ 좋아요 ×1.0 / 70+ 아쉬워요 ×0.6·명성 0 / 미만 부족해요 ×0.3·명성 0) · 그 주 기여 1위(동점 모두) +topPct% · 내 자격 보너스(의뢰처별 기존 값: royal=왕실 인증 1, merchant=제작 의뢰 납품 누적 stats.commissionsDone, adventurer=열린 탐험 지역 수, knight=모험가 개인 작위 단계(4=은빛 기사, 5=황금 기사), festival=대장간 Lv) · 한마디 '의뢰' phrases개 · 자동 소식 slowAt/nearAt %.", "stories": 4, "grades": [{"id": "great", "from": 150, "mul": 120, "fame": 150}, {"id": "good", "from": 100, "mul": 100, "fame": 100}, {"id": "meh", "from": 70, "mul": 60, "fame": 0}, {"id": "poor", "from": 0, "mul": 30, "fame": 0}], "topPct": 20, "topMinLenders": 2, "bonus": {"royal": [{"min": 1, "pct": 15}], "merchant": [{"min": 30, "pct": 10}, {"min": 100, "pct": 15}], "adventurer": [{"min": 5, "pct": 10}, {"min": 8, "pct": 15}], "knight": [{"min": 4, "pct": 10}, {"min": 5, "pct": 15}], "festival": [{"min": 10, "pct": 10}, {"min": 13, "pct": 15}]}, "phrases": 6, "slowAt": 40, "nearAt": 90}
   },
   "fame": {
