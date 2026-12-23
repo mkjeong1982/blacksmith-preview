@@ -6,6 +6,8 @@
     "firstBattle": { "_note": "WP390 (임시): 첫 공격 1판 = 봇(능력치 botPct%) + 승리 상금 × goldMul, 서버 battles 기록으로 1회", "botPct": 80, "goldMul": 2 } },
   "_noteFx425": "WP425 (임시, rules 2만): heal 공격 시 확률 → 아군(자신 포함) 중 체력 비율 가장 낮은 1명 최대 HP×magnitude 회복 · taunt 피격 시 확률 → durationMs 동안 적 전원 타깃 = 나 · rage 체력 hpBelow 미만이 되는 순간부터 공격력 +magnitude(1회, 끝까지)",
   "tactics": { "_note": "WP425 (임시): 작전 카드(rules 2) — 돌격 시작 sec초 아군 공속 +aspdPct% · 철벽 받는 피해 takenPct%·공속 aspdPct%(내내) · 저격 사거리 안 상대 뒷줄 우선(없으면 기존 AI) + 뒷줄에 주는 피해 +backDmgPct%(sim 조정 — 타깃만으론 평균 46%). 방어 작전 기본 자동(판 시드로 무작위), 봇 무작위", "charge": { "sec": 8, "aspdPct": 20 }, "guard": { "takenPct": -15, "aspdPct": -7 }, "snipe": { "backDmgPct": 15 } },
+  "_noteRoles783": "WP783 (임시) 규칙 3 = 규칙 2 + 토벌 역할(raidRoles 그대로, 두 역할 포함). 토벌 raid.fight에서 환산 + 대련 축소 배율(B안, PM 12/23): 근접(사거리 ≤ pullReach)만 탱커를 tankX배 가까이 봄(토벌 tankTake 1.5), 탱커 막기 guardPct%(토벌 60% × 대련 축소, 번개·도트 제외), 회복 = heal2 × healPerSec × 최대 HP 초당(토벌 healPerMin/dmgPerMin × 대련 피해 속도 2.41%/s × 대련 축소 0.05), 가장 다친 healTargets명, 두 역할(무기 + 회복/탱 장비)은 보조 몫 × side(토벌 DUAL.side). md_docs/pvp-roles-wp783.md",
+  "roles3": { "wFront": 1, "tankX": 1.5, "wBack": 1, "backNoTank": 1, "healerX": 1, "guardPct": 10, "healPerSec": 0.0006, "healTargets": 3, "pullReach": 1.5, "side": 0.4 },
   "streak": { "_note": "WP424 (임시): 공격 판 연승(서버 판정 — 내가 건 판만, 봇 판 포함, 방어 판·도전장은 무관, 패배 = 0, 시즌 바뀌면 0) — at연승 달성 판에 그 판 승리 상금 × goldPct% 추가 골드 + sp SP(시즌 패스 하루 상한 안). 마지막(10) 넘으면 10연승마다 다시 마지막 보상", "at": [3, 5, 10], "goldPct": [50, 100, 200], "sp": [10, 20, 40] },
   "tickMs": 100,
   "maxSec": 30,
