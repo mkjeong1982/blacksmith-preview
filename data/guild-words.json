@@ -36,7 +36,17 @@
     { "id": "torch", "ko": "횃불", "en": "Torch", "ja": "たいまつ", "zh": "火炬", "ar": "الشعلة" },
     { "id": "compass", "ko": "나침반", "en": "Compass", "ja": "羅針盤", "zh": "羅盤", "ar": "البوصلة" },
     { "id": "bearpaw", "ko": "곰발", "en": "Bear Paw", "ja": "クマの手", "zh": "熊掌", "ar": "مخلب الدب" },
-    { "id": "wolf", "ko": "늑대", "en": "Wolf", "ja": "オオカミ", "zh": "狼群", "ar": "الذئب" }
+    { "id": "wolf", "ko": "늑대", "en": "Wolf", "ja": "オオカミ", "zh": "狼群", "ar": "الذئب" },
+    { "id": "turtle", "ko": "거북", "en": "Turtle", "ja": "カメ", "zh": "神龜", "ar": "السلحفاة" },
+    { "id": "octopus", "ko": "문어", "en": "Octopus", "ja": "タコ", "zh": "章魚", "ar": "الأخطبوط" },
+    { "id": "anchor", "ko": "닻", "en": "Anchor", "ja": "錨", "zh": "鐵錨", "ar": "المرساة" },
+    { "id": "hourglass", "ko": "모래시계", "en": "Hourglass", "ja": "砂時計", "zh": "沙漏", "ar": "الساعة الرملية" },
+    { "id": "rose", "ko": "장미", "en": "Rose", "ja": "バラ", "zh": "玫瑰", "ar": "الوردة" },
+    { "id": "snowflake", "ko": "눈꽃", "en": "Snowflake", "ja": "雪花", "zh": "雪花", "ar": "ندفة الثلج" },
+    { "id": "mushroom", "ko": "버섯", "en": "Mushroom", "ja": "キノコ", "zh": "蘑菇", "ar": "الفطر" },
+    { "id": "lantern", "ko": "등불", "en": "Lantern", "ja": "ランタン", "zh": "燈籠", "ar": "الفانوس" },
+    { "id": "shell", "ko": "조개", "en": "Shell", "ja": "貝殻", "zh": "貝殼", "ar": "المحارة" },
+    { "id": "quill", "ko": "깃펜", "en": "Quill", "ja": "羽ペン", "zh": "羽筆", "ar": "الريشة" }
   ],
   "suffix": [
     { "id": "guild", "ko": "길드", "en": "Guild", "ja": "ギルド", "zh": "公會", "ar": "نقابة" },
