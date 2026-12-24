@@ -2,6 +2,8 @@
   "minN": 10,
   "refreshHours": 6,
   "staleDays": 7,
+  "_subSteps": "WP794 (임시): 하급·중급·상급을 각 subSteps단계로(숫자 클수록 높음) — 그 등급의 상위 % 구간을 똑같이 나눔(하급 100~75 → 1·2·3, 중급 75~50, 상급 50~30). 표시·랭킹용, 혜택은 등급 그대로. 단계 첫 달성 축하금은 firstReward의 <사다리>Low2·Low3 / <등급id>2·3(계정당 1번, 골드만)",
+  "subSteps": 3,
   "ladders": {
     "smith": [
       { "id": "smithMid", "grade": true, "top": 75, "salePct": 1 },
@@ -65,7 +67,11 @@
     "advMid": { "refill": "one" },
     "advHigh": { "refill": "one" },
     "gearMid": { "gold": 3000 },
-    "gearHigh": { "gold": 10000 }
+    "gearHigh": { "gold": 10000 },
+    "smithLow2": { "gold": 500 }, "smithLow3": { "gold": 1000 }, "smithMid2": { "gold": 1500 }, "smithMid3": { "gold": 2000 }, "smithHigh2": { "gold": 4000 }, "smithHigh3": { "gold": 6000 },
+    "teamLow2": { "gold": 500 }, "teamLow3": { "gold": 1000 }, "teamMid2": { "gold": 1500 }, "teamMid3": { "gold": 2000 }, "teamHigh2": { "gold": 4000 }, "teamHigh3": { "gold": 6000 },
+    "advLow2": { "gold": 500 }, "advLow3": { "gold": 1000 }, "advMid2": { "gold": 1500 }, "advMid3": { "gold": 2000 }, "advHigh2": { "gold": 4000 }, "advHigh3": { "gold": 6000 },
+    "gearLow2": { "gold": 500 }, "gearLow3": { "gold": 1000 }, "gearMid2": { "gold": 1500 }, "gearMid3": { "gold": 2000 }, "gearHigh2": { "gold": 4000 }, "gearHigh3": { "gold": 6000 }
   },
   "honor": { "_note": "WP276 (임시): 작위 호칭 — 대장장이 작위(남작 이상)가 있으면 손님 일반 대사 guestShare, 휴게실 메이드·집사 staffShare를 호칭 줄로. 모험팀 작위가 있으면 숙소 대사 prideShare를 자부심 줄로. 등급(하급·중급·상급)은 호칭 없음", "guestShare": 0.15, "staffShare": 0.3, "prideShare": 0.2 }
 }
