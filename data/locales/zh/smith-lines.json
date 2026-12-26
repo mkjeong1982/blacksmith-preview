@@ -23,7 +23,7 @@
   "/guildDeliver/[gd_count]/text": "又交了一個！朝目標衝衝衝！",
   "/guildDeliver/[gd_hot]/text": "好燙！該冷一下再送…算了，出發！",
   "/guildDeliver/[gd_next]/text": "下一個馬上來！",
- "/guildRest/[gr_shop]/text": "公會的鐵砧在公會工坊運作中…稍微休息一下～",
- "/guildRest/[gr_trust]/text": "委託交給公會工坊啦！我先充個電～",
+ "/guildRest/[gr_shop]/text": "公會工作抽空做就好…稍微休息一下～",
+ "/guildRest/[gr_trust]/text": "公會工作慢慢來也來得及！我先充個電～",
  "/guildRest/[gr_back]/text": "好好休息完，再回去幫忙公會交貨！"
 }

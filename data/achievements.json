@@ -937,7 +937,7 @@
     {
       "id": "guild_anvil_10",
       "name": "의뢰 일꾼",
-      "desc": "길드 의뢰에 모루 10번 맡기기",
+      "desc": "길드 일감 10번 맡기",
       "key": "anvilLends",
       "goal": 10,
       "crystals": 30,

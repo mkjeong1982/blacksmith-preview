@@ -38,7 +38,7 @@
   "/pool/[galleryPut]/desc": "An empty spot, or swap in a better one!",
   "/pool/[galleryEngrave]/name": "Engrave {n} gear",
   "/pool/[galleryEngrave]/desc": "Carve your name — enhance odds go up too!",
-  "/pool/[guildAnvil]/name": "Lend an anvil to guild orders {n} time(s)",
+  "/pool/[guildAnvil]/name": "Take {n} guild job(s)",
   "/pool/[guildAnvil]/desc": "In the guild window, [Orders]",
   "/pool/[guildRaid]/name": "Send adventurers to the raid {n} time(s)",
   "/pool/[guildRaid]/desc": "Only while a raid is on",

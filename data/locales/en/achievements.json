@@ -224,7 +224,7 @@
   "/achievements/[guild_raid_top]/name": "Raid Ace",
   "/achievements/[guild_raid_top]/desc": "Be #1 in a raid's damage",
   "/achievements/[guild_anvil_10]/name": "Order Worker",
-  "/achievements/[guild_anvil_10]/desc": "Lend an anvil to guild orders 10 times",
+  "/achievements/[guild_anvil_10]/desc": "Take 10 guild jobs",
   "/achievements/[guild_lend_5]/name": "Sharing Smith",
   "/achievements/[guild_lend_5]/desc": "Guildmates borrow your gear 5 times"
 }

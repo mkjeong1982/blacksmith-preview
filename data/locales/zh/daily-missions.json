@@ -38,7 +38,7 @@
   "/pool/[galleryPut]/desc": "放進空位或換成更好的都可以",
   "/pool/[galleryEngrave]/name": "刻印{n}件裝備",
   "/pool/[galleryEngrave]/desc": "刻上名字，強化成功率也會提升！",
-  "/pool/[guildAnvil]/name": "把鐵砧交給公會委託{n}次",
+  "/pool/[guildAnvil]/name": "接公會工作{n}次",
   "/pool/[guildAnvil]/desc": "在公會視窗的[委託]",
   "/pool/[guildRaid]/name": "派冒險者參加討伐戰{n}次",
   "/pool/[guildRaid]/desc": "只在討伐戰期間出現",

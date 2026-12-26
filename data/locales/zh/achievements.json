@@ -224,7 +224,7 @@
   "/achievements/[guild_raid_top]/name": "討伐王牌",
   "/achievements/[guild_raid_top]/desc": "討伐戰貢獻第1名",
   "/achievements/[guild_anvil_10]/name": "委託勤務者",
-  "/achievements/[guild_anvil_10]/desc": "把鐵砧交給公會委託10次",
+  "/achievements/[guild_anvil_10]/desc": "接公會工作10次",
   "/achievements/[guild_lend_5]/name": "分享鐵匠",
   "/achievements/[guild_lend_5]/desc": "公會夥伴借走你的裝備5次"
 }

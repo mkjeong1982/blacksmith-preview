@@ -23,7 +23,7 @@
  "/guildDeliver/[gd_count]/text": "One more delivered! Onward to the goal!",
  "/guildDeliver/[gd_hot]/text": "Ow, hot! Should cool it… eh, off you go!",
  "/guildDeliver/[gd_next]/text": "Next one, coming right up!",
- "/guildRest/[gr_shop]/text": "The guild's anvil runs at the guild workshop… a quick break~",
- "/guildRest/[gr_trust]/text": "The workshop's got the order! Me? Recharging~",
+ "/guildRest/[gr_shop]/text": "Guild jobs can wait a bit… a quick break~",
+ "/guildRest/[gr_trust]/text": "No rush on the guild job! Me? Recharging~",
  "/guildRest/[gr_back]/text": "Rest up, then back to help with guild deliveries!"
 }

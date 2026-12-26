@@ -224,7 +224,7 @@
   "/achievements/[guild_raid_top]/name": "討伐エース",
   "/achievements/[guild_raid_top]/desc": "討伐戦で貢献1位",
   "/achievements/[guild_anvil_10]/name": "依頼の働き者",
-  "/achievements/[guild_anvil_10]/desc": "ギルド依頼に金床を10回預ける",
+  "/achievements/[guild_anvil_10]/desc": "ギルドの仕事を10回請ける",
   "/achievements/[guild_lend_5]/name": "分かち合う鍛冶屋",
   "/achievements/[guild_lend_5]/desc": "貸出箱の装備を仲間が5回借りる"
 }

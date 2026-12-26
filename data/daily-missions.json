@@ -301,8 +301,8 @@
     },
     {
       "id": "guildAnvil",
-      "name": "길드 의뢰에 모루 {n}번 맡기기",
-      "desc": "길드 창 [의뢰]에서 모루를 맡겨요",
+      "name": "길드 일감 {n}번 맡기",
+      "desc": "길드 창 [의뢰]에서 일감을 맡아요",
       "key": "anvilLends",
       "goal": 1,
       "reward": {

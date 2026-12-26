@@ -224,7 +224,7 @@
   "/achievements/[guild_raid_top]/name": "نجم الغارة",
   "/achievements/[guild_raid_top]/desc": "كن الأول في ضرر الغارة",
   "/achievements/[guild_anvil_10]/name": "عامل الطلبات",
-  "/achievements/[guild_anvil_10]/desc": "أعر سندانًا لطلبات النقابة 10 مرات",
+  "/achievements/[guild_anvil_10]/desc": "تولَّ 10 مهام للنقابة",
   "/achievements/[guild_lend_5]/name": "حداد كريم",
   "/achievements/[guild_lend_5]/desc": "يستعير أفراد النقابة عتادك 5 مرات"
 }

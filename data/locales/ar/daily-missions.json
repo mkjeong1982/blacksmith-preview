@@ -38,7 +38,7 @@
   "/pool/[galleryPut]/desc": "مكان فارغ أو استبدال بأفضل، كلاهما يُحسب",
   "/pool/[galleryEngrave]/name": "انقش {n} قطعة",
   "/pool/[galleryEngrave]/desc": "انقش اسمك فترتفع فرصة التطوير أيضًا!",
-  "/pool/[guildAnvil]/name": "أعر سندانًا لطلبات النقابة {n} مرة",
+  "/pool/[guildAnvil]/name": "تولَّ مهام النقابة {n} مرة",
   "/pool/[guildAnvil]/desc": "من نافذة النقابة [الطلبات]",
   "/pool/[guildRaid]/name": "أرسل مغامرين للغارة {n} مرة",
   "/pool/[guildRaid]/desc": "فقط أثناء الغارة",
