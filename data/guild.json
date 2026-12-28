@@ -122,7 +122,7 @@
     "lendPct": 30
   },
   "anvil": {
-    "boost": { "_note": "WP810 (임시) 열일 모드: 켠 뒤 hours시간 동안 맡긴 모루(모든 칸)의 납품·기여 +pct% (맡긴 시간과 겹친 부분만, 골드는 기여 비율로 따라 오름). 광고 하루 adPerDay번 · 수정 crystal개 하루 crystalPerDay번(KST 0시). 켜져 있으면 남은 시간에 더함(남은 시간 + hours ≤ maxHours일 때만).", "hours": 3, "pct": 30, "maxHours": 6, "adPerDay": 1, "crystal": 30, "crystalPerDay": 2 },
+    "boost": { "_note": "WP810 (임시) 열일 모드 — WP814 (임시): per anvil = 모루(맡긴 칸)마다 따로 켜고 횟수도 칸마다(칸 번호 기준, 새로 맡겨도 그 날 횟수 이어짐), 수정 20. 켠 뒤 hours시간 동안 그 칸 맡긴 모루의 납품·기여 +pct% (맡긴 시간과 겹친 부분만, 골드는 기여 비율로 따라 오름). 광고 하루 adPerDay번 · 수정 crystal개 하루 crystalPerDay번(KST 0시). 켜져 있으면 남은 시간에 더함(남은 시간 + hours ≤ maxHours일 때만).", "hours": 3, "pct": 30, "maxHours": 6, "adPerDay": 1, "crystal": 20, "crystalPerDay": 2, "per": "anvil" },
     "_note": "WP624 (임시) 길드 의뢰 = 모루 할당. 모루 1칸을 hours 동안 맡김(동시 1칸, 모루 minAnvils칸 이상일 때만 — WP638 임시: slots = 대장간 Lv별 동시 칸 수, Lv.9부터 2칸, 개인 제작용 2칸은 남김, 2칸 = 기여 2배). 납품 = 시간 × itemsPerHour × 100/제작시간%(대장간 Lv). 주간 목표 = 인원 × goalHoursPerMember시간 분량(평균 대장간 Lv). 골드 = 맡긴 시간 × goldPerHour[Lv](WP752: 개인 제작 중앙값의 55%, 옛 주 goldPerHourV1 95% — md_docs/guild-wp624.md), 길드 몫을 기여(시간 × 대장간 Lv) 비율로 나눔. 미달성 failPct%.",
     "hours": [
       8,
