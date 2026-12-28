@@ -4514,6 +4514,7 @@
     {
       "id": "vault_mimic_dagger",
       "name": "미믹 이빨 단검",
+      "showScale": 0.6,
       "slot": "right",
       "kind": "sword",
       "tier": 6,
