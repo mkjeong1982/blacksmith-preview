@@ -43,5 +43,7 @@
   "/pool/[guildRaid]/name": "派冒險者參加討伐戰{n}次",
   "/pool/[guildRaid]/desc": "只在討伐戰期間出現",
   "/pool/[guildSay]/name": "在公會說一句{n}次",
-  "/pool/[guildSay]/desc": "公會[消息]的[說一句]"
+  "/pool/[guildSay]/desc": "公會[消息]的[說一句]",
+  "/pool/[adWatch]/name": "看廣告 {n} 次",
+  "/pool/[adWatch]/desc": "哪個廣告按鈕都行！拿獎勵也順便完成任務"
 }

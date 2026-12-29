@@ -43,5 +43,7 @@
   "/pool/[guildRaid]/name": "أرسل مغامرين للغارة {n} مرة",
   "/pool/[guildRaid]/desc": "فقط أثناء الغارة",
   "/pool/[guildSay]/name": "قل كلمة في النقابة {n} مرة",
-  "/pool/[guildSay]/desc": "[كلمة] في [الأخبار]"
+  "/pool/[guildSay]/desc": "[كلمة] في [الأخبار]",
+  "/pool/[adWatch]/name": "شاهد {n} إعلانات",
+  "/pool/[adWatch]/desc": "أي زر إعلان يصلح! خذ المكافأة وأكمل المهمة"
 }

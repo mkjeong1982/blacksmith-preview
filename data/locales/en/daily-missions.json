@@ -43,5 +43,7 @@
   "/pool/[guildRaid]/name": "Send adventurers to the raid {n} time(s)",
   "/pool/[guildRaid]/desc": "Only while a raid is on",
   "/pool/[guildSay]/name": "Say something in the guild {n} time(s)",
-  "/pool/[guildSay]/desc": "[Say] in the guild's [News]"
+  "/pool/[guildSay]/desc": "[Say] in the guild's [News]",
+  "/pool/[adWatch]/name": "Watch {n} ads",
+  "/pool/[adWatch]/desc": "Any ad button works! Get the reward and fill this up"
 }

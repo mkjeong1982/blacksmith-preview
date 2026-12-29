@@ -43,5 +43,7 @@
   "/pool/[guildRaid]/name": "討伐戦に冒険者を{n}回送る",
   "/pool/[guildRaid]/desc": "討伐戦の開催中だけ",
   "/pool/[guildSay]/name": "ギルドでひとこと{n}回",
-  "/pool/[guildSay]/desc": "ギルド画面[便り]の[ひとこと]"
+  "/pool/[guildSay]/desc": "ギルド画面[便り]の[ひとこと]",
+  "/pool/[adWatch]/name": "広告を{n}回見る",
+  "/pool/[adWatch]/desc": "どの広告ボタンでもOK！報酬もミッションもゲット"
 }

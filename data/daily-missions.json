@@ -332,6 +332,18 @@
         "goldPacks": 0.5
       },
       "guild": true
+    },
+    {
+      "id": "adWatch",
+      "name": "광고 {n}번 보기",
+      "desc": "어느 광고 버튼이든 OK! 보상도 받고 미션도 채워요",
+      "key": "adsWatched",
+      "goal": 3,
+      "reward": {
+        "crystals": 5
+      },
+      "ad": true,
+      "fixed": true
     }
   ],
   "guildRequires": {
