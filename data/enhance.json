@@ -6,6 +6,11 @@
     "adPerDay": 5,
     "crystalCost": 30
   },
+  "adCharm": {
+    "_doc": "WP821 (임시): 강화 창 📺 부적 1회 — 부적 0개일 때만, +maxToLevel까지, 하루 perDay회(보호 📺와 별도), 광고 제거 패스는 광고 없이 같은 횟수",
+    "maxToLevel": 7,
+    "perDay": 3
+  },
   "charmPp": [
     0,
     15,
