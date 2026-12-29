@@ -149,5 +149,12 @@
         "crystals": 170
       }
     ]
+  },
+  "merchantDeal": {
+    "_doc": "WP822 (임시): 행상 💎 물건 — dealPriceBand: 가격 = 수정 환산 가치의 이 범위 안(모든 💎 물건) · packFit: 수정이 모자란 사람만, 가격을 '지금 수정 + 모자람을 채우는 가장 작은 상품 지급량 − 지급량의 underPct%'로(원래 가격 ±spanPct% 안, 범위 밖이면 범위 끝값) · rareFairMult/rareCapMult: 서버 가치가 판매가 환산의 rareFairMult배를 넘는 장비는 가격 ≤ 판매가 환산 × rareCapMult",
+    "dealPriceBand": [0.75, 0.9],
+    "packFit": { "spanPct": 15, "underPct": [3, 8] },
+    "rareFairMult": 2,
+    "rareCapMult": 1.5
   }
 }
