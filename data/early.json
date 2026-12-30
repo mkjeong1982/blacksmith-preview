@@ -50,5 +50,167 @@
     "ignoreMult": 2,
     "stuckTaps": 2,
     "afterToastSec": 10
+  },
+  "_docWP824": "WP824 (임시): 튜토리얼 직후 첫 목표 10개(firstGoals, 순서대로 보여 줌·아무 순서로 달성) — 각 1~4분 목표, 보상 골드·재료 + 수정(합계 firstGoalsCrystalCap 상한) + 시설 올리기에 희귀 장비 1개(완성 창으로 보여 줌). 강화 목표는 성공 횟수(enhanceOk, +1은 100%). newbie: 설치 뒤 hours시간 안에 떠난 파견의 재료·덤 골드 ×mult(📺 ×1.5와 곱함).",
+  "firstGoals": [
+    {
+      "id": "trip",
+      "stats": [
+        "dispatches"
+      ],
+      "need": 1,
+      "gold": 150,
+      "mats": {}
+    },
+    {
+      "id": "craft",
+      "stats": [
+        "crafts"
+      ],
+      "need": 2,
+      "gold": 100,
+      "mats": {
+        "wood": 3,
+        "iron_ore": 3
+      }
+    },
+    {
+      "id": "sale",
+      "stats": [
+        "sells"
+      ],
+      "need": 1,
+      "gold": 200,
+      "mats": {}
+    },
+    {
+      "id": "enhance",
+      "stats": [
+        "enhanceOk"
+      ],
+      "need": 1,
+      "gold": 250,
+      "mats": {},
+      "crystals": 3
+    },
+    {
+      "id": "order",
+      "stats": [
+        "requestSells",
+        "commissionsDone"
+      ],
+      "need": 1,
+      "gold": 150,
+      "mats": {
+        "iron_ore": 3,
+        "coal": 2
+      }
+    },
+    {
+      "id": "trip2",
+      "kind": "trip",
+      "stats": [
+        "dispatches"
+      ],
+      "need": 3,
+      "gold": 150,
+      "mats": {},
+      "crystals": 2
+    },
+    {
+      "id": "craft2",
+      "kind": "craft",
+      "stats": [
+        "crafts"
+      ],
+      "need": 5,
+      "gold": 150,
+      "mats": {
+        "wood": 3,
+        "iron_ore": 4
+      }
+    },
+    {
+      "id": "sale2",
+      "kind": "sale",
+      "stats": [
+        "sells"
+      ],
+      "need": 3,
+      "gold": 200,
+      "mats": {}
+    },
+    {
+      "id": "upgrade",
+      "stats": [
+        "upgrades"
+      ],
+      "need": 1,
+      "gold": 400,
+      "mats": {
+        "wood": 5
+      },
+      "crystals": 5,
+      "item": "miner_silver_sword"
+    },
+    {
+      "id": "enhance2",
+      "kind": "enhance",
+      "stats": [
+        "enhanceOk"
+      ],
+      "need": 2,
+      "gold": 300,
+      "mats": {},
+      "crystals": 5
+    },
+    {
+      "id": "trip3",
+      "kind": "trip",
+      "stats": [
+        "dispatches"
+      ],
+      "need": 6,
+      "gold": 200,
+      "mats": {}
+    },
+    {
+      "id": "craft3",
+      "kind": "craft",
+      "stats": [
+        "crafts"
+      ],
+      "need": 9,
+      "gold": 200,
+      "mats": {
+        "wood": 4,
+        "iron_ore": 4
+      }
+    },
+    {
+      "id": "sale3",
+      "kind": "sale",
+      "stats": [
+        "sells"
+      ],
+      "need": 6,
+      "gold": 250,
+      "mats": {}
+    },
+    {
+      "id": "enhance3",
+      "kind": "enhance",
+      "stats": [
+        "enhanceOk"
+      ],
+      "need": 4,
+      "gold": 300,
+      "mats": {}
+    }
+  ],
+  "firstGoalsCrystalCap": 15,
+  "newbie": {
+    "hours": 48,
+    "mult": 1.2
   }
 }
